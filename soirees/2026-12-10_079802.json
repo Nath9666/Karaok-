@@ -1,0 +1,641 @@
+{
+  "session": "079802",
+  "date": "2026-12-10",
+  "debut": "2026-12-10T21:35:17.242Z",
+  "majLe": "2026-12-11T03:52:39.723Z",
+  "chantees": [
+    {
+      "songId": 50948,
+      "titre": "Love on the Brain",
+      "artiste": "Rihanna",
+      "chanteur": "Cecilou",
+      "queueItemId": "f6184e5d-4286-4710-b071-094026afb7e9",
+      "demarreeA": "2026-12-10T21:43:54.420Z"
+    },
+    {
+      "songId": 11876,
+      "titre": "On s'attache",
+      "artiste": "Christophe Maé",
+      "chanteur": "...",
+      "queueItemId": "bbd1ae13-512b-4c85-8cfa-b4270af21a59",
+      "demarreeA": "2026-12-10T22:36:12.093Z"
+    },
+    {
+      "songId": 21457,
+      "titre": "Partenaire Particulier",
+      "artiste": "Partenaire Particulier",
+      "chanteur": null,
+      "queueItemId": "b3fd6028-bb8b-4efd-beb0-8da73cabcd68",
+      "demarreeA": "2026-12-10T22:36:18.251Z"
+    },
+    {
+      "songId": 41791,
+      "titre": "Diamonds",
+      "artiste": "Rihanna",
+      "chanteur": "Nounouk",
+      "queueItemId": "176e8eec-5a36-4a40-ae85-0b5b466a3dd7",
+      "demarreeA": "2026-12-10T22:39:45.661Z"
+    },
+    {
+      "songId": 22462,
+      "titre": "We Are the People",
+      "artiste": "Empire of the Sun",
+      "chanteur": "Nounouk",
+      "queueItemId": "9aad5ccc-fef0-4d1c-b426-c9281a96384b",
+      "demarreeA": "2026-12-10T22:43:28.358Z"
+    },
+    {
+      "songId": 14228,
+      "titre": "Careless Whisper",
+      "artiste": "George Michael (Wham!)",
+      "chanteur": null,
+      "queueItemId": "5d20734f-07ee-4935-906d-e69eb544658a",
+      "demarreeA": "2026-12-10T22:48:17.211Z"
+    },
+    {
+      "songId": 112807,
+      "titre": "Maladie",
+      "artiste": "Mauvais Djo",
+      "chanteur": "Meufs du 10",
+      "queueItemId": "c963e6bc-4531-4414-96d3-7685b5780835",
+      "demarreeA": "2026-12-10T22:52:40.814Z"
+    },
+    {
+      "songId": 21475,
+      "titre": "Poker Face",
+      "artiste": "Lady Gaga",
+      "chanteur": "Nounouk",
+      "queueItemId": "c1287a35-a8bc-4c39-88bf-6a700986462e",
+      "demarreeA": "2026-12-10T22:55:53.314Z"
+    },
+    {
+      "songId": 84621,
+      "titre": "Y a une meuf",
+      "artiste": "MC Yoshi & DJ SYT, Kokosvoice & Mauvais Djo",
+      "chanteur": "Meufs du 10",
+      "queueItemId": "d493128e-c13d-4e14-820a-5afde8b096aa",
+      "demarreeA": "2026-12-10T22:59:51.731Z"
+    },
+    {
+      "songId": 101632,
+      "titre": "Sexy Nana",
+      "artiste": "Aya Nakamura & La Rvfleuze",
+      "chanteur": "Meufs du 10",
+      "queueItemId": "4b35b06b-4687-4e98-8f02-f6058b977ee1",
+      "demarreeA": "2026-12-10T23:03:34.802Z"
+    },
+    {
+      "songId": 89875,
+      "titre": "Y qué fue?",
+      "artiste": "Don Miguelo",
+      "chanteur": null,
+      "queueItemId": "8221f098-f0bf-4d6a-a7d3-4b5e4e536bb3",
+      "demarreeA": "2026-12-10T23:06:03.009Z"
+    },
+    {
+      "songId": 113340,
+      "titre": "Pilé (Gospel)",
+      "artiste": "Mauvais Djo & Kano Choir",
+      "chanteur": null,
+      "queueItemId": "cce8ef8e-6fbc-48c8-b16e-501035a4a026",
+      "demarreeA": "2026-12-10T23:08:42.440Z"
+    },
+    {
+      "songId": 70004,
+      "titre": "J'oublie tout",
+      "artiste": "Jul",
+      "chanteur": null,
+      "queueItemId": "7bc45b01-4218-4372-a799-c218d1d06a52",
+      "demarreeA": "2026-12-10T23:10:46.622Z"
+    },
+    {
+      "songId": 47078,
+      "titre": "Color Gitano",
+      "artiste": "Kendji Girac",
+      "chanteur": "alice",
+      "queueItemId": "36f6aac7-d2b2-48b2-bf68-e24b9871e4cc",
+      "demarreeA": "2026-12-10T23:15:24.791Z"
+    },
+    {
+      "songId": 18096,
+      "titre": "Let's Get Loud",
+      "artiste": "Jennifer Lopez",
+      "chanteur": null,
+      "queueItemId": "d9bb0155-9fd1-4aae-85e6-f23eba02bc87",
+      "demarreeA": "2026-12-10T23:18:49.914Z"
+    },
+    {
+      "songId": 39625,
+      "titre": "Le sens de la vie",
+      "artiste": "Tal",
+      "chanteur": null,
+      "queueItemId": "a6bc7b64-bf64-4fa5-93f4-1ec0a8d5b0e4",
+      "demarreeA": "2026-12-10T23:22:46.757Z"
+    },
+    {
+      "songId": 12946,
+      "titre": "Like a Prayer",
+      "artiste": "Madonna",
+      "chanteur": "Anoucklkkkkdk",
+      "queueItemId": "9c4104e5-d233-4390-bd22-4d0e8180af06",
+      "demarreeA": "2026-12-10T23:26:14.920Z"
+    },
+    {
+      "songId": 14315,
+      "titre": "La gasolina",
+      "artiste": "Daddy Yankee",
+      "chanteur": null,
+      "queueItemId": "6ca48e1b-12aa-4d66-99dd-6253b26dd914",
+      "demarreeA": "2026-12-10T23:31:37.809Z"
+    },
+    {
+      "songId": 41659,
+      "titre": "Beauty and a Beat",
+      "artiste": "Justin Bieber & Nicki Minaj",
+      "chanteur": "sixseven",
+      "queueItemId": "da0fc2a5-d34a-4040-b687-9cb5fa4689dd",
+      "demarreeA": "2026-12-10T23:34:42.087Z"
+    },
+    {
+      "songId": 47571,
+      "titre": "Andalouse",
+      "artiste": "Kendji Girac",
+      "chanteur": "Leo",
+      "queueItemId": "b5e022e3-21a8-4d80-95fc-a24b4e70edfe",
+      "demarreeA": "2026-12-10T23:38:30.444Z"
+    },
+    {
+      "songId": 69801,
+      "titre": "Tití me preguntó",
+      "artiste": "Bad Bunny",
+      "chanteur": "Bad bunny",
+      "queueItemId": "9110387b-6c64-44c8-a9b0-ac7ec806ddf8",
+      "demarreeA": "2026-12-10T23:41:21.401Z"
+    },
+    {
+      "songId": 7302,
+      "titre": "Mamma Mia",
+      "artiste": "ABBA",
+      "chanteur": "Le schlong de D",
+      "queueItemId": "dfddab0b-410c-4f6f-822e-b8e9f2d353b1",
+      "demarreeA": "2026-12-10T23:43:45.911Z"
+    },
+    {
+      "songId": 86062,
+      "titre": "BAILE INoLVIDABLE",
+      "artiste": "Bad Bunny",
+      "chanteur": "Doble D",
+      "queueItemId": "165db4c2-c58a-4080-946f-c0c5abf7d544",
+      "demarreeA": "2026-12-10T23:47:19.998Z"
+    },
+    {
+      "songId": 70024,
+      "titre": "6.3",
+      "artiste": "Naps & Ninho",
+      "chanteur": "Leo",
+      "queueItemId": "763eee07-f6f0-4a36-84af-022d1b3e0294",
+      "demarreeA": "2026-12-10T23:51:21.717Z"
+    },
+    {
+      "songId": 5459,
+      "titre": "Money, Money, Money",
+      "artiste": "ABBA",
+      "chanteur": "Man",
+      "queueItemId": "989c8381-8401-4136-9065-97504fb0cc7b",
+      "demarreeA": "2026-12-10T23:54:32.204Z"
+    },
+    {
+      "songId": 15115,
+      "titre": "Pump It",
+      "artiste": "Black Eyed Peas",
+      "chanteur": "Bastos",
+      "queueItemId": "8cfcf35a-e7fc-4005-8072-debb9bf09861",
+      "demarreeA": "2026-12-10T23:57:39.361Z"
+    },
+    {
+      "songId": 30111,
+      "titre": "Freed from Desire",
+      "artiste": "Gala",
+      "chanteur": null,
+      "queueItemId": "517344d1-ec3f-44b5-84ca-e6ac538a5f63",
+      "demarreeA": "2026-12-11T00:01:13.234Z"
+    },
+    {
+      "songId": 85918,
+      "titre": "NUEVAYoL",
+      "artiste": "Bad Bunny",
+      "chanteur": "Doble D",
+      "queueItemId": "e3c2fbe4-2cc9-4c8e-b29f-c1b5606916ee",
+      "demarreeA": "2026-12-11T00:04:47.421Z"
+    },
+    {
+      "songId": 13609,
+      "titre": "Rasputin",
+      "artiste": "Boney M.",
+      "chanteur": null,
+      "queueItemId": "9a9fe3f2-e269-4f17-8aab-7aec0b6b821e",
+      "demarreeA": "2026-12-11T00:07:28.428Z"
+    },
+    {
+      "songId": 42076,
+      "titre": "Ai se eu te pego",
+      "artiste": "Nossa",
+      "chanteur": "Doble D",
+      "queueItemId": "82331668-ffb6-4e51-9ed0-55c6092fb26f",
+      "demarreeA": "2026-12-11T00:11:25.231Z"
+    },
+    {
+      "songId": 37290,
+      "titre": "Vamos a la playa",
+      "artiste": "Loona (Carisma)",
+      "chanteur": "Marianna",
+      "queueItemId": "7f9f97ef-1a88-4d7a-a69e-6dd1766b7dba",
+      "demarreeA": "2026-12-11T00:14:21.432Z"
+    },
+    {
+      "songId": 78763,
+      "titre": "Vay",
+      "artiste": "DJ Leska & Vegedream & KGS",
+      "chanteur": null,
+      "queueItemId": "d0eacb56-0760-4715-a2cf-1a3caf528f4f",
+      "demarreeA": "2026-12-11T00:17:20.558Z"
+    },
+    {
+      "songId": 40221,
+      "titre": "Wati by Night",
+      "artiste": "Sexion d'Assaut & Dry",
+      "chanteur": null,
+      "queueItemId": "9d2ea7f3-3692-478b-a866-47f835702034",
+      "demarreeA": "2026-12-11T00:21:00.791Z"
+    },
+    {
+      "songId": 92506,
+      "titre": "CAFé CON RON",
+      "artiste": "Bad Bunny & Los Pleneros de la Cresta",
+      "chanteur": null,
+      "queueItemId": "50863ccf-1f6e-4a6a-b661-98f53578b861",
+      "demarreeA": "2026-12-11T00:25:10.110Z"
+    },
+    {
+      "songId": 36646,
+      "titre": "Party Rock Anthem",
+      "artiste": "LMFAO & Lauren Bennett & Goon Rock",
+      "chanteur": "Le S",
+      "queueItemId": "e4b0a696-3f9f-4e68-a6b4-0a6af55cba59",
+      "demarreeA": "2026-12-11T00:26:36.985Z"
+    },
+    {
+      "songId": 112807,
+      "titre": "Maladie",
+      "artiste": "Mauvais Djo",
+      "chanteur": null,
+      "queueItemId": "025d71a0-80b7-4e7d-ac30-b19ae385e13c",
+      "demarreeA": "2026-12-11T00:31:01.296Z"
+    },
+    {
+      "songId": 24209,
+      "titre": "Hotel Room Service",
+      "artiste": "Pitbull & Nicole Scherzinger",
+      "chanteur": "SasaleS",
+      "queueItemId": "5f3f149a-b0a0-4931-9c0c-a6df0a53801e",
+      "demarreeA": "2026-12-11T00:34:16.482Z"
+    },
+    {
+      "songId": 79264,
+      "titre": "Matuidi charo (PSG)",
+      "artiste": "Niska & Brigistone, Rako, Madrane & Trafiquinté",
+      "chanteur": null,
+      "queueItemId": "424905cb-4920-49c1-8ccc-cb910b98186c",
+      "demarreeA": "2026-12-11T00:38:16.673Z"
+    },
+    {
+      "songId": 37932,
+      "titre": "Titanium",
+      "artiste": "David Guetta & Sia",
+      "chanteur": null,
+      "queueItemId": "a2fa3e8a-f58c-4508-ad19-c703493b1813",
+      "demarreeA": "2026-12-11T00:42:42.852Z"
+    },
+    {
+      "songId": 24127,
+      "titre": "Sexy Bitch",
+      "artiste": "David Guetta & Akon",
+      "chanteur": null,
+      "queueItemId": "45518017-9f30-47fc-8a0d-d2bdc5666a3c",
+      "demarreeA": "2026-12-11T00:46:38.955Z"
+    },
+    {
+      "songId": 71878,
+      "titre": "Zipette",
+      "artiste": "Ninho",
+      "chanteur": null,
+      "queueItemId": "374b914e-5079-487b-a53d-708cdaf9d2db",
+      "demarreeA": "2026-12-11T00:49:55.138Z"
+    },
+    {
+      "songId": 52474,
+      "titre": "Despacito",
+      "artiste": "Luis Fonsi & Daddy Yankee",
+      "chanteur": "Doble D",
+      "queueItemId": "623113e8-78c1-4ed9-8e45-c399a0ba969e",
+      "demarreeA": "2026-12-11T00:53:07.336Z"
+    },
+    {
+      "songId": 86626,
+      "titre": "Maman ne le sait pas",
+      "artiste": "Ninho & Niska",
+      "chanteur": null,
+      "queueItemId": "9e15d9b8-96b9-4b84-91f4-686ca17abf4e",
+      "demarreeA": "2026-12-11T00:56:57.621Z"
+    },
+    {
+      "songId": 89659,
+      "titre": "4K",
+      "artiste": "El Alfa & Darell & Noriel",
+      "chanteur": null,
+      "queueItemId": "f31ba467-d2bc-4d47-ad54-ff5a903e140e",
+      "demarreeA": "2026-12-11T00:59:42.131Z"
+    },
+    {
+      "songId": 21231,
+      "titre": "Right Now (Na Na Na)",
+      "artiste": "Akon",
+      "chanteur": "Zinou",
+      "queueItemId": "198f356f-a4be-43bc-ae1d-f748aca0f501",
+      "demarreeA": "2026-12-11T01:02:56.393Z"
+    },
+    {
+      "songId": 112899,
+      "titre": "Jamaican (Bam Bam)",
+      "artiste": "Hugel & Solto",
+      "chanteur": null,
+      "queueItemId": "04f7965a-a8d1-485d-8248-db17224b8e19",
+      "demarreeA": "2026-12-11T01:07:01.694Z"
+    },
+    {
+      "songId": 12436,
+      "titre": "Everytime We Touch",
+      "artiste": "Cascada",
+      "chanteur": null,
+      "queueItemId": "3e26cab6-4255-4936-8639-690c7efeff29",
+      "demarreeA": "2026-12-11T01:09:40.936Z"
+    },
+    {
+      "songId": 38821,
+      "titre": "Hangover",
+      "artiste": "Taio Cruz & Flo Rida",
+      "chanteur": null,
+      "queueItemId": "da5ed619-7c00-4119-b786-5cd1e1dd6f8d",
+      "demarreeA": "2026-12-11T01:13:00.043Z"
+    },
+    {
+      "songId": 114119,
+      "titre": "Mélo Décalé",
+      "artiste": "Tiakola",
+      "chanteur": null,
+      "queueItemId": "e4b644f9-e98b-4d1b-aa15-945a7523eaea",
+      "demarreeA": "2026-12-11T01:17:08.471Z"
+    },
+    {
+      "songId": 80223,
+      "titre": "Coup du marteau",
+      "artiste": "Tam Sir & Renard Berakissa, Ste Milano, Tazeboy & Team Paiya",
+      "chanteur": null,
+      "queueItemId": "a0d7b6dd-8583-4e34-a622-4ff831f4f1ac",
+      "demarreeA": "2026-12-11T01:19:43.753Z"
+    },
+    {
+      "songId": 34338,
+      "titre": "Ce matin va être une pure soirée",
+      "artiste": "Fatal Bazooka",
+      "chanteur": null,
+      "queueItemId": "80ae4606-296d-448f-860f-e6ac9b94efee",
+      "demarreeA": "2026-12-11T01:22:39.301Z"
+    },
+    {
+      "songId": 84621,
+      "titre": "Y a une meuf",
+      "artiste": "MC Yoshi & DJ SYT, Kokosvoice & Mauvais Djo",
+      "chanteur": "Triangle de berm",
+      "queueItemId": "d02e7c5e-abc5-4a40-9791-ff95ae75cc5b",
+      "demarreeA": "2026-12-11T01:26:10.930Z"
+    },
+    {
+      "songId": 12436,
+      "titre": "Everytime We Touch",
+      "artiste": "Cascada",
+      "chanteur": "Clarisse",
+      "queueItemId": "3f06893e-358f-431e-9096-645a5c8d3e21",
+      "demarreeA": "2026-12-11T01:29:55.149Z"
+    },
+    {
+      "songId": 18096,
+      "titre": "Let's Get Loud",
+      "artiste": "Jennifer Lopez",
+      "chanteur": null,
+      "queueItemId": "0f9294d7-2415-42a5-b667-cb1349614ae7",
+      "demarreeA": "2026-12-11T01:33:14.347Z"
+    },
+    {
+      "songId": 11902,
+      "titre": "Confessions nocturnes",
+      "artiste": "Diam's & Vitaa",
+      "chanteur": "Meufs du 10",
+      "queueItemId": "f4a12ee5-e61a-450d-8697-de43f2f1c21d",
+      "demarreeA": "2026-12-11T01:37:14.481Z"
+    },
+    {
+      "songId": 39625,
+      "titre": "Le sens de la vie",
+      "artiste": "Tal",
+      "chanteur": "PALATA",
+      "queueItemId": "5eefe36b-903f-4cc9-8083-a8e9b6276ed6",
+      "demarreeA": "2026-12-11T01:42:36.779Z"
+    },
+    {
+      "songId": 76056,
+      "titre": "Dana dana (دانا دانا)",
+      "artiste": "Cheb Rayan & Rima",
+      "chanteur": null,
+      "queueItemId": "91bf3533-6036-4505-abcb-273015ec59aa",
+      "demarreeA": "2026-12-11T01:46:05.277Z"
+    },
+    {
+      "songId": 30501,
+      "titre": "Alabina",
+      "artiste": "Alabina",
+      "chanteur": "Alex et chlochlo",
+      "queueItemId": "a6727489-6ad6-4fc1-be4e-f78be362174b",
+      "demarreeA": "2026-12-11T01:50:11.595Z"
+    },
+    {
+      "songId": 41540,
+      "titre": "C'est la vie",
+      "artiste": "Khaled",
+      "chanteur": null,
+      "queueItemId": "aa1cc539-bbb7-49f6-9d94-3e183f57f776",
+      "demarreeA": "2026-12-11T01:54:10.806Z"
+    },
+    {
+      "songId": 13275,
+      "titre": "One More Time",
+      "artiste": "Daft Punk",
+      "chanteur": "Baptiste",
+      "queueItemId": "f733ad38-6909-42b9-8a64-b791f22d2079",
+      "demarreeA": "2026-12-11T01:57:58.055Z"
+    },
+    {
+      "songId": 70026,
+      "titre": "Elle est bonne sa mère",
+      "artiste": "Vegedream & Ninho",
+      "chanteur": null,
+      "queueItemId": "a7aecabb-a1c7-4b53-b492-cc300bfb755b",
+      "demarreeA": "2026-12-11T02:03:21.282Z"
+    },
+    {
+      "songId": 55731,
+      "titre": "À nos souvenirs",
+      "artiste": "Trois Cafés Gourmands",
+      "chanteur": null,
+      "queueItemId": "34d4b301-3d33-49b2-84db-399ce6a78a1c",
+      "demarreeA": "2026-12-11T02:06:35.334Z"
+    },
+    {
+      "songId": 83383,
+      "titre": "Les oies sauvages",
+      "artiste": "Yann Muller",
+      "chanteur": null,
+      "queueItemId": "41190bcc-b65d-47e6-b209-21dbb0560b5e",
+      "demarreeA": "2026-12-11T02:09:50.596Z"
+    },
+    {
+      "songId": 47287,
+      "titre": "La Isla Bonita",
+      "artiste": "Latin Lovers (Nuno Resende & Julio Iglesias Jr.)",
+      "chanteur": null,
+      "queueItemId": "71262c9e-6d82-4c37-9dfe-dc1413988329",
+      "demarreeA": "2026-12-11T02:12:21.815Z"
+    },
+    {
+      "songId": 70004,
+      "titre": "J'oublie tout",
+      "artiste": "Jul",
+      "chanteur": null,
+      "queueItemId": "52ea88c8-c870-44d8-9a5c-3e3217f4ad4c",
+      "demarreeA": "2026-12-11T02:15:35.984Z"
+    },
+    {
+      "songId": 68477,
+      "titre": "No Guidance",
+      "artiste": "Chris Brown & Drake",
+      "chanteur": "Ake",
+      "queueItemId": "1bf7559f-5476-4925-8e54-45a67655cc65",
+      "demarreeA": "2026-12-11T02:20:04.111Z"
+    },
+    {
+      "songId": 43521,
+      "titre": "Get Lucky",
+      "artiste": "Daft Punk & Pharrell Williams",
+      "chanteur": "Fous",
+      "queueItemId": "17ab4a69-a144-4de5-a64c-d2a65d735803",
+      "demarreeA": "2026-12-11T02:21:24.684Z"
+    },
+    {
+      "songId": 30685,
+      "titre": "La jument de Michao (Le loup & le renard et la belette)",
+      "artiste": "Tri Yann",
+      "chanteur": "Fous",
+      "queueItemId": "c94061d2-2b96-495c-bb11-2b5ccc4a641a",
+      "demarreeA": "2026-12-11T02:25:05.146Z"
+    },
+    {
+      "songId": 14869,
+      "titre": "Dream On",
+      "artiste": "Aerosmith",
+      "chanteur": "Fous",
+      "queueItemId": "41e02247-83dd-41bd-9296-42abea11acd9",
+      "demarreeA": "2026-12-11T02:28:40.602Z"
+    },
+    {
+      "songId": 85918,
+      "titre": "NUEVAYoL",
+      "artiste": "Bad Bunny",
+      "chanteur": "Baptiste",
+      "queueItemId": "bbd86ba2-a319-4a3a-98b9-e63ebf693c10",
+      "demarreeA": "2026-12-11T02:32:27.203Z"
+    },
+    {
+      "songId": 106461,
+      "titre": "Parfum quartier",
+      "artiste": "Jul",
+      "chanteur": "Man",
+      "queueItemId": "f45455af-beeb-4499-aee6-eb9df889bd91",
+      "demarreeA": "2026-12-11T02:35:31.569Z"
+    },
+    {
+      "songId": 11646,
+      "titre": "J'irai où tu iras",
+      "artiste": "Céline Dion & Jean-Jacques Goldman",
+      "chanteur": "Leo",
+      "queueItemId": "d063dad6-6a1e-4482-b6ff-24e7fcac56cb",
+      "demarreeA": "2026-12-11T02:38:58.185Z"
+    },
+    {
+      "songId": 35016,
+      "titre": "Layla",
+      "artiste": "Derek and the Dominos",
+      "chanteur": "PL",
+      "queueItemId": "28fe835b-9f47-4737-b7b8-a8df6bfee0fd",
+      "demarreeA": "2026-12-11T02:42:22.914Z"
+    },
+    {
+      "songId": 71878,
+      "titre": "Zipette",
+      "artiste": "Ninho",
+      "chanteur": null,
+      "queueItemId": "2f2642a1-751d-4fb5-b6f6-edcbe7295d4d",
+      "demarreeA": "2026-12-11T02:44:36.857Z"
+    },
+    {
+      "songId": 70171,
+      "titre": "Stupeflip vite !!!",
+      "artiste": "Stupeflip & Cadillac",
+      "chanteur": "Obscure",
+      "queueItemId": "d549eb0f-aab6-4aa5-ad52-b422cbbdaa9b",
+      "demarreeA": "2026-12-11T02:47:37.051Z"
+    },
+    {
+      "songId": 47078,
+      "titre": "Color Gitano",
+      "artiste": "Kendji Girac",
+      "chanteur": null,
+      "queueItemId": "feb6a53a-b1d7-4905-9596-eedb72b3304e",
+      "demarreeA": "2026-12-11T02:51:03.371Z"
+    },
+    {
+      "songId": 9159,
+      "titre": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "artiste": "ABBA",
+      "chanteur": "Man",
+      "queueItemId": "b0c9597b-4fa0-4ba7-89bb-cfd6395e3d0c",
+      "demarreeA": "2026-12-11T02:54:35.548Z"
+    },
+    {
+      "songId": 19811,
+      "titre": "I Kissed a Girl",
+      "artiste": "Katy Perry",
+      "chanteur": "Obscure",
+      "queueItemId": "fe341644-fa01-4269-bd15-aea3ca5caa5b",
+      "demarreeA": "2026-12-11T02:59:04.360Z"
+    },
+    {
+      "songId": 44068,
+      "titre": "Instant Crush",
+      "artiste": "Daft Punk & Julian Casablancas",
+      "chanteur": "Fous",
+      "queueItemId": "60b88b35-c404-440c-8d19-e156be5cf86b",
+      "demarreeA": "2026-12-11T03:02:03.647Z"
+    }
+  ],
+  "fileActuelle": []
+}

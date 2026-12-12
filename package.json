@@ -1,0 +1,13 @@
+{
+    "name": "karafun-probe",
+    "version": "0.2.0",
+    "private": true,
+    "type": "module",
+    "description": "Prototype : écoute une session KaraFun Remote et enregistre les chansons chantées",
+    "engines": {
+        "node": ">=22"
+    },
+    "scripts": {
+        "start": "node probe.js"
+    }
+}
