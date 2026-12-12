@@ -1,2 +1,5 @@
 node_modules/
 dist/
+# pages d'erreur dumpées par probe.js en cas de blocage KaraFun
+debug-page.html
+**/debug-page.html
