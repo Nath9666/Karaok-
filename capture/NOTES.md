@@ -15,7 +15,7 @@ Données utiles par chanson : songId, titre, artiste, **qui l'a chantée**, tona
 
 ## 3. Historique
 Il n'y a pas d'historique côté KaraFun dans ce flux : la file ne contient que ce qui reste à chanter.
-=> Notre backend doit rester connecté pendant la soirée et noter chaque nouvelle `status.current`. C'est ce que fait `probe.js` (fichier `history.jsonl`).
+=> Notre backend doit rester connecté pendant la soirée et noter chaque nouvelle `status.current`. C'est ce que fait `probe.js` (fichier `soirees/<date>_<code>.json`).
 
 ## Points d'attention
 - Se connecter crée un participant visible dans la session (pseudo `karaoke-bot` par défaut).
