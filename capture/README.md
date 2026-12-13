@@ -4,7 +4,7 @@ Node 22+, aucune dépendance.
 
 ## 1. Enregistrer une soirée
 ```
-node probe.js 079802          # démarre à 22:30 (défaut)
+node probe.js 079802          # démarre tout de suite (défaut)
 node probe.js 079802 now      # démarre tout de suite
 node probe.js 079802 21:00    # démarre à 21:00
 ```
