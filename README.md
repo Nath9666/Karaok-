@@ -8,13 +8,14 @@ Le projet a deux parties :
 Scripts Node (sans dépendance, Node 22+) qui écoutent une session KaraFun Remote
 et enregistrent ce qui est chanté.
 - `probe.js <code> [HH:MM|now]` : se connecte à une session et enregistre la soirée dans `soirees/`.
-- `catalogue.js` : regroupe toutes les soirées dans `catalogue.json` (et le copie dans `app/public/`).
+- `base.js` : regroupe toutes les soirées dans une base `base.json` (chansons chantées et mises en file,
+  passages, demandes, chanteurs, soirées, et ce qui est en lecture) et la copie dans `app/public/`.
 
 Voir `capture/NOTES.md` pour le détail de l'API KaraFun (non officielle).
 
 ## `app/` — explorer les soirées
-Appli React (Vite) qui affiche le catalogue des chansons chantées : recherche, tri,
-filtre par chanteur. Lit `app/public/catalogue.json`.
+Appli React (Vite) qui affiche toutes les chansons des soirées (chantées ou seulement demandées) :
+recherche, tri, filtres, chanson en lecture et file d'attente. Lit `app/public/base.json`.
 
 ```
 cd app
