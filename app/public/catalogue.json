@@ -1,7 +1,7 @@
 {
-  "genereLe": "2026-12-12T15:47:11.180Z",
-  "nbSoireesLues": 2,
-  "nbChansons": 297,
+  "genereLe": "2026-12-13T04:13:38.481Z",
+  "nbSoireesLues": 3,
+  "nbChansons": 390,
   "chansons": [
     {
       "songId": 41659,
@@ -38,6 +38,60 @@
       "nbSoirees": 2
     },
     {
+      "songId": 11876,
+      "titre": "On s'attache",
+      "artiste": "Christophe Maé",
+      "foisChantee": 3,
+      "foisAjouteeEnFile": 3,
+      "soirees": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-13"
+      ],
+      "chanteurs": {
+        "...": 1,
+        "Lolo le gateau": 1
+      },
+      "premiere": "2026-12-10T22:36:12.093Z",
+      "derniere": "2026-12-13T03:47:49.848Z",
+      "nbSoirees": 3
+    },
+    {
+      "songId": 18179,
+      "titre": "Sarà perché ti amo",
+      "artiste": "Ricchi e Poveri",
+      "foisChantee": 3,
+      "foisAjouteeEnFile": 3,
+      "soirees": [
+        "2026-12-11",
+        "2026-12-13"
+      ],
+      "chanteurs": {
+        "QUEEN ": 1,
+        "Josi": 1,
+        "Cate": 1
+      },
+      "premiere": "2026-12-11T22:38:18.188Z",
+      "derniere": "2026-12-13T03:41:37.521Z",
+      "nbSoirees": 2
+    },
+    {
+      "songId": 112899,
+      "titre": "Jamaican (Bam Bam)",
+      "artiste": "Hugel & Solto",
+      "foisChantee": 3,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-13"
+      ],
+      "chanteurs": {},
+      "premiere": "2026-12-11T01:07:01.694Z",
+      "derniere": "2026-12-13T03:09:23.326Z",
+      "nbSoirees": 3
+    },
+    {
       "songId": 14315,
       "titre": "La gasolina",
       "artiste": "Daddy Yankee",
@@ -53,6 +107,25 @@
       "premiere": "2026-12-10T23:31:37.809Z",
       "derniere": "2026-12-12T00:01:33.407Z",
       "nbSoirees": 2
+    },
+    {
+      "songId": 37290,
+      "titre": "Vamos a la playa",
+      "artiste": "Loona (Carisma)",
+      "foisChantee": 3,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-13"
+      ],
+      "chanteurs": {
+        "Marianna": 1,
+        "KING": 1
+      },
+      "premiere": "2026-12-11T00:14:21.432Z",
+      "derniere": "2026-12-13T03:02:01.984Z",
+      "nbSoirees": 3
     },
     {
       "songId": 70004,
@@ -89,6 +162,91 @@
       "nbSoirees": 2
     },
     {
+      "songId": 25856,
+      "titre": "Dragostea din tei",
+      "artiste": "O-Zone",
+      "foisChantee": 2,
+      "foisAjouteeEnFile": 4,
+      "soirees": [
+        "2026-12-11"
+      ],
+      "chanteurs": {
+        "QUEEN": 1,
+        "Lolo le gateau": 1
+      },
+      "premiere": "2026-12-12T00:08:23.963Z",
+      "derniere": "2026-12-12T04:01:45.927Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 5980,
+      "titre": "Dernière danse",
+      "artiste": "Kyo",
+      "foisChantee": 2,
+      "foisAjouteeEnFile": 3,
+      "soirees": [
+        "2026-12-11",
+        "2026-12-13"
+      ],
+      "chanteurs": {
+        "LA DERNIERE": 1
+      },
+      "premiere": "2026-12-12T04:08:31.753Z",
+      "derniere": "2026-12-13T04:09:21.536Z",
+      "nbSoirees": 2
+    },
+    {
+      "songId": 14311,
+      "titre": "Il avait les mots",
+      "artiste": "Sheryfa Luna",
+      "foisChantee": 2,
+      "foisAjouteeEnFile": 3,
+      "soirees": [
+        "2026-12-11",
+        "2026-12-13"
+      ],
+      "chanteurs": {
+        "Hop la": 1,
+        "Amber": 1
+      },
+      "premiere": "2026-12-12T03:28:16.539Z",
+      "derniere": "2026-12-13T03:37:57.858Z",
+      "nbSoirees": 2
+    },
+    {
+      "songId": 8171,
+      "titre": "J't'emmène au vent",
+      "artiste": "Louise Attaque",
+      "foisChantee": 2,
+      "foisAjouteeEnFile": 3,
+      "soirees": [
+        "2026-12-11",
+        "2026-12-13"
+      ],
+      "chanteurs": {
+        "Le S": 1,
+        "Bajam": 1
+      },
+      "premiere": "2026-12-11T23:49:31.828Z",
+      "derniere": "2026-12-13T03:34:52.676Z",
+      "nbSoirees": 2
+    },
+    {
+      "songId": 40221,
+      "titre": "Wati by Night",
+      "artiste": "Sexion d'Assaut & Dry",
+      "foisChantee": 2,
+      "foisAjouteeEnFile": 3,
+      "soirees": [
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "chanteurs": {},
+      "premiere": "2026-12-11T00:21:00.791Z",
+      "derniere": "2026-12-11T23:45:56.536Z",
+      "nbSoirees": 2
+    },
+    {
       "songId": 5919,
       "titre": "...Baby One More Time",
       "artiste": "Britney Spears",
@@ -105,6 +263,41 @@
       "nbSoirees": 1
     },
     {
+      "songId": 55731,
+      "titre": "À nos souvenirs",
+      "artiste": "Trois Cafés Gourmands",
+      "foisChantee": 2,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "chanteurs": {
+        "Edhec": 1
+      },
+      "premiere": "2026-12-11T02:06:35.334Z",
+      "derniere": "2026-12-12T01:43:43.308Z",
+      "nbSoirees": 2
+    },
+    {
+      "songId": 47571,
+      "titre": "Andalouse",
+      "artiste": "Kendji Girac",
+      "foisChantee": 2,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "chanteurs": {
+        "Leo": 1,
+        "Ala.": 1
+      },
+      "premiere": "2026-12-10T23:38:30.444Z",
+      "derniere": "2026-12-11T23:38:34.694Z",
+      "nbSoirees": 2
+    },
+    {
       "songId": 12689,
       "titre": "Beat It",
       "artiste": "Michael Jackson",
@@ -116,23 +309,6 @@
       "chanteurs": {},
       "premiere": "2026-12-11T23:22:34.407Z",
       "derniere": "2026-12-12T03:45:50.067Z",
-      "nbSoirees": 1
-    },
-    {
-      "songId": 25856,
-      "titre": "Dragostea din tei",
-      "artiste": "O-Zone",
-      "foisChantee": 2,
-      "foisAjouteeEnFile": 2,
-      "soirees": [
-        "2026-12-11"
-      ],
-      "chanteurs": {
-        "QUEEN": 1,
-        "Lolo le gateau": 1
-      },
-      "premiere": "2026-12-12T00:08:23.963Z",
-      "derniere": "2026-12-12T04:01:45.927Z",
       "nbSoirees": 1
     },
     {
@@ -170,6 +346,37 @@
       "nbSoirees": 1
     },
     {
+      "songId": 8164,
+      "titre": "Les démons de minuit",
+      "artiste": "Images",
+      "foisChantee": 2,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-11",
+        "2026-12-13"
+      ],
+      "chanteurs": {},
+      "premiere": "2026-12-12T00:37:21.172Z",
+      "derniere": "2026-12-13T03:23:51.528Z",
+      "nbSoirees": 2
+    },
+    {
+      "songId": 112807,
+      "titre": "Maladie",
+      "artiste": "Mauvais Djo",
+      "foisChantee": 2,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-10"
+      ],
+      "chanteurs": {
+        "Meufs du 10": 1
+      },
+      "premiere": "2026-12-10T22:52:40.814Z",
+      "derniere": "2026-12-11T00:31:01.296Z",
+      "nbSoirees": 1
+    },
+    {
       "songId": 90669,
       "titre": "melodrama",
       "artiste": "Disiz & Theodora",
@@ -204,35 +411,20 @@
       "nbSoirees": 2
     },
     {
-      "songId": 18179,
-      "titre": "Sarà perché ti amo",
-      "artiste": "Ricchi e Poveri",
+      "songId": 19896,
+      "titre": "Suavemente (Merengue)",
+      "artiste": "Elvis Crespo",
       "foisChantee": 2,
       "foisAjouteeEnFile": 2,
       "soirees": [
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-13"
       ],
       "chanteurs": {
-        "QUEEN ": 1,
-        "Josi": 1
+        ".": 2
       },
-      "premiere": "2026-12-11T22:38:18.188Z",
-      "derniere": "2026-12-12T01:40:43.157Z",
-      "nbSoirees": 1
-    },
-    {
-      "songId": 40221,
-      "titre": "Wati by Night",
-      "artiste": "Sexion d'Assaut & Dry",
-      "foisChantee": 2,
-      "foisAjouteeEnFile": 2,
-      "soirees": [
-        "2026-12-10",
-        "2026-12-11"
-      ],
-      "chanteurs": {},
-      "premiere": "2026-12-11T00:21:00.791Z",
-      "derniere": "2026-12-11T23:45:56.536Z",
+      "premiere": "2026-12-12T03:43:03.716Z",
+      "derniere": "2026-12-13T02:57:53.050Z",
       "nbSoirees": 2
     },
     {
@@ -248,41 +440,6 @@
       "chanteurs": {},
       "premiere": "2026-12-11T00:59:42.131Z",
       "derniere": "2026-12-11T21:47:55.362Z",
-      "nbSoirees": 2
-    },
-    {
-      "songId": 55731,
-      "titre": "À nos souvenirs",
-      "artiste": "Trois Cafés Gourmands",
-      "foisChantee": 2,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-10",
-        "2026-12-11"
-      ],
-      "chanteurs": {
-        "Edhec": 1
-      },
-      "premiere": "2026-12-11T02:06:35.334Z",
-      "derniere": "2026-12-12T01:43:43.308Z",
-      "nbSoirees": 2
-    },
-    {
-      "songId": 47571,
-      "titre": "Andalouse",
-      "artiste": "Kendji Girac",
-      "foisChantee": 2,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-10",
-        "2026-12-11"
-      ],
-      "chanteurs": {
-        "Leo": 1,
-        "Ala.": 1
-      },
-      "premiere": "2026-12-10T23:38:30.444Z",
-      "derniere": "2026-12-11T23:38:34.694Z",
       "nbSoirees": 2
     },
     {
@@ -384,21 +541,6 @@
       "nbSoirees": 2
     },
     {
-      "songId": 112899,
-      "titre": "Jamaican (Bam Bam)",
-      "artiste": "Hugel & Solto",
-      "foisChantee": 2,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-10",
-        "2026-12-11"
-      ],
-      "chanteurs": {},
-      "premiere": "2026-12-11T01:07:01.694Z",
-      "derniere": "2026-12-12T03:16:18.813Z",
-      "nbSoirees": 2
-    },
-    {
       "songId": 47287,
       "titre": "La Isla Bonita",
       "artiste": "Latin Lovers (Nuno Resende & Julio Iglesias Jr.)",
@@ -412,6 +554,22 @@
       "premiere": "2026-12-11T02:12:21.815Z",
       "derniere": "2026-12-12T03:39:49.484Z",
       "nbSoirees": 2
+    },
+    {
+      "songId": 39625,
+      "titre": "Le sens de la vie",
+      "artiste": "Tal",
+      "foisChantee": 2,
+      "foisAjouteeEnFile": 1,
+      "soirees": [
+        "2026-12-10"
+      ],
+      "chanteurs": {
+        "PALATA": 1
+      },
+      "premiere": "2026-12-10T23:22:46.757Z",
+      "derniere": "2026-12-11T01:42:36.779Z",
+      "nbSoirees": 1
     },
     {
       "songId": 83383,
@@ -429,20 +587,21 @@
       "nbSoirees": 2
     },
     {
-      "songId": 112807,
-      "titre": "Maladie",
-      "artiste": "Mauvais Djo",
+      "songId": 7302,
+      "titre": "Mamma Mia",
+      "artiste": "ABBA",
       "foisChantee": 2,
       "foisAjouteeEnFile": 1,
       "soirees": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-13"
       ],
       "chanteurs": {
-        "Meufs du 10": 1
+        "Le schlong de D": 1
       },
-      "premiere": "2026-12-10T22:52:40.814Z",
-      "derniere": "2026-12-11T00:31:01.296Z",
-      "nbSoirees": 1
+      "premiere": "2026-12-10T23:43:45.911Z",
+      "derniere": "2026-12-13T03:54:43.912Z",
+      "nbSoirees": 2
     },
     {
       "songId": 79264,
@@ -462,22 +621,21 @@
       "nbSoirees": 2
     },
     {
-      "songId": 11876,
-      "titre": "On s'attache",
-      "artiste": "Christophe Maé",
+      "songId": 85918,
+      "titre": "NUEVAYoL",
+      "artiste": "Bad Bunny",
       "foisChantee": 2,
       "foisAjouteeEnFile": 1,
       "soirees": [
-        "2026-12-10",
-        "2026-12-11"
+        "2026-12-10"
       ],
       "chanteurs": {
-        "...": 1,
-        "Lolo le gateau": 1
+        "Doble D": 1,
+        "Baptiste": 1
       },
-      "premiere": "2026-12-10T22:36:12.093Z",
-      "derniere": "2026-12-12T02:13:10.255Z",
-      "nbSoirees": 2
+      "premiere": "2026-12-11T00:04:47.421Z",
+      "derniere": "2026-12-11T02:32:27.203Z",
+      "nbSoirees": 1
     },
     {
       "songId": 106461,
@@ -567,24 +725,6 @@
       "nbSoirees": 2
     },
     {
-      "songId": 37290,
-      "titre": "Vamos a la playa",
-      "artiste": "Loona (Carisma)",
-      "foisChantee": 2,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-10",
-        "2026-12-11"
-      ],
-      "chanteurs": {
-        "Marianna": 1,
-        "KING": 1
-      },
-      "premiere": "2026-12-11T00:14:21.432Z",
-      "derniere": "2026-12-12T00:20:09.985Z",
-      "nbSoirees": 2
-    },
-    {
       "songId": 47078,
       "titre": "Color Gitano",
       "artiste": "Kendji Girac",
@@ -598,39 +738,6 @@
       },
       "premiere": "2026-12-10T23:15:24.791Z",
       "derniere": "2026-12-11T02:51:03.371Z",
-      "nbSoirees": 1
-    },
-    {
-      "songId": 39625,
-      "titre": "Le sens de la vie",
-      "artiste": "Tal",
-      "foisChantee": 2,
-      "foisAjouteeEnFile": 0,
-      "soirees": [
-        "2026-12-10"
-      ],
-      "chanteurs": {
-        "PALATA": 1
-      },
-      "premiere": "2026-12-10T23:22:46.757Z",
-      "derniere": "2026-12-11T01:42:36.779Z",
-      "nbSoirees": 1
-    },
-    {
-      "songId": 85918,
-      "titre": "NUEVAYoL",
-      "artiste": "Bad Bunny",
-      "foisChantee": 2,
-      "foisAjouteeEnFile": 0,
-      "soirees": [
-        "2026-12-10"
-      ],
-      "chanteurs": {
-        "Doble D": 1,
-        "Baptiste": 1
-      },
-      "premiere": "2026-12-11T00:04:47.421Z",
-      "derniere": "2026-12-11T02:32:27.203Z",
       "nbSoirees": 1
     },
     {
@@ -648,6 +755,84 @@
       "nbSoirees": 1
     },
     {
+      "songId": 70624,
+      "titre": "La vie qu'on mène",
+      "artiste": "Ninho",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 7,
+      "soirees": [
+        "2026-12-11"
+      ],
+      "chanteurs": {
+        "Lolo": 1
+      },
+      "premiere": "2026-12-11T21:54:50.359Z",
+      "derniere": "2026-12-11T21:54:50.359Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 20470,
+      "titre": "Le chasseur",
+      "artiste": "Michel Delpech",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 4,
+      "soirees": [
+        "2026-12-13"
+      ],
+      "chanteurs": {
+        "Bajam": 1
+      },
+      "premiere": "2026-12-13T03:44:37.664Z",
+      "derniere": "2026-12-13T03:44:37.664Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 23290,
+      "titre": "Dans les yeux d'Emilie",
+      "artiste": "Joe Dassin",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 3,
+      "soirees": [
+        "2026-12-11"
+      ],
+      "chanteurs": {
+        "Alex117": 1
+      },
+      "premiere": "2026-12-12T00:26:34.867Z",
+      "derniere": "2026-12-12T00:26:34.867Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 11646,
+      "titre": "J'irai où tu iras",
+      "artiste": "Céline Dion & Jean-Jacques Goldman",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 3,
+      "soirees": [
+        "2026-12-10"
+      ],
+      "chanteurs": {
+        "Leo": 1
+      },
+      "premiere": "2026-12-11T02:38:58.185Z",
+      "derniere": "2026-12-11T02:38:58.185Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 21629,
+      "titre": "Les Corons",
+      "artiste": "Pierre Bachelet",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 3,
+      "soirees": [
+        "2026-12-13"
+      ],
+      "chanteurs": {},
+      "premiere": "2026-12-13T04:01:37.275Z",
+      "derniere": "2026-12-13T04:01:37.275Z",
+      "nbSoirees": 1
+    },
+    {
       "songId": 62308,
       "titre": "Scarface",
       "artiste": "Booba",
@@ -661,6 +846,38 @@
       },
       "premiere": "2026-12-11T21:30:54.304Z",
       "derniere": "2026-12-11T21:30:54.304Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 82194,
+      "titre": "Si antes te hubiera conocido",
+      "artiste": "Karol G",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 3,
+      "soirees": [
+        "2026-12-11"
+      ],
+      "chanteurs": {
+        "Hviby": 1
+      },
+      "premiere": "2026-12-12T03:06:25.011Z",
+      "derniere": "2026-12-12T03:06:25.011Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 39993,
+      "titre": "Starships",
+      "artiste": "Nicki Minaj",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 3,
+      "soirees": [
+        "2026-12-11"
+      ],
+      "chanteurs": {
+        "Yung Gambling": 1
+      },
+      "premiere": "2026-12-11T21:51:17.642Z",
+      "derniere": "2026-12-11T21:51:17.642Z",
       "nbSoirees": 1
     },
     {
@@ -712,51 +929,83 @@
       "nbSoirees": 1
     },
     {
-      "songId": 23290,
-      "titre": "Dans les yeux d'Emilie",
-      "artiste": "Joe Dassin",
+      "songId": 11902,
+      "titre": "Confessions nocturnes",
+      "artiste": "Diam's & Vitaa",
       "foisChantee": 1,
       "foisAjouteeEnFile": 2,
       "soirees": [
-        "2026-12-11"
+        "2026-12-10"
       ],
       "chanteurs": {
-        "Alex117": 1
+        "Meufs du 10": 1
       },
-      "premiere": "2026-12-12T00:26:34.867Z",
-      "derniere": "2026-12-12T00:26:34.867Z",
+      "premiere": "2026-12-11T01:37:14.481Z",
+      "derniere": "2026-12-11T01:37:14.481Z",
       "nbSoirees": 1
     },
     {
-      "songId": 8171,
-      "titre": "J't'emmène au vent",
-      "artiste": "Louise Attaque",
+      "songId": 20788,
+      "titre": "Hot n Cold",
+      "artiste": "Katy Perry",
       "foisChantee": 1,
       "foisAjouteeEnFile": 2,
       "soirees": [
-        "2026-12-11"
+        "2026-12-13"
       ],
       "chanteurs": {
-        "Le S": 1
+        "Bajam": 1
       },
-      "premiere": "2026-12-11T23:49:31.828Z",
-      "derniere": "2026-12-11T23:49:31.828Z",
+      "premiere": "2026-12-13T03:51:03.757Z",
+      "derniere": "2026-12-13T03:51:03.757Z",
       "nbSoirees": 1
     },
     {
-      "songId": 70624,
-      "titre": "La vie qu'on mène",
-      "artiste": "Ninho",
+      "songId": 12297,
+      "titre": "La boulette (génération nan nan)",
+      "artiste": "Diam's",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-13"
+      ],
+      "chanteurs": {
+        "rico": 1
+      },
+      "premiere": "2026-12-13T03:31:24.944Z",
+      "derniere": "2026-12-13T03:31:24.944Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 11022,
+      "titre": "La tribu de Dana",
+      "artiste": "Manau",
       "foisChantee": 1,
       "foisAjouteeEnFile": 2,
       "soirees": [
         "2026-12-11"
       ],
       "chanteurs": {
-        "Lolo": 1
+        "Lulu": 1
       },
-      "premiere": "2026-12-11T21:54:50.359Z",
-      "derniere": "2026-12-11T21:54:50.359Z",
+      "premiere": "2026-12-12T01:02:38.285Z",
+      "derniere": "2026-12-12T01:02:38.285Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 68578,
+      "titre": "Laissez-moi danser (Monday, Tuesday)",
+      "artiste": "Dalida",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-13"
+      ],
+      "chanteurs": {
+        "Clara Baley": 1
+      },
+      "premiere": "2026-12-13T03:12:02.689Z",
+      "derniere": "2026-12-13T03:12:02.689Z",
       "nbSoirees": 1
     },
     {
@@ -776,6 +1025,38 @@
       "nbSoirees": 1
     },
     {
+      "songId": 5091,
+      "titre": "Ma philosophie",
+      "artiste": "Amel Bent",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-11"
+      ],
+      "chanteurs": {
+        "ChriChri": 1
+      },
+      "premiere": "2026-12-12T02:34:31.668Z",
+      "derniere": "2026-12-12T02:34:31.668Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 8734,
+      "titre": "Mambo No. 5",
+      "artiste": "Lou Bega",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-11"
+      ],
+      "chanteurs": {
+        "Inés Atemir": 1
+      },
+      "premiere": "2026-12-12T00:33:42.083Z",
+      "derniere": "2026-12-12T00:33:42.083Z",
+      "nbSoirees": 1
+    },
+    {
       "songId": 14472,
       "titre": "Mourir sur scène",
       "artiste": "Dalida",
@@ -789,22 +1070,6 @@
       },
       "premiere": "2026-12-12T02:09:44.163Z",
       "derniere": "2026-12-12T02:09:44.163Z",
-      "nbSoirees": 1
-    },
-    {
-      "songId": 39993,
-      "titre": "Starships",
-      "artiste": "Nicki Minaj",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 2,
-      "soirees": [
-        "2026-12-11"
-      ],
-      "chanteurs": {
-        "Yung Gambling": 1
-      },
-      "premiere": "2026-12-11T21:51:17.642Z",
-      "derniere": "2026-12-11T21:51:17.642Z",
       "nbSoirees": 1
     },
     {
@@ -824,6 +1089,64 @@
       "nbSoirees": 1
     },
     {
+      "songId": 31485,
+      "titre": "Tic, Tic Tac",
+      "artiste": "Carrapicho",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-11"
+      ],
+      "chanteurs": {},
+      "premiere": "2026-12-12T01:30:27.808Z",
+      "derniere": "2026-12-12T01:30:27.808Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 12208,
+      "titre": "Umbrella",
+      "artiste": "Rihanna & Jay-Z",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-11"
+      ],
+      "chanteurs": {
+        "Nic C": 1
+      },
+      "premiere": "2026-12-12T01:26:12.055Z",
+      "derniere": "2026-12-12T01:26:12.055Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 19004,
+      "titre": "When Love Takes Over",
+      "artiste": "David Guetta & Kelly Rowland",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 2,
+      "soirees": [
+        "2026-12-13"
+      ],
+      "chanteurs": {},
+      "premiere": "2026-12-13T03:58:27.112Z",
+      "derniere": "2026-12-13T03:58:27.112Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 12176,
+      "titre": "3 nuits par semaine",
+      "artiste": "Indochine",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 1,
+      "soirees": [
+        "2026-12-13"
+      ],
+      "chanteurs": {},
+      "premiere": "2026-12-13T03:19:11.135Z",
+      "derniere": "2026-12-13T03:19:11.135Z",
+      "nbSoirees": 1
+    },
+    {
       "songId": 12039,
       "titre": "Aïcha",
       "artiste": "Khaled",
@@ -840,6 +1163,20 @@
       "nbSoirees": 1
     },
     {
+      "songId": 5099,
+      "titre": "Alexandrie Alexandra",
+      "artiste": "Claude François",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 1,
+      "soirees": [
+        "2026-12-13"
+      ],
+      "chanteurs": {},
+      "premiere": "2026-12-13T03:05:01.165Z",
+      "derniere": "2026-12-13T03:05:01.165Z",
+      "nbSoirees": 1
+    },
+    {
       "songId": 17574,
       "titre": "American Boy",
       "artiste": "Estelle & Kanye West",
@@ -853,6 +1190,22 @@
       },
       "premiere": "2026-12-11T23:56:52.695Z",
       "derniere": "2026-12-11T23:56:52.695Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 86062,
+      "titre": "BAILE INoLVIDABLE",
+      "artiste": "Bad Bunny",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 1,
+      "soirees": [
+        "2026-12-10"
+      ],
+      "chanteurs": {
+        "Doble D": 1
+      },
+      "premiere": "2026-12-10T23:47:19.998Z",
+      "derniere": "2026-12-10T23:47:19.998Z",
       "nbSoirees": 1
     },
     {
@@ -948,6 +1301,20 @@
       "nbSoirees": 1
     },
     {
+      "songId": 37486,
+      "titre": "ChatRoulette",
+      "artiste": "Max Boublil & Sophie Favier",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 1,
+      "soirees": [
+        "2026-12-13"
+      ],
+      "chanteurs": {},
+      "premiere": "2026-12-13T02:57:44.171Z",
+      "derniere": "2026-12-13T02:57:44.171Z",
+      "nbSoirees": 1
+    },
+    {
       "songId": 86082,
       "titre": "Ciel",
       "artiste": "GIMS",
@@ -964,22 +1331,6 @@
       "nbSoirees": 1
     },
     {
-      "songId": 11902,
-      "titre": "Confessions nocturnes",
-      "artiste": "Diam's & Vitaa",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-10"
-      ],
-      "chanteurs": {
-        "Meufs du 10": 1
-      },
-      "premiere": "2026-12-11T01:37:14.481Z",
-      "derniere": "2026-12-11T01:37:14.481Z",
-      "nbSoirees": 1
-    },
-    {
       "songId": 14326,
       "titre": "Dale don dale",
       "artiste": "Don Omar & Glory",
@@ -993,22 +1344,6 @@
       },
       "premiere": "2026-12-12T00:30:06.831Z",
       "derniere": "2026-12-12T00:30:06.831Z",
-      "nbSoirees": 1
-    },
-    {
-      "songId": 5980,
-      "titre": "Dernière danse",
-      "artiste": "Kyo",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-11"
-      ],
-      "chanteurs": {
-        "LA DERNIERE": 1
-      },
-      "premiere": "2026-12-12T04:08:31.753Z",
-      "derniere": "2026-12-12T04:08:31.753Z",
       "nbSoirees": 1
     },
     {
@@ -1108,6 +1443,20 @@
       "nbSoirees": 1
     },
     {
+      "songId": 19829,
+      "titre": "Femme que j'aime",
+      "artiste": "Jean-Luc Lahaye",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 1,
+      "soirees": [
+        "2026-12-13"
+      ],
+      "chanteurs": {},
+      "premiere": "2026-12-13T04:05:37.407Z",
+      "derniere": "2026-12-13T04:05:37.407Z",
+      "nbSoirees": 1
+    },
+    {
       "songId": 47548,
       "titre": "Fireball",
       "artiste": "Pitbull & John Ryan",
@@ -1121,6 +1470,20 @@
       },
       "premiere": "2026-12-12T02:58:06.552Z",
       "derniere": "2026-12-12T02:58:06.552Z",
+      "nbSoirees": 1
+    },
+    {
+      "songId": 45411,
+      "titre": "Game Over",
+      "artiste": "Vitaa & GIMS",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 1,
+      "soirees": [
+        "2026-12-13"
+      ],
+      "chanteurs": {},
+      "premiere": "2026-12-13T03:15:49.887Z",
+      "derniere": "2026-12-13T03:15:49.887Z",
       "nbSoirees": 1
     },
     {
@@ -1170,6 +1533,20 @@
       "nbSoirees": 1
     },
     {
+      "songId": 23430,
+      "titre": "I Gotta Feeling",
+      "artiste": "Black Eyed Peas",
+      "foisChantee": 1,
+      "foisAjouteeEnFile": 1,
+      "soirees": [
+        "2026-12-13"
+      ],
+      "chanteurs": {},
+      "premiere": "2026-12-13T03:27:19.729Z",
+      "derniere": "2026-12-13T03:27:19.729Z",
+      "nbSoirees": 1
+    },
+    {
       "songId": 43230,
       "titre": "I Love It",
       "artiste": "Icona Pop & Charli XCX",
@@ -1202,22 +1579,6 @@
       "nbSoirees": 1
     },
     {
-      "songId": 14311,
-      "titre": "Il avait les mots",
-      "artiste": "Sheryfa Luna",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-11"
-      ],
-      "chanteurs": {
-        "Hop la": 1
-      },
-      "premiere": "2026-12-12T03:28:16.539Z",
-      "derniere": "2026-12-12T03:28:16.539Z",
-      "nbSoirees": 1
-    },
-    {
       "songId": 89616,
       "titre": "ILS ME RIENT TOUS AU NEZ",
       "artiste": "Theodora",
@@ -1229,22 +1590,6 @@
       "chanteurs": {},
       "premiere": "2026-12-11T21:57:22.225Z",
       "derniere": "2026-12-11T21:57:22.225Z",
-      "nbSoirees": 1
-    },
-    {
-      "songId": 11646,
-      "titre": "J'irai où tu iras",
-      "artiste": "Céline Dion & Jean-Jacques Goldman",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-10"
-      ],
-      "chanteurs": {
-        "Leo": 1
-      },
-      "premiere": "2026-12-11T02:38:58.185Z",
-      "derniere": "2026-12-11T02:38:58.185Z",
       "nbSoirees": 1
     },
     {
@@ -1262,33 +1607,19 @@
       "nbSoirees": 1
     },
     {
-      "songId": 11022,
-      "titre": "La tribu de Dana",
-      "artiste": "Manau",
+      "songId": 43983,
+      "titre": "La dernière danse (ne rentre pas chez toi ce soir)",
+      "artiste": "Slaï",
       "foisChantee": 1,
       "foisAjouteeEnFile": 1,
       "soirees": [
-        "2026-12-11"
+        "2026-12-13"
       ],
       "chanteurs": {
-        "Lulu": 1
+        "Lili": 1
       },
-      "premiere": "2026-12-12T01:02:38.285Z",
-      "derniere": "2026-12-12T01:02:38.285Z",
-      "nbSoirees": 1
-    },
-    {
-      "songId": 8164,
-      "titre": "Les démons de minuit",
-      "artiste": "Images",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-11"
-      ],
-      "chanteurs": {},
-      "premiere": "2026-12-12T00:37:21.172Z",
-      "derniere": "2026-12-12T00:37:21.172Z",
+      "premiere": "2026-12-13T03:50:42.046Z",
+      "derniere": "2026-12-13T03:50:42.046Z",
       "nbSoirees": 1
     },
     {
@@ -1340,22 +1671,6 @@
       "nbSoirees": 1
     },
     {
-      "songId": 5091,
-      "titre": "Ma philosophie",
-      "artiste": "Amel Bent",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-11"
-      ],
-      "chanteurs": {
-        "ChriChri": 1
-      },
-      "premiere": "2026-12-12T02:34:31.668Z",
-      "derniere": "2026-12-12T02:34:31.668Z",
-      "nbSoirees": 1
-    },
-    {
       "songId": 46664,
       "titre": "Magic in the Air",
       "artiste": "Magic System & Ahmed Chawki",
@@ -1369,22 +1684,6 @@
       },
       "premiere": "2026-12-12T00:51:17.510Z",
       "derniere": "2026-12-12T00:51:17.510Z",
-      "nbSoirees": 1
-    },
-    {
-      "songId": 8734,
-      "titre": "Mambo No. 5",
-      "artiste": "Lou Bega",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-11"
-      ],
-      "chanteurs": {
-        "Inés Atemir": 1
-      },
-      "premiere": "2026-12-12T00:33:42.083Z",
-      "derniere": "2026-12-12T00:33:42.083Z",
       "nbSoirees": 1
     },
     {
@@ -1604,19 +1903,19 @@
       "nbSoirees": 1
     },
     {
-      "songId": 82194,
-      "titre": "Si antes te hubiera conocido",
-      "artiste": "Karol G",
+      "songId": 101632,
+      "titre": "Sexy Nana",
+      "artiste": "Aya Nakamura & La Rvfleuze",
       "foisChantee": 1,
       "foisAjouteeEnFile": 1,
       "soirees": [
-        "2026-12-11"
+        "2026-12-10"
       ],
       "chanteurs": {
-        "Hviby": 1
+        "Meufs du 10": 1
       },
-      "premiere": "2026-12-12T03:06:25.011Z",
-      "derniere": "2026-12-12T03:06:25.011Z",
+      "premiere": "2026-12-10T23:03:34.802Z",
+      "derniere": "2026-12-10T23:03:34.802Z",
       "nbSoirees": 1
     },
     {
@@ -1633,22 +1932,6 @@
       },
       "premiere": "2026-12-11T23:04:55.316Z",
       "derniere": "2026-12-11T23:04:55.316Z",
-      "nbSoirees": 1
-    },
-    {
-      "songId": 19896,
-      "titre": "Suavemente (Merengue)",
-      "artiste": "Elvis Crespo",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-11"
-      ],
-      "chanteurs": {
-        ".": 1
-      },
-      "premiere": "2026-12-12T03:43:03.716Z",
-      "derniere": "2026-12-12T03:43:03.716Z",
       "nbSoirees": 1
     },
     {
@@ -1730,20 +2013,6 @@
       "nbSoirees": 1
     },
     {
-      "songId": 31485,
-      "titre": "Tic, Tic Tac",
-      "artiste": "Carrapicho",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-11"
-      ],
-      "chanteurs": {},
-      "premiere": "2026-12-12T01:30:27.808Z",
-      "derniere": "2026-12-12T01:30:27.808Z",
-      "nbSoirees": 1
-    },
-    {
       "songId": 25855,
       "titre": "TiK ToK",
       "artiste": "Kesha",
@@ -1789,22 +2058,6 @@
       },
       "premiere": "2026-12-12T02:02:05.549Z",
       "derniere": "2026-12-12T02:02:05.549Z",
-      "nbSoirees": 1
-    },
-    {
-      "songId": 12208,
-      "titre": "Umbrella",
-      "artiste": "Rihanna & Jay-Z",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 1,
-      "soirees": [
-        "2026-12-11"
-      ],
-      "chanteurs": {
-        "Nic C": 1
-      },
-      "premiere": "2026-12-12T01:26:12.055Z",
-      "derniere": "2026-12-12T01:26:12.055Z",
       "nbSoirees": 1
     },
     {
@@ -1901,22 +2154,6 @@
       },
       "premiere": "2026-12-11T01:50:11.595Z",
       "derniere": "2026-12-11T01:50:11.595Z",
-      "nbSoirees": 1
-    },
-    {
-      "songId": 86062,
-      "titre": "BAILE INoLVIDABLE",
-      "artiste": "Bad Bunny",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 0,
-      "soirees": [
-        "2026-12-10"
-      ],
-      "chanteurs": {
-        "Doble D": 1
-      },
-      "premiere": "2026-12-10T23:47:19.998Z",
-      "derniere": "2026-12-10T23:47:19.998Z",
       "nbSoirees": 1
     },
     {
@@ -2136,22 +2373,6 @@
       "nbSoirees": 1
     },
     {
-      "songId": 7302,
-      "titre": "Mamma Mia",
-      "artiste": "ABBA",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 0,
-      "soirees": [
-        "2026-12-10"
-      ],
-      "chanteurs": {
-        "Le schlong de D": 1
-      },
-      "premiere": "2026-12-10T23:43:45.911Z",
-      "derniere": "2026-12-10T23:43:45.911Z",
-      "nbSoirees": 1
-    },
-    {
       "songId": 5459,
       "titre": "Money, Money, Money",
       "artiste": "ABBA",
@@ -2260,22 +2481,6 @@
       "nbSoirees": 1
     },
     {
-      "songId": 101632,
-      "titre": "Sexy Nana",
-      "artiste": "Aya Nakamura & La Rvfleuze",
-      "foisChantee": 1,
-      "foisAjouteeEnFile": 0,
-      "soirees": [
-        "2026-12-10"
-      ],
-      "chanteurs": {
-        "Meufs du 10": 1
-      },
-      "premiere": "2026-12-10T23:03:34.802Z",
-      "derniere": "2026-12-10T23:03:34.802Z",
-      "nbSoirees": 1
-    },
-    {
       "songId": 70171,
       "titre": "Stupeflip vite !!!",
       "artiste": "Stupeflip & Cadillac",
@@ -2352,9 +2557,213 @@
       "nbSoirees": 1
     },
     {
+      "songId": 73646,
+      "titre": "92i Veyron",
+      "artiste": "Booba",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 4,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 59399,
+      "titre": "Callaita",
+      "artiste": "Bad Bunny & Tainy",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 3,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 57273,
+      "titre": "Fucked With An Anchor",
+      "artiste": "Alestorm",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 3,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 12400,
+      "titre": "Les lacs du Connemara",
+      "artiste": "Michel Sardou",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 3,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 21891,
+      "titre": "Addictions",
+      "artiste": "Superbus",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 5132,
+      "titre": "Allumer le feu",
+      "artiste": "Johnny Hallyday",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 10433,
+      "titre": "Ces soirées-là",
+      "artiste": "Yannick",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 85938,
+      "titre": "DtMF",
+      "artiste": "Bad Bunny",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 114423,
+      "titre": "Flower in a Hurricane",
+      "artiste": "Grand Theft Auto VI",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 66797,
+      "titre": "I Don't Fuck with You",
+      "artiste": "Big Sean & E-40",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 20435,
+      "titre": "L'Italiano",
+      "artiste": "Toto Cutugno",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 11524,
       "titre": "Last Christmas",
       "artiste": "Wham!",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 12293,
+      "titre": "Le chanteur",
+      "artiste": "Daniel Balavoine",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 11975,
+      "titre": "Le lundi au soleil",
+      "artiste": "Claude François",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 102466,
+      "titre": "Pilé",
+      "artiste": "Mauvais Djo",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 15513,
+      "titre": "Pour Some Sugar on Me",
+      "artiste": "Def Leppard",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 5616,
+      "titre": "Somewhere Only We Know",
+      "artiste": "Keane",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 2,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 11335,
+      "titre": "Wonderwall",
+      "artiste": "Oasis",
       "foisChantee": 0,
       "foisAjouteeEnFile": 2,
       "soirees": [],
@@ -2388,9 +2797,45 @@
       "nbSoirees": 0
     },
     {
-      "songId": 73646,
-      "titre": "92i Veyron",
-      "artiste": "Booba",
+      "songId": 19192,
+      "titre": "99 Luftballons",
+      "artiste": "Nena",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 22809,
+      "titre": "A far l'amore comincia tu",
+      "artiste": "Raffaella Carrà",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 91605,
+      "titre": "A7",
+      "artiste": "SCH",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 52233,
+      "titre": "Adrenalina",
+      "artiste": "Ricky Martin & Jennifer Lopez & Wisin",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2436,9 +2881,45 @@
       "nbSoirees": 0
     },
     {
+      "songId": 80987,
+      "titre": "Alta marea",
+      "artiste": "Antonello Venditti",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 61036,
+      "titre": "Amarillo",
+      "artiste": "J Balvin",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 32107,
       "titre": "Amazing",
       "artiste": "Inna",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 19838,
+      "titre": "Amor de mis amores",
+      "artiste": "Paco",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2496,6 +2977,54 @@
       "nbSoirees": 0
     },
     {
+      "songId": 88542,
+      "titre": "Baddies",
+      "artiste": "Aya Nakamura & Joé Dwèt Filé",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 57888,
+      "titre": "Baila Baila Baila",
+      "artiste": "Ozuna",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 74493,
+      "titre": "Balader",
+      "artiste": "Soolking & Niska",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 66324,
+      "titre": "Bande organisée",
+      "artiste": "Jul & SCH, Kofs, Naps, Soso Maness, Elams, Houari & Solda",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 13008,
       "titre": "Barbie Girl",
       "artiste": "Aqua",
@@ -2511,6 +3040,42 @@
       "songId": 52644,
       "titre": "Believer",
       "artiste": "Imagine Dragons",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 56332,
+      "titre": "Bella ciao",
+      "artiste": "Chico & The Gypsies",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 7869,
+      "titre": "Belle",
+      "artiste": "Notre-Dame de Paris",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 44728,
+      "titre": "Best Song Ever",
+      "artiste": "One Direction",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2580,9 +3145,33 @@
       "nbSoirees": 0
     },
     {
+      "songId": 77736,
+      "titre": "Born to Fuck",
+      "artiste": "Wheeler Walker, Jr.",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 74829,
       "titre": "Bouge de là",
       "artiste": "MC Solaar",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 23239,
+      "titre": "Bulletproof",
+      "artiste": "La Roux",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2628,6 +3217,18 @@
       "nbSoirees": 0
     },
     {
+      "songId": 12235,
+      "titre": "Casser la voix",
+      "artiste": "Patrick Bruel",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 56395,
       "titre": "Ce rêve bleu",
       "artiste": "Aladdin (film, 1992) (Karine Costa & Paolo Domingo)",
@@ -2640,9 +3241,9 @@
       "nbSoirees": 0
     },
     {
-      "songId": 10433,
-      "titre": "Ces soirées-là",
-      "artiste": "Yannick",
+      "songId": 54955,
+      "titre": "Certe notti",
+      "artiste": "Luciano Ligabue",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2664,9 +3265,57 @@
       "nbSoirees": 0
     },
     {
+      "songId": 97965,
+      "titre": "Chulo",
+      "artiste": "Bad Gyal",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 32137,
       "titre": "Club Can't Handle Me",
       "artiste": "Flo Rida & David Guetta",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 10906,
+      "titre": "Come On Eileen",
+      "artiste": "Dexys Midnight Runners",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 27015,
+      "titre": "Como camarón",
+      "artiste": "Estopa",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 18674,
+      "titre": "Como la flor",
+      "artiste": "Selena",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2715,6 +3364,18 @@
       "songId": 18063,
       "titre": "Country Road",
       "artiste": "James Taylor",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 7300,
+      "titre": "Dancing Queen",
+      "artiste": "ABBA",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2784,9 +3445,21 @@
       "nbSoirees": 0
     },
     {
-      "songId": 85938,
-      "titre": "DtMF",
-      "artiste": "Bad Bunny",
+      "songId": 12257,
+      "titre": "Don't Stop Me Now",
+      "artiste": "Queen",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 55551,
+      "titre": "Downtown",
+      "artiste": "J Balvin & Anitta",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2808,9 +3481,33 @@
       "nbSoirees": 0
     },
     {
+      "songId": 48931,
+      "titre": "El Taxi",
+      "artiste": "Pitbull feat. Osmani Garcia & Sensato",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 37671,
       "titre": "Elle me dit",
       "artiste": "Mika",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 12304,
+      "titre": "Emmenez-moi",
+      "artiste": "Charles Aznavour",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2832,9 +3529,45 @@
       "nbSoirees": 0
     },
     {
+      "songId": 114675,
+      "titre": "En boucle",
+      "artiste": "Adèle Castillon & Zamdane",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 12800,
+      "titre": "Englishman in New York",
+      "artiste": "Sting",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 12803,
       "titre": "Enjoy the Silence",
       "artiste": "Depeche Mode",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 12536,
+      "titre": "Être une femme",
+      "artiste": "Michel Sardou",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2868,6 +3601,18 @@
       "nbSoirees": 0
     },
     {
+      "songId": 74641,
+      "titre": "Fade up",
+      "artiste": "Zeg P & Hamza & SCH",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 53498,
       "titre": "Feel It Still",
       "artiste": "Portugal. The Man",
@@ -2892,9 +3637,9 @@
       "nbSoirees": 0
     },
     {
-      "songId": 51083,
-      "titre": "Flagpole Sitta",
-      "artiste": "Harvey Danger",
+      "songId": 91096,
+      "titre": "Fiebre",
+      "artiste": "Bad Gyal",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2904,9 +3649,9 @@
       "nbSoirees": 0
     },
     {
-      "songId": 114423,
-      "titre": "Flower in a Hurricane",
-      "artiste": "Grand Theft Auto VI",
+      "songId": 51083,
+      "titre": "Flagpole Sitta",
+      "artiste": "Harvey Danger",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2928,9 +3673,81 @@
       "nbSoirees": 0
     },
     {
+      "songId": 69260,
+      "titre": "Forever My Love",
+      "artiste": "Ed Sheeran & J Balvin",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 55256,
       "titre": "Friends",
       "artiste": "Anne-Marie & Marshmello",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 92030,
+      "titre": "Fuck Being a Princess",
+      "artiste": "Esme Rose",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 85156,
+      "titre": "Fuck Love",
+      "artiste": "XXXTentacion & Trippie Redd",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 22867,
+      "titre": "Fuck You",
+      "artiste": "Lily Allen",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 71639,
+      "titre": "Fuckboi",
+      "artiste": "Electric Callboy & Conquer Divide",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 49843,
+      "titre": "Ginza",
+      "artiste": "J Balvin",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -2967,6 +3784,18 @@
       "songId": 80106,
       "titre": "Hiya hiya (هي هي)",
       "artiste": "Khaled & Pitbull",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 21351,
+      "titre": "Human",
+      "artiste": "The Killers",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3120,6 +3949,18 @@
       "nbSoirees": 0
     },
     {
+      "songId": 11758,
+      "titre": "Je te promets",
+      "artiste": "Johnny Hallyday",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 27838,
       "titre": "Jefe",
       "artiste": "Ninho",
@@ -3132,9 +3973,33 @@
       "nbSoirees": 0
     },
     {
+      "songId": 12763,
+      "titre": "Jeune et con",
+      "artiste": "Damien Saez",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 15173,
       "titre": "Jingle Bell Rock",
       "artiste": "Bobby Helms",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 51007,
+      "titre": "Kiss It Better",
+      "artiste": "Rihanna",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3168,9 +4033,21 @@
       "nbSoirees": 0
     },
     {
-      "songId": 20435,
-      "titre": "L'Italiano",
-      "artiste": "Toto Cutugno",
+      "songId": 11658,
+      "titre": "L'envie",
+      "artiste": "Johnny Hallyday",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 6782,
+      "titre": "L'envie d'aimer (Version single)",
+      "artiste": "Les Dix Commandements",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3204,9 +4081,9 @@
       "nbSoirees": 0
     },
     {
-      "songId": 12297,
-      "titre": "La boulette (génération nan nan)",
-      "artiste": "Diam's",
+      "songId": 60815,
+      "titre": "La canción",
+      "artiste": "J Balvin & Bad Bunny",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3252,6 +4129,18 @@
       "nbSoirees": 0
     },
     {
+      "songId": 86637,
+      "titre": "La morocha",
+      "artiste": "Luck Ra & BM Brian Sánchez",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 21298,
       "titre": "Las de la Intuición",
       "artiste": "Shakira",
@@ -3264,21 +4153,9 @@
       "nbSoirees": 0
     },
     {
-      "songId": 12293,
-      "titre": "Le chanteur",
-      "artiste": "Daniel Balavoine",
-      "foisChantee": 0,
-      "foisAjouteeEnFile": 1,
-      "soirees": [],
-      "chanteurs": {},
-      "premiere": null,
-      "derniere": null,
-      "nbSoirees": 0
-    },
-    {
-      "songId": 20470,
-      "titre": "Le chasseur",
-      "artiste": "Michel Delpech",
+      "songId": 80390,
+      "titre": "Lay All Your Love on Me",
+      "artiste": "Mamma Mia! (film) (Dominic Cooper & Amanda Seyfried)",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3300,6 +4177,18 @@
       "nbSoirees": 0
     },
     {
+      "songId": 16022,
+      "titre": "Le pouvoir des fleurs",
+      "artiste": "Laurent Voulzy",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 5996,
       "titre": "Les Champs-Élysées",
       "artiste": "Joe Dassin",
@@ -3312,20 +4201,8 @@
       "nbSoirees": 0
     },
     {
-      "songId": 21629,
-      "titre": "Les Corons",
-      "artiste": "Pierre Bachelet",
-      "foisChantee": 0,
-      "foisAjouteeEnFile": 1,
-      "soirees": [],
-      "chanteurs": {},
-      "premiere": null,
-      "derniere": null,
-      "nbSoirees": 0
-    },
-    {
-      "songId": 12400,
-      "titre": "Les lacs du Connemara",
+      "songId": 63503,
+      "titre": "Les lacs du Connemara (live 2018 - à la Seine Musicale)",
       "artiste": "Michel Sardou",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
@@ -3351,6 +4228,18 @@
       "songId": 10805,
       "titre": "Les sunlights des tropiques",
       "artiste": "Gilbert Montagné",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 69018,
+      "titre": "Lettre à une femme",
+      "artiste": "Ninho",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3420,6 +4309,18 @@
       "nbSoirees": 0
     },
     {
+      "songId": 63219,
+      "titre": "Maledetta Primavera",
+      "artiste": "Loretta Goggi",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 6020,
       "titre": "Manhattan-Kaboul",
       "artiste": "Renaud & Axelle Red",
@@ -3447,6 +4348,18 @@
       "songId": 11898,
       "titre": "Mauvaise foi nocturne",
       "artiste": "Fatal Bazooka & Vitoo",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 19450,
+      "titre": "Mexico",
+      "artiste": "Luis Mariano",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3492,6 +4405,18 @@
       "nbSoirees": 0
     },
     {
+      "songId": 76561,
+      "titre": "Money Money Money (version Française)",
+      "artiste": "Mamma Mia! (musical)",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 70625,
       "titre": "Moulaga",
       "artiste": "Heuss l'Enfoiré & Jul",
@@ -3507,6 +4432,18 @@
       "songId": 113857,
       "titre": "Nicole Kidman",
       "artiste": "ADÉLA",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 42407,
+      "titre": "No Woman, No Cry (Album Version)",
+      "artiste": "Bob Marley",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3564,6 +4501,30 @@
       "nbSoirees": 0
     },
     {
+      "songId": 90104,
+      "titre": "Paris",
+      "artiste": "Nono la Grinta",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 89933,
+      "titre": "Parisienne",
+      "artiste": "GIMS & La Mano 1.9",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 52796,
       "titre": "Perfect",
       "artiste": "Ed Sheeran",
@@ -3588,9 +4549,9 @@
       "nbSoirees": 0
     },
     {
-      "songId": 102466,
-      "titre": "Pilé",
-      "artiste": "Mauvais Djo",
+      "songId": 5115,
+      "titre": "Place des grands hommes",
+      "artiste": "Patrick Bruel",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3624,18 +4585,6 @@
       "nbSoirees": 0
     },
     {
-      "songId": 15513,
-      "titre": "Pour Some Sugar on Me",
-      "artiste": "Def Leppard",
-      "foisChantee": 0,
-      "foisAjouteeEnFile": 1,
-      "soirees": [],
-      "chanteurs": {},
-      "premiere": null,
-      "derniere": null,
-      "nbSoirees": 0
-    },
-    {
       "songId": 12073,
       "titre": "Pour un flirt",
       "artiste": "Michel Delpech",
@@ -3648,9 +4597,45 @@
       "nbSoirees": 0
     },
     {
+      "songId": 35680,
+      "titre": "Price Tag",
+      "artiste": "Jessie J & B.o.B",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 12758,
+      "titre": "Qui a le droit... (live)",
+      "artiste": "Patrick Bruel",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 56307,
       "titre": "Ramenez la coupe à la maison",
       "artiste": "Vegedream",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 54811,
+      "titre": "Reine",
+      "artiste": "Dadju",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3708,9 +4693,33 @@
       "nbSoirees": 0
     },
     {
+      "songId": 45250,
+      "titre": "Riptide",
+      "artiste": "Vance Joy",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 79829,
       "titre": "RR 9.1",
       "artiste": "Koba LaD & Niska",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 72490,
+      "titre": "Safaera",
+      "artiste": "Bad Bunny & Jowell & Randy & Ñengo Flow",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3732,9 +4741,45 @@
       "nbSoirees": 0
     },
     {
+      "songId": 50164,
+      "titre": "Sapés comme jamais",
+      "artiste": "GIMS & Niska",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 49012,
       "titre": "See You Again",
       "artiste": "Wiz Khalifa & Charlie Puth",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 60710,
+      "titre": "Sere nere",
+      "artiste": "Tiziano Ferro",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 36019,
+      "titre": "Set Fire to the Rain",
+      "artiste": "Adele",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3759,6 +4804,18 @@
       "songId": 47481,
       "titre": "Shake It Off",
       "artiste": "Taylor Swift",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 26328,
+      "titre": "Shy Guy",
+      "artiste": "Diana King",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3807,18 +4864,6 @@
       "songId": 54631,
       "titre": "Snowman",
       "artiste": "Sia",
-      "foisChantee": 0,
-      "foisAjouteeEnFile": 1,
-      "soirees": [],
-      "chanteurs": {},
-      "premiere": null,
-      "derniere": null,
-      "nbSoirees": 0
-    },
-    {
-      "songId": 5616,
-      "titre": "Somewhere Only We Know",
-      "artiste": "Keane",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3888,6 +4933,30 @@
       "nbSoirees": 0
     },
     {
+      "songId": 55709,
+      "titre": "Te boté (remix)",
+      "artiste": "Bad Bunny & Casper, Nio García, Darrell, Ozuna & Nicky Jam",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 13272,
+      "titre": "Teenage Dirtbag",
+      "artiste": "Wheatus",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 5449,
       "titre": "The Final Countdown",
       "artiste": "Europe",
@@ -3915,6 +4984,30 @@
       "songId": 48559,
       "titre": "The Nights",
       "artiste": "Avicii",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 11760,
+      "titre": "The Sweet Escape",
+      "artiste": "Gwen Stefani & Akon",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 51251,
+      "titre": "This Is What You Came For",
+      "artiste": "Calvin Harris & Rihanna",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -3984,9 +5077,45 @@
       "nbSoirees": 0
     },
     {
+      "songId": 61576,
+      "titre": "Un'avventura",
+      "artiste": "Lucio Battisti",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 43055,
+      "titre": "Una carezza in un pugno",
+      "artiste": "Adriano Celentano",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 13491,
       "titre": "Une autre histoire",
       "artiste": "Gérard Blanc",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 21012,
+      "titre": "Urgent",
+      "artiste": "Foreigner",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -4068,9 +5197,33 @@
       "nbSoirees": 0
     },
     {
+      "songId": 38104,
+      "titre": "What Makes You Beautiful",
+      "artiste": "One Direction",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
       "songId": 45171,
       "titre": "Work Bitch",
       "artiste": "Britney Spears",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 6278,
+      "titre": "World, Hold On (Children of the Sky)",
+      "artiste": "Bob Sinclar",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],
@@ -4095,6 +5248,18 @@
       "songId": 44924,
       "titre": "Wrecking Ball",
       "artiste": "Miley Cyrus",
+      "foisChantee": 0,
+      "foisAjouteeEnFile": 1,
+      "soirees": [],
+      "chanteurs": {},
+      "premiere": null,
+      "derniere": null,
+      "nbSoirees": 0
+    },
+    {
+      "songId": 99053,
+      "titre": "Y viva España",
+      "artiste": "Manolo Escobar",
       "foisChantee": 0,
       "foisAjouteeEnFile": 1,
       "soirees": [],

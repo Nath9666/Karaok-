@@ -1,0 +1,2773 @@
+{
+    "session": "079802",
+    "date": "2026-12-13",
+    "debut": "2026-12-13T02:55:34.558Z",
+    "majLe": "2026-12-13T04:13:14.494Z",
+    "chantees": [
+        {
+            "songId": 37486,
+            "titre": "ChatRoulette",
+            "artiste": "Max Boublil & Sophie Favier",
+            "chanteur": null,
+            "queueItemId": "c3b5331c-5d67-4a39-9ea5-9a745e1e01ed",
+            "demarreeA": "2026-12-13T02:57:44.171Z"
+        },
+        {
+            "songId": 19896,
+            "titre": "Suavemente (Merengue)",
+            "artiste": "Elvis Crespo",
+            "chanteur": ".",
+            "queueItemId": "1dc13e3c-6376-49d2-8cf3-85b35d6dd293",
+            "demarreeA": "2026-12-13T02:57:53.050Z"
+        },
+        {
+            "songId": 37290,
+            "titre": "Vamos a la playa",
+            "artiste": "Loona (Carisma)",
+            "chanteur": null,
+            "queueItemId": "3fe09dbb-bfb0-43f2-9559-4ccfe679b3a7",
+            "demarreeA": "2026-12-13T03:02:01.984Z"
+        },
+        {
+            "songId": 5099,
+            "titre": "Alexandrie Alexandra",
+            "artiste": "Claude François",
+            "chanteur": null,
+            "queueItemId": "2309024f-d5c2-439e-a57e-810f63678dad",
+            "demarreeA": "2026-12-13T03:05:01.165Z"
+        },
+        {
+            "songId": 112899,
+            "titre": "Jamaican (Bam Bam)",
+            "artiste": "Hugel & Solto",
+            "chanteur": null,
+            "queueItemId": "69971606-7ebe-451d-99cd-130b624d101f",
+            "demarreeA": "2026-12-13T03:09:23.326Z"
+        },
+        {
+            "songId": 68578,
+            "titre": "Laissez-moi danser (Monday, Tuesday)",
+            "artiste": "Dalida",
+            "chanteur": "Clara Baley",
+            "queueItemId": "0cb8024b-df1b-426c-acb3-0ce41fb45d82",
+            "demarreeA": "2026-12-13T03:12:02.689Z"
+        },
+        {
+            "songId": 45411,
+            "titre": "Game Over",
+            "artiste": "Vitaa & GIMS",
+            "chanteur": null,
+            "queueItemId": "0a2d3aba-849c-4b58-8570-561d51476350",
+            "demarreeA": "2026-12-13T03:15:49.887Z"
+        },
+        {
+            "songId": 12176,
+            "titre": "3 nuits par semaine",
+            "artiste": "Indochine",
+            "chanteur": null,
+            "queueItemId": "0bef2e2d-9477-454e-82ed-a6a8329ba6ac",
+            "demarreeA": "2026-12-13T03:19:11.135Z"
+        },
+        {
+            "songId": 8164,
+            "titre": "Les démons de minuit",
+            "artiste": "Images",
+            "chanteur": null,
+            "queueItemId": "ac5d0f77-0120-4261-bff3-710c9c599abb",
+            "demarreeA": "2026-12-13T03:23:51.528Z"
+        },
+        {
+            "songId": 23430,
+            "titre": "I Gotta Feeling",
+            "artiste": "Black Eyed Peas",
+            "chanteur": null,
+            "queueItemId": "03add491-2301-4ca3-89fd-516ee3fb2193",
+            "demarreeA": "2026-12-13T03:27:19.729Z"
+        },
+        {
+            "songId": 12297,
+            "titre": "La boulette (génération nan nan)",
+            "artiste": "Diam's",
+            "chanteur": "rico",
+            "queueItemId": "927e0f36-96a2-41b7-b4e2-cc95c1ce5251",
+            "demarreeA": "2026-12-13T03:31:24.944Z"
+        },
+        {
+            "songId": 8171,
+            "titre": "J't'emmène au vent",
+            "artiste": "Louise Attaque",
+            "chanteur": "Bajam",
+            "queueItemId": "0db7e4a0-4382-4b2f-bc8b-a8e67651ec13",
+            "demarreeA": "2026-12-13T03:34:52.676Z"
+        },
+        {
+            "songId": 14311,
+            "titre": "Il avait les mots",
+            "artiste": "Sheryfa Luna",
+            "chanteur": "Amber",
+            "queueItemId": "aeaea9e4-dded-4c3f-b7c2-704194befc5c",
+            "demarreeA": "2026-12-13T03:37:57.858Z"
+        },
+        {
+            "songId": 18179,
+            "titre": "Sarà perché ti amo",
+            "artiste": "Ricchi e Poveri",
+            "chanteur": "Cate",
+            "queueItemId": "e7501a6c-4957-4e55-9edd-e14cbebdc749",
+            "demarreeA": "2026-12-13T03:41:37.521Z"
+        },
+        {
+            "songId": 20470,
+            "titre": "Le chasseur",
+            "artiste": "Michel Delpech",
+            "chanteur": "Bajam",
+            "queueItemId": "d0e15aac-29c9-4b47-8209-d8f18fcfb52a",
+            "demarreeA": "2026-12-13T03:44:37.664Z"
+        },
+        {
+            "songId": 11876,
+            "titre": "On s'attache",
+            "artiste": "Christophe Maé",
+            "chanteur": null,
+            "queueItemId": "5fcde771-b6e2-4e26-afc2-a5f1a419aec7",
+            "demarreeA": "2026-12-13T03:47:49.848Z"
+        },
+        {
+            "songId": 43983,
+            "titre": "La dernière danse (ne rentre pas chez toi ce soir)",
+            "artiste": "Slaï",
+            "chanteur": "Lili",
+            "queueItemId": "0dbffb58-8f45-43da-808f-17ce3bc43f65",
+            "demarreeA": "2026-12-13T03:50:42.046Z"
+        },
+        {
+            "songId": 20788,
+            "titre": "Hot n Cold",
+            "artiste": "Katy Perry",
+            "chanteur": "Bajam",
+            "queueItemId": "1ef5cb12-e917-421f-b5e3-afdd27ec0f7b",
+            "demarreeA": "2026-12-13T03:51:03.757Z"
+        },
+        {
+            "songId": 7302,
+            "titre": "Mamma Mia",
+            "artiste": "ABBA",
+            "chanteur": null,
+            "queueItemId": "35bc3280-0d4d-4741-8a39-a5ba708bcc7c",
+            "demarreeA": "2026-12-13T03:54:43.912Z"
+        },
+        {
+            "songId": 19004,
+            "titre": "When Love Takes Over",
+            "artiste": "David Guetta & Kelly Rowland",
+            "chanteur": null,
+            "queueItemId": "b427b7bc-3aea-4321-90cf-5825c7039bc5",
+            "demarreeA": "2026-12-13T03:58:27.112Z"
+        },
+        {
+            "songId": 21629,
+            "titre": "Les Corons",
+            "artiste": "Pierre Bachelet",
+            "chanteur": null,
+            "queueItemId": "456d14e3-25a9-4a91-ad7f-afec7334132c",
+            "demarreeA": "2026-12-13T04:01:37.275Z"
+        },
+        {
+            "songId": 19829,
+            "titre": "Femme que j'aime",
+            "artiste": "Jean-Luc Lahaye",
+            "chanteur": null,
+            "queueItemId": "10c54d8b-83e5-49ec-af4d-cedacf547503",
+            "demarreeA": "2026-12-13T04:05:37.407Z"
+        },
+        {
+            "songId": 5980,
+            "titre": "Dernière danse",
+            "artiste": "Kyo",
+            "chanteur": null,
+            "queueItemId": "e487ed0e-531d-47ef-843e-2efc87be1050",
+            "demarreeA": "2026-12-13T04:09:21.536Z"
+        }
+    ],
+    "fileActuelle": [],
+    "evenementsFile": [
+        {
+            "a": "2026-12-13T02:57:44.190Z",
+            "ajouts": [
+                {
+                    "itemId": "c3b5331c-5d67-4a39-9ea5-9a745e1e01ed",
+                    "songId": 37486,
+                    "titre": "ChatRoulette",
+                    "artiste": "Max Boublil & Sophie Favier",
+                    "chanteur": null
+                },
+                {
+                    "itemId": "1dc13e3c-6376-49d2-8cf3-85b35d6dd293",
+                    "songId": 19896,
+                    "titre": "Suavemente (Merengue)",
+                    "artiste": "Elvis Crespo",
+                    "chanteur": "."
+                },
+                {
+                    "itemId": "69971606-7ebe-451d-99cd-130b624d101f",
+                    "songId": 112899,
+                    "titre": "Jamaican (Bam Bam)",
+                    "artiste": "Hugel & Solto",
+                    "chanteur": null
+                },
+                {
+                    "itemId": "0cb8024b-df1b-426c-acb3-0ce41fb45d82",
+                    "songId": 68578,
+                    "titre": "Laissez-moi danser (Monday, Tuesday)",
+                    "artiste": "Dalida",
+                    "chanteur": "Clara Baley"
+                },
+                {
+                    "itemId": "0a2d3aba-849c-4b58-8570-561d51476350",
+                    "songId": 45411,
+                    "titre": "Game Over",
+                    "artiste": "Vitaa & GIMS",
+                    "chanteur": null
+                },
+                {
+                    "itemId": "0bef2e2d-9477-454e-82ed-a6a8329ba6ac",
+                    "songId": 12176,
+                    "titre": "3 nuits par semaine",
+                    "artiste": "Indochine",
+                    "chanteur": null
+                },
+                {
+                    "itemId": "d0e15aac-29c9-4b47-8209-d8f18fcfb52a",
+                    "songId": 20470,
+                    "titre": "Le chasseur",
+                    "artiste": "Michel Delpech",
+                    "chanteur": "Bajam"
+                },
+                {
+                    "itemId": "0dbffb58-8f45-43da-808f-17ce3bc43f65",
+                    "songId": 43983,
+                    "titre": "La dernière danse (ne rentre pas chez toi ce soir)",
+                    "artiste": "Slaï",
+                    "chanteur": "Lili"
+                },
+                {
+                    "itemId": "c490c311-97a7-468e-a882-2f3f137a3147",
+                    "songId": 10433,
+                    "titre": "Ces soirées-là",
+                    "artiste": "Yannick",
+                    "chanteur": "Phi phi"
+                },
+                {
+                    "itemId": "4bbec96d-14d2-4b9f-9e60-5448d086e3bc",
+                    "songId": 42407,
+                    "titre": "No Woman, No Cry (Album Version)",
+                    "artiste": "Bob Marley",
+                    "chanteur": "Lili"
+                },
+                {
+                    "itemId": "bdfb3c6d-0680-4955-a36f-1e88506b55ae",
+                    "songId": 26328,
+                    "titre": "Shy Guy",
+                    "artiste": "Diana King",
+                    "chanteur": "Lili"
+                },
+                {
+                    "itemId": "1418d8be-6f0e-4f36-84fd-b34342d93cb8",
+                    "songId": 12400,
+                    "titre": "Les lacs du Connemara",
+                    "artiste": "Michel Sardou",
+                    "chanteur": null
+                },
+                {
+                    "itemId": "8cd4f026-a9e8-4e9d-bd7c-7deafbc71391",
+                    "songId": 50164,
+                    "titre": "Sapés comme jamais",
+                    "artiste": "GIMS & Niska",
+                    "chanteur": "Phi phi"
+                },
+                {
+                    "itemId": "1c1cdbdb-4666-4acd-ac7a-741533470339",
+                    "songId": 18674,
+                    "titre": "Como la flor",
+                    "artiste": "Selena",
+                    "chanteur": "Los Dinos"
+                },
+                {
+                    "itemId": "f838cc5f-1c44-43ec-85e9-a86830f7cb0a",
+                    "songId": 11658,
+                    "titre": "L'envie",
+                    "artiste": "Johnny Hallyday",
+                    "chanteur": "Carlita"
+                },
+                {
+                    "itemId": "36965f54-83b9-4b27-ad26-d7391ef496f4",
+                    "songId": 15513,
+                    "titre": "Pour Some Sugar on Me",
+                    "artiste": "Def Leppard",
+                    "chanteur": "Sergyy"
+                },
+                {
+                    "itemId": "207e097b-18c5-41d2-9505-cec957db47ca",
+                    "songId": 19838,
+                    "titre": "Amor de mis amores",
+                    "artiste": "Paco",
+                    "chanteur": "Fifi"
+                },
+                {
+                    "itemId": "00310d02-52e3-4c6b-92a2-19e3510c0dcc",
+                    "songId": 35680,
+                    "titre": "Price Tag",
+                    "artiste": "Jessie J & B.o.B",
+                    "chanteur": "Ninon"
+                },
+                {
+                    "itemId": "c24e9497-c522-421e-bf7f-29ec90627c7f",
+                    "songId": 13272,
+                    "titre": "Teenage Dirtbag",
+                    "artiste": "Wheatus",
+                    "chanteur": "Ninon"
+                },
+                {
+                    "itemId": "0654c7f5-ebed-435a-858e-87850c086e24",
+                    "songId": 56332,
+                    "titre": "Bella ciao",
+                    "artiste": "Chico & The Gypsies",
+                    "chanteur": "Fifi"
+                },
+                {
+                    "itemId": "95f44b34-47a7-4481-9f72-69cd1a5ce0f0",
+                    "songId": 12800,
+                    "titre": "Englishman in New York",
+                    "artiste": "Sting",
+                    "chanteur": "Las súper nenas"
+                },
+                {
+                    "itemId": "b1d79716-834c-4ae1-aac1-9b9e83fef415",
+                    "songId": 99053,
+                    "titre": "Y viva España",
+                    "artiste": "Manolo Escobar",
+                    "chanteur": "Fifi"
+                },
+                {
+                    "itemId": "3787a775-5132-4c40-bcaa-c2077699e266",
+                    "songId": 10906,
+                    "titre": "Come On Eileen",
+                    "artiste": "Dexys Midnight Runners",
+                    "chanteur": "Ninon"
+                },
+                {
+                    "itemId": "fcf9ae9b-22c2-4d7e-9be6-8b9734520924",
+                    "songId": 23239,
+                    "titre": "Bulletproof",
+                    "artiste": "La Roux",
+                    "chanteur": "Ninon"
+                },
+                {
+                    "itemId": "8c0a4404-7e35-4d67-be3f-81c726b48213",
+                    "songId": 5616,
+                    "titre": "Somewhere Only We Know",
+                    "artiste": "Keane",
+                    "chanteur": "James"
+                },
+                {
+                    "itemId": "1ff2a81b-719b-4d84-b415-a4a8f118e0ad",
+                    "songId": 21012,
+                    "titre": "Urgent",
+                    "artiste": "Foreigner",
+                    "chanteur": "Sergyy"
+                },
+                {
+                    "itemId": "c9b8de49-878f-4895-802c-b4e88fc2f5b4",
+                    "songId": 114423,
+                    "titre": "Flower in a Hurricane",
+                    "artiste": "Grand Theft Auto VI",
+                    "chanteur": "Sabphil"
+                },
+                {
+                    "itemId": "d377002c-e142-48fe-ac51-cb47de523082",
+                    "songId": 101632,
+                    "titre": "Sexy Nana",
+                    "artiste": "Aya Nakamura & La Rvfleuze",
+                    "chanteur": "Phil and co"
+                },
+                {
+                    "itemId": "e2cff623-02b3-4ca8-b791-86208ffd5709",
+                    "songId": 45250,
+                    "titre": "Riptide",
+                    "artiste": "Vance Joy",
+                    "chanteur": "Barranca"
+                },
+                {
+                    "itemId": "642f9a4f-3058-4ad3-acb4-7994a70e70d5",
+                    "songId": 12208,
+                    "titre": "Umbrella",
+                    "artiste": "Rihanna & Jay-Z",
+                    "chanteur": "Barranca"
+                },
+                {
+                    "itemId": "1fb4c098-47a6-4145-9c02-74f74cce6588",
+                    "songId": 39993,
+                    "titre": "Starships",
+                    "artiste": "Nicki Minaj",
+                    "chanteur": "Barranca"
+                },
+                {
+                    "itemId": "9706b37f-21d0-442e-ba95-a4f64497c36a",
+                    "songId": 20788,
+                    "titre": "Hot n Cold",
+                    "artiste": "Katy Perry",
+                    "chanteur": "Barranca"
+                },
+                {
+                    "itemId": "a8cea2cd-6123-4a3e-be94-e1aaa8d61c01",
+                    "songId": 51007,
+                    "titre": "Kiss It Better",
+                    "artiste": "Rihanna",
+                    "chanteur": "Barranca"
+                },
+                {
+                    "itemId": "6ee6709a-4c3e-4acb-a845-562abf633bdb",
+                    "songId": 11646,
+                    "titre": "J'irai où tu iras",
+                    "artiste": "Céline Dion & Jean-Jacques Goldman",
+                    "chanteur": "Carlita"
+                },
+                {
+                    "itemId": "18672017-100f-472b-a6a4-a2473898023e",
+                    "songId": 51251,
+                    "titre": "This Is What You Came For",
+                    "artiste": "Calvin Harris & Rihanna",
+                    "chanteur": "James"
+                },
+                {
+                    "itemId": "720e7028-4d88-4b46-955c-59a7544b71d4",
+                    "songId": 19450,
+                    "titre": "Mexico",
+                    "artiste": "Luis Mariano",
+                    "chanteur": "Fifi"
+                },
+                {
+                    "itemId": "07b94b0b-0a42-4dc2-8d0a-44c5d026a0e4",
+                    "songId": 85156,
+                    "titre": "Fuck Love",
+                    "artiste": "XXXTentacion & Trippie Redd",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "c8a56da2-df1d-4450-9a3c-29ac87cd8e7c",
+                    "songId": 92030,
+                    "titre": "Fuck Being a Princess",
+                    "artiste": "Esme Rose",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "60670fd6-b4f3-4056-9feb-9a2882d1a986",
+                    "songId": 57273,
+                    "titre": "Fucked With An Anchor",
+                    "artiste": "Alestorm",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "3bb7cd0e-f6b4-4991-9f35-b4c36128a34a",
+                    "songId": 66797,
+                    "titre": "I Don't Fuck with You",
+                    "artiste": "Big Sean & E-40",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "864a5106-7904-4ac6-a4c3-c8933895705f",
+                    "songId": 57273,
+                    "titre": "Fucked With An Anchor",
+                    "artiste": "Alestorm",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "06a58b2b-fc99-453f-892a-fbc94aedaa6e",
+                    "songId": 71639,
+                    "titre": "Fuckboi",
+                    "artiste": "Electric Callboy & Conquer Divide",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "24fe572d-a26b-41a8-afd9-4978c04825e8",
+                    "songId": 77736,
+                    "titre": "Born to Fuck",
+                    "artiste": "Wheeler Walker, Jr.",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "1d477c48-622b-4e19-ac32-92b1ba07123e",
+                    "songId": 22867,
+                    "titre": "Fuck You",
+                    "artiste": "Lily Allen",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "248cd2be-4b82-40df-9fbd-7cdc471ba8d1",
+                    "songId": 57273,
+                    "titre": "Fucked With An Anchor",
+                    "artiste": "Alestorm",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "da7acfd5-f957-433a-9f49-3729066a920b",
+                    "songId": 66797,
+                    "titre": "I Don't Fuck with You",
+                    "artiste": "Big Sean & E-40",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "5106f0f8-9595-4a2c-a422-05e81c0c67a9",
+                    "songId": 5132,
+                    "titre": "Allumer le feu",
+                    "artiste": "Johnny Hallyday",
+                    "chanteur": "Mariam"
+                },
+                {
+                    "itemId": "7a96ee7e-3611-4ed0-a4b8-6eb841e13191",
+                    "songId": 63219,
+                    "titre": "Maledetta Primavera",
+                    "artiste": "Loretta Goggi",
+                    "chanteur": "Barranca"
+                },
+                {
+                    "itemId": "e344fb1d-7e5f-4f31-b95f-1abef8cab5ec",
+                    "songId": 54811,
+                    "titre": "Reine",
+                    "artiste": "Dadju",
+                    "chanteur": "Bossssssssss"
+                },
+                {
+                    "itemId": "4878b3a3-81d1-4fd9-b651-63f6f6f70cc8",
+                    "songId": 11335,
+                    "titre": "Wonderwall",
+                    "artiste": "Oasis",
+                    "chanteur": "Bossssssssss"
+                },
+                {
+                    "itemId": "4087764f-a578-43ee-8e2d-3571c12da83e",
+                    "songId": 12536,
+                    "titre": "Être une femme",
+                    "artiste": "Michel Sardou",
+                    "chanteur": "Michel"
+                },
+                {
+                    "itemId": "64ec78a4-a266-4ad2-8da3-8aa564e0d727",
+                    "songId": 11975,
+                    "titre": "Le lundi au soleil",
+                    "artiste": "Claude François",
+                    "chanteur": "Michel"
+                },
+                {
+                    "itemId": "67291faa-d541-4dd0-b5df-2fd89339b988",
+                    "songId": 63503,
+                    "titre": "Les lacs du Connemara (live 2018 - à la Seine Musicale)",
+                    "artiste": "Michel Sardou",
+                    "chanteur": "Solal"
+                },
+                {
+                    "itemId": "987ec2d6-3d63-4b08-be9e-41e9699ea4f2",
+                    "songId": 6278,
+                    "titre": "World, Hold On (Children of the Sky)",
+                    "artiste": "Bob Sinclar",
+                    "chanteur": "STP MON FRERE"
+                },
+                {
+                    "itemId": "f15fc814-ee6f-4d82-81ad-04ada0b78bbd",
+                    "songId": 20470,
+                    "titre": "Le chasseur",
+                    "artiste": "Michel Delpech",
+                    "chanteur": "Lena"
+                },
+                {
+                    "itemId": "45cddab9-b2e9-4c81-8711-21f13ea9d1b8",
+                    "songId": 5980,
+                    "titre": "Dernière danse",
+                    "artiste": "Kyo",
+                    "chanteur": "Gr20"
+                },
+                {
+                    "itemId": "70d949ad-cde0-4756-a132-916c9a62f6e2",
+                    "songId": 86062,
+                    "titre": "BAILE INoLVIDABLE",
+                    "artiste": "Bad Bunny",
+                    "chanteur": "Laki"
+                },
+                {
+                    "itemId": "e0b80cfc-1114-41d0-bb09-7143b8a2093e",
+                    "songId": 85938,
+                    "titre": "DtMF",
+                    "artiste": "Bad Bunny",
+                    "chanteur": "Laki"
+                },
+                {
+                    "itemId": "e95577bb-1cf4-49dc-be4d-321773d353a3",
+                    "songId": 82194,
+                    "titre": "Si antes te hubiera conocido",
+                    "artiste": "Karol G",
+                    "chanteur": "Laki"
+                },
+                {
+                    "itemId": "2e53b3c9-34cd-491a-9423-079ac9a6ab48",
+                    "songId": 25856,
+                    "titre": "Dragostea din tei",
+                    "artiste": "O-Zone",
+                    "chanteur": "Bobby"
+                },
+                {
+                    "itemId": "b1d07b05-d21b-45bb-8cdc-fe1554c7b0a7",
+                    "songId": 19192,
+                    "titre": "99 Luftballons",
+                    "artiste": "Nena",
+                    "chanteur": "Filipo"
+                },
+                {
+                    "itemId": "b0f21676-bd2c-46fc-b668-2b90bf8e1c63",
+                    "songId": 12400,
+                    "titre": "Les lacs du Connemara",
+                    "artiste": "Michel Sardou",
+                    "chanteur": "Nicoco"
+                },
+                {
+                    "itemId": "e4f4c295-c6e9-48d1-ac63-8885e5325cfb",
+                    "songId": 16022,
+                    "titre": "Le pouvoir des fleurs",
+                    "artiste": "Laurent Voulzy",
+                    "chanteur": "Rodrigue et Lena "
+                },
+                {
+                    "itemId": "16fc392b-c51b-483e-9717-6ef2cbb434f5",
+                    "songId": 25856,
+                    "titre": "Dragostea din tei",
+                    "artiste": "O-Zone",
+                    "chanteur": "Bobby"
+                },
+                {
+                    "itemId": "3981531d-415b-4092-9975-f53b4b55c796",
+                    "songId": 7300,
+                    "titre": "Dancing Queen",
+                    "artiste": "ABBA",
+                    "chanteur": "Maël "
+                },
+                {
+                    "itemId": "ac8616bd-0f8d-4f96-95cb-659c270cb6e2",
+                    "songId": 6782,
+                    "titre": "L'envie d'aimer (Version single)",
+                    "artiste": "Les Dix Commandements",
+                    "chanteur": "Hemax"
+                },
+                {
+                    "itemId": "0b428389-6071-4f8b-b839-ac109fb7c372",
+                    "songId": 89933,
+                    "titre": "Parisienne",
+                    "artiste": "GIMS & La Mano 1.9",
+                    "chanteur": "Jiggly"
+                },
+                {
+                    "itemId": "6f31d3e9-1146-45ae-9901-8cec9c084593",
+                    "songId": 80987,
+                    "titre": "Alta marea",
+                    "artiste": "Antonello Venditti",
+                    "chanteur": "Cate"
+                },
+                {
+                    "itemId": "63c2bcd1-5b64-49b7-85c7-d61e7d1981c7",
+                    "songId": 68578,
+                    "titre": "Laissez-moi danser (Monday, Tuesday)",
+                    "artiste": "Dalida",
+                    "chanteur": "Jiggly"
+                },
+                {
+                    "itemId": "08930c25-08fa-4245-a5c4-933b301a9508",
+                    "songId": 54955,
+                    "titre": "Certe notti",
+                    "artiste": "Luciano Ligabue",
+                    "chanteur": "Cate"
+                },
+                {
+                    "itemId": "936d3b8a-11c3-45d2-aaa6-414b353f64ec",
+                    "songId": 12257,
+                    "titre": "Don't Stop Me Now",
+                    "artiste": "Queen",
+                    "chanteur": "Alma"
+                },
+                {
+                    "itemId": "986aef1e-76a1-4e03-8839-97f923ea4f7a",
+                    "songId": 57888,
+                    "titre": "Baila Baila Baila",
+                    "artiste": "Ozuna",
+                    "chanteur": "Jiggly"
+                },
+                {
+                    "itemId": "cd5c0c02-80b0-493d-8b01-5200a0042dac",
+                    "songId": 36019,
+                    "titre": "Set Fire to the Rain",
+                    "artiste": "Adele",
+                    "chanteur": "Manon and the boys  "
+                },
+                {
+                    "itemId": "ce38b7db-a66d-4093-95f4-ab58b8fe21f8",
+                    "songId": 85918,
+                    "titre": "NUEVAYoL",
+                    "artiste": "Bad Bunny",
+                    "chanteur": "Bob"
+                },
+                {
+                    "itemId": "040210d9-93a5-49c2-a22a-712036d05e98",
+                    "songId": 7869,
+                    "titre": "Belle",
+                    "artiste": "Notre-Dame de Paris",
+                    "chanteur": "Nathan "
+                },
+                {
+                    "itemId": "a5181d1b-2e63-488e-8565-100a851ee7cc",
+                    "songId": 23290,
+                    "titre": "Dans les yeux d'Emilie",
+                    "artiste": "Joe Dassin",
+                    "chanteur": "La réunion"
+                },
+                {
+                    "itemId": "2142be22-b36e-485e-9a5d-a27cb0fbbd38",
+                    "songId": 20435,
+                    "titre": "L'Italiano",
+                    "artiste": "Toto Cutugno",
+                    "chanteur": "Cate"
+                },
+                {
+                    "itemId": "bf568c76-d625-4a5c-a62b-8d3d35583fe6",
+                    "songId": 112807,
+                    "titre": "Maladie",
+                    "artiste": "Mauvais Djo",
+                    "chanteur": "Jiggly"
+                },
+                {
+                    "itemId": "2c2c4324-96e0-4681-95a9-34e399a6bccb",
+                    "songId": 19004,
+                    "titre": "When Love Takes Over",
+                    "artiste": "David Guetta & Kelly Rowland",
+                    "chanteur": "Bajam"
+                },
+                {
+                    "itemId": "725a1dc6-d49b-45d0-a32c-2b998dc6d3df",
+                    "songId": 74493,
+                    "titre": "Balader",
+                    "artiste": "Soolking & Niska",
+                    "chanteur": "Jiggly"
+                },
+                {
+                    "itemId": "233490c0-6a56-40e2-9f8c-bb3887ff9cf1",
+                    "songId": 102466,
+                    "titre": "Pilé",
+                    "artiste": "Mauvais Djo",
+                    "chanteur": "Jiggly"
+                },
+                {
+                    "itemId": "3a09f582-8e72-4dca-836b-6ba48861c612",
+                    "songId": 55731,
+                    "titre": "À nos souvenirs",
+                    "artiste": "Trois Cafés Gourmands",
+                    "chanteur": "Amber"
+                },
+                {
+                    "itemId": "e7501a6c-4957-4e55-9edd-e14cbebdc749",
+                    "songId": 18179,
+                    "titre": "Sarà perché ti amo",
+                    "artiste": "Ricchi e Poveri",
+                    "chanteur": "Cate"
+                },
+                {
+                    "itemId": "095d495d-2140-482a-b88d-7458983f6d2d",
+                    "songId": 86637,
+                    "titre": "La morocha",
+                    "artiste": "Luck Ra & BM Brian Sánchez",
+                    "chanteur": "Léna et Nathan "
+                },
+                {
+                    "itemId": "c768182f-162f-4494-9dd2-b774711cede3",
+                    "songId": 22809,
+                    "titre": "A far l'amore comincia tu",
+                    "artiste": "Raffaella Carrà",
+                    "chanteur": "Cate"
+                },
+                {
+                    "itemId": "ea3b371e-d934-4d05-a344-2fc045dfc8ff",
+                    "songId": 12304,
+                    "titre": "Emmenez-moi",
+                    "artiste": "Charles Aznavour",
+                    "chanteur": "Moonyyyyyyyyy"
+                },
+                {
+                    "itemId": "fe2e1c3f-5598-4040-8632-71fd21f758b9",
+                    "songId": 60710,
+                    "titre": "Sere nere",
+                    "artiste": "Tiziano Ferro",
+                    "chanteur": "Berna"
+                },
+                {
+                    "itemId": "a6c24e0a-f937-45f5-9351-64f42ddb60d8",
+                    "songId": 66324,
+                    "titre": "Bande organisée",
+                    "artiste": "Jul & SCH, Kofs, Naps, Soso Maness, Elams, Houari & Solda",
+                    "chanteur": "bibo"
+                },
+                {
+                    "itemId": "ac481757-633e-4f0d-8d7f-2ad9b85f5da2",
+                    "songId": 21629,
+                    "titre": "Les Corons",
+                    "artiste": "Pierre Bachelet",
+                    "chanteur": "Rodriguo "
+                },
+                {
+                    "itemId": "b6b0c4ca-69f0-4b4f-9352-1ebf08411df6",
+                    "songId": 90104,
+                    "titre": "Paris",
+                    "artiste": "Nono la Grinta",
+                    "chanteur": "bibo"
+                },
+                {
+                    "itemId": "4140d7bb-d83a-4c04-8943-1b7e640b9ef4",
+                    "songId": 43055,
+                    "titre": "Una carezza in un pugno",
+                    "artiste": "Adriano Celentano",
+                    "chanteur": "Berna"
+                },
+                {
+                    "itemId": "eabfb760-8b23-4ab8-8900-9bb7334aa2ae",
+                    "songId": 69018,
+                    "titre": "Lettre à une femme",
+                    "artiste": "Ninho",
+                    "chanteur": "SasaleS"
+                },
+                {
+                    "itemId": "6626da6b-8c6e-462d-9be4-a5509d8eefe4",
+                    "songId": 55709,
+                    "titre": "Te boté (remix)",
+                    "artiste": "Bad Bunny & Casper, Nio García, Darrell, Ozuna & Nicky Jam",
+                    "chanteur": "Fr40"
+                },
+                {
+                    "itemId": "9b915bce-5d4d-41e2-aafb-8537c38214cc",
+                    "songId": 82194,
+                    "titre": "Si antes te hubiera conocido",
+                    "artiste": "Karol G",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "d2b69ffb-5f52-445e-9ec9-83ab31d78792",
+                    "songId": 61576,
+                    "titre": "Un'avventura",
+                    "artiste": "Lucio Battisti",
+                    "chanteur": "Pierp"
+                },
+                {
+                    "itemId": "464e2df6-041e-4f95-b403-fce392baecf7",
+                    "songId": 73646,
+                    "titre": "92i Veyron",
+                    "artiste": "Booba",
+                    "chanteur": "Baiseman"
+                },
+                {
+                    "itemId": "f15b9e6a-72fe-4f99-b920-7de251c43d89",
+                    "songId": 40221,
+                    "titre": "Wati by Night",
+                    "artiste": "Sexion d'Assaut & Dry",
+                    "chanteur": "Bobby"
+                },
+                {
+                    "itemId": "100b980b-3c3b-41bf-b453-61c6178a9994",
+                    "songId": 12293,
+                    "titre": "Le chanteur",
+                    "artiste": "Daniel Balavoine",
+                    "chanteur": "+33 6 52 50 96 02"
+                },
+                {
+                    "itemId": "29103370-48a0-431f-ba96-525771db1c5b",
+                    "songId": 59399,
+                    "titre": "Callaita",
+                    "artiste": "Bad Bunny & Tainy",
+                    "chanteur": "Como Camarón"
+                },
+                {
+                    "itemId": "a8416184-f308-4863-9321-28a8d8d57de0",
+                    "songId": 59399,
+                    "titre": "Callaita",
+                    "artiste": "Bad Bunny & Tainy",
+                    "chanteur": "Callaita"
+                },
+                {
+                    "itemId": "f68eb151-f129-4e3f-bbe4-4025a3678399",
+                    "songId": 27015,
+                    "titre": "Como camarón",
+                    "artiste": "Estopa",
+                    "chanteur": "Como Camarón "
+                },
+                {
+                    "itemId": "4c084e2a-26f5-4711-b59f-585cbbc9c12d",
+                    "songId": 91096,
+                    "titre": "Fiebre",
+                    "artiste": "Bad Gyal",
+                    "chanteur": "Fiebre "
+                },
+                {
+                    "itemId": "faa06e55-437b-4e96-9385-45aba751db0c",
+                    "songId": 97965,
+                    "titre": "Chulo",
+                    "artiste": "Bad Gyal",
+                    "chanteur": "Chulo"
+                },
+                {
+                    "itemId": "780f3ff9-95d7-42b0-8c74-b3a43e166487",
+                    "songId": 61036,
+                    "titre": "Amarillo",
+                    "artiste": "J Balvin",
+                    "chanteur": "Amarillo"
+                },
+                {
+                    "itemId": "97bbc665-18cb-45ce-8443-e1ffd0e77340",
+                    "songId": 60815,
+                    "titre": "La canción",
+                    "artiste": "J Balvin & Bad Bunny",
+                    "chanteur": "Amarillo"
+                },
+                {
+                    "itemId": "796a995c-5fa8-4430-b11c-5160bdc339bf",
+                    "songId": 55551,
+                    "titre": "Downtown",
+                    "artiste": "J Balvin & Anitta",
+                    "chanteur": "Amarillo"
+                },
+                {
+                    "itemId": "d7d4cb12-1951-45ae-8e2b-a480a2b9f72b",
+                    "songId": 49843,
+                    "titre": "Ginza",
+                    "artiste": "J Balvin",
+                    "chanteur": "Amarillo"
+                },
+                {
+                    "itemId": "ffea2045-8f93-4c42-b73c-6c7db2c36d1c",
+                    "songId": 69260,
+                    "titre": "Forever My Love",
+                    "artiste": "Ed Sheeran & J Balvin",
+                    "chanteur": "Amarillo"
+                },
+                {
+                    "itemId": "7eb9e148-b75d-4ead-8922-9a53b4f2bf99",
+                    "songId": 72490,
+                    "titre": "Safaera",
+                    "artiste": "Bad Bunny & Jowell & Randy & Ñengo Flow",
+                    "chanteur": "Amarillo"
+                },
+                {
+                    "itemId": "cc7a7862-ab26-4f3c-8af3-712c467b23b4",
+                    "songId": 59399,
+                    "titre": "Callaita",
+                    "artiste": "Bad Bunny & Tainy",
+                    "chanteur": "Aina"
+                },
+                {
+                    "itemId": "6638fa8c-8de7-4373-bb95-5ff1b181b281",
+                    "songId": 48931,
+                    "titre": "El Taxi",
+                    "artiste": "Pitbull feat. Osmani Garcia & Sensato",
+                    "chanteur": "Ainairati "
+                },
+                {
+                    "itemId": "a66ef4ce-460a-4349-b78f-8f969f8d9b25",
+                    "songId": 11335,
+                    "titre": "Wonderwall",
+                    "artiste": "Oasis",
+                    "chanteur": "Bajam"
+                },
+                {
+                    "itemId": "d964f99a-6463-4de6-aded-65ec1e58be88",
+                    "songId": 52233,
+                    "titre": "Adrenalina",
+                    "artiste": "Ricky Martin & Jennifer Lopez & Wisin",
+                    "chanteur": "Irati"
+                },
+                {
+                    "itemId": "ccb689ff-0711-4968-be35-62a83be03e8d",
+                    "songId": 11975,
+                    "titre": "Le lundi au soleil",
+                    "artiste": "Claude François",
+                    "chanteur": "Michel"
+                },
+                {
+                    "itemId": "28ab7517-7c1c-49e6-b483-d1c1a806ee80",
+                    "songId": 21351,
+                    "titre": "Human",
+                    "artiste": "The Killers",
+                    "chanteur": "Henry"
+                },
+                {
+                    "itemId": "0acd7a3e-da98-4ca1-beb0-d7f2ce591fc3",
+                    "songId": 88542,
+                    "titre": "Baddies",
+                    "artiste": "Aya Nakamura & Joé Dwèt Filé",
+                    "chanteur": "A2s"
+                },
+                {
+                    "itemId": "0fec24ed-4433-42b8-b277-77cce4fc05e3",
+                    "songId": 11902,
+                    "titre": "Confessions nocturnes",
+                    "artiste": "Diam's & Vitaa",
+                    "chanteur": "A2s"
+                },
+                {
+                    "itemId": "10fcd35a-0227-4f21-b6f2-b6e14b8830ec",
+                    "songId": 5091,
+                    "titre": "Ma philosophie",
+                    "artiste": "Amel Bent",
+                    "chanteur": "Nora"
+                },
+                {
+                    "itemId": "9e020119-b67f-439d-bbfe-51c9792949cd",
+                    "songId": 70624,
+                    "titre": "La vie qu'on mène",
+                    "artiste": "Ninho",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "b49f52b9-3450-4461-97df-38e6899626ae",
+                    "songId": 70624,
+                    "titre": "La vie qu'on mène",
+                    "artiste": "Ninho",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "0edee627-4adb-449e-b980-89e11c12e3d2",
+                    "songId": 70624,
+                    "titre": "La vie qu'on mène",
+                    "artiste": "Ninho",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "924f9f2c-7bb5-40ca-8a4b-ee5a2e827787",
+                    "songId": 70624,
+                    "titre": "La vie qu'on mène",
+                    "artiste": "Ninho",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "e2019167-d065-4935-bc70-ea7262338d48",
+                    "songId": 70624,
+                    "titre": "La vie qu'on mène",
+                    "artiste": "Ninho",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "8810df24-b4a5-4489-a1d0-f44fd9251c2f",
+                    "songId": 20470,
+                    "titre": "Le chasseur",
+                    "artiste": "Michel Delpech",
+                    "chanteur": "Bajam"
+                },
+                {
+                    "itemId": "0981d0f3-b7ed-49ae-a223-a785ac69d157",
+                    "songId": 21891,
+                    "titre": "Addictions",
+                    "artiste": "Superbus",
+                    "chanteur": "AntoineDu69"
+                },
+                {
+                    "itemId": "ffd29116-d683-4515-967a-c86104cb5ac4",
+                    "songId": 73646,
+                    "titre": "92i Veyron",
+                    "artiste": "Booba",
+                    "chanteur": "SasaleS"
+                },
+                {
+                    "itemId": "8841e821-1d55-4af1-9ee2-879b96996574",
+                    "songId": 47571,
+                    "titre": "Andalouse",
+                    "artiste": "Kendji Girac",
+                    "chanteur": "huglastar"
+                },
+                {
+                    "itemId": "39195cec-4fb0-4b36-9eb6-f46f46956b22",
+                    "songId": 39625,
+                    "titre": "Le sens de la vie",
+                    "artiste": "Tal",
+                    "chanteur": "huglastar"
+                },
+                {
+                    "itemId": "88615a36-ba7c-4cbd-b62c-5b88328d271f",
+                    "songId": 80390,
+                    "titre": "Lay All Your Love on Me",
+                    "artiste": "Mamma Mia! (film) (Dominic Cooper & Amanda Seyfried)",
+                    "chanteur": "Clara Baley"
+                },
+                {
+                    "itemId": "e4ccadc3-aed1-4d38-a90e-26d7e8a229f4",
+                    "songId": 76561,
+                    "titre": "Money Money Money (version Française)",
+                    "artiste": "Mamma Mia! (musical)",
+                    "chanteur": "Clara Baley"
+                },
+                {
+                    "itemId": "bd5e89a0-5172-425f-bcfc-f6061baf11b6",
+                    "songId": 8734,
+                    "titre": "Mambo No. 5",
+                    "artiste": "Lou Bega",
+                    "chanteur": "Clara Baley"
+                },
+                {
+                    "itemId": "a79bd633-5871-42ff-8194-0a19ff08c07c",
+                    "songId": 11646,
+                    "titre": "J'irai où tu iras",
+                    "artiste": "Céline Dion & Jean-Jacques Goldman",
+                    "chanteur": "Clara Baley"
+                },
+                {
+                    "itemId": "c54f1e4d-974d-41a9-9a00-3959c6124366",
+                    "songId": 5132,
+                    "titre": "Allumer le feu",
+                    "artiste": "Johnny Hallyday",
+                    "chanteur": "Xavier Dupont"
+                },
+                {
+                    "itemId": "58595ecb-2a53-4062-9da4-33852c39bebe",
+                    "songId": 74641,
+                    "titre": "Fade up",
+                    "artiste": "Zeg P & Hamza & SCH",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "4707ff8d-a4b9-406d-b4c9-666efd1c51ea",
+                    "songId": 91605,
+                    "titre": "A7",
+                    "artiste": "SCH",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "1f0bb4eb-bc87-41c1-aa8b-d6b4e5e05b5d",
+                    "songId": 114675,
+                    "titre": "En boucle",
+                    "artiste": "Adèle Castillon & Zamdane",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "af59713b-e132-4cde-9395-d188c357704c",
+                    "songId": 21891,
+                    "titre": "Addictions",
+                    "artiste": "Superbus",
+                    "chanteur": "cesanneesla75"
+                },
+                {
+                    "itemId": "6205896f-9c48-4bc3-a41a-2440919c5a34",
+                    "songId": 5115,
+                    "titre": "Place des grands hommes",
+                    "artiste": "Patrick Bruel",
+                    "chanteur": "huglastar"
+                },
+                {
+                    "itemId": "2d6875cc-e962-41db-a3fd-1fdf13431fe2",
+                    "songId": 12758,
+                    "titre": "Qui a le droit... (live)",
+                    "artiste": "Patrick Bruel",
+                    "chanteur": "huglastar"
+                },
+                {
+                    "itemId": "0e79e7f2-381b-42b2-9b29-807a40a83047",
+                    "songId": 12235,
+                    "titre": "Casser la voix",
+                    "artiste": "Patrick Bruel",
+                    "chanteur": "huglastar"
+                },
+                {
+                    "itemId": "c6f66717-411d-4b86-84e0-905c1d91c1c0",
+                    "songId": 73646,
+                    "titre": "92i Veyron",
+                    "artiste": "Booba",
+                    "chanteur": "SasaleS"
+                },
+                {
+                    "itemId": "8dbf9dbf-2b3a-4911-a952-f0dc69ee6677",
+                    "songId": 14311,
+                    "titre": "Il avait les mots",
+                    "artiste": "Sheryfa Luna",
+                    "chanteur": "cesanneesla75"
+                },
+                {
+                    "itemId": "457e30bd-84bb-4369-9295-c3af5f9fc8f4",
+                    "songId": 11760,
+                    "titre": "The Sweet Escape",
+                    "artiste": "Gwen Stefani & Akon",
+                    "chanteur": "cesanneesla75"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T02:57:53.063Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "c3b5331c-5d67-4a39-9ea5-9a745e1e01ed",
+                    "songId": 37486,
+                    "titre": "ChatRoulette",
+                    "artiste": "Max Boublil & Sophie Favier",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T02:58:32.654Z",
+            "ajouts": [
+                {
+                    "itemId": "2309024f-d5c2-439e-a57e-810f63678dad",
+                    "songId": 5099,
+                    "titre": "Alexandrie Alexandra",
+                    "artiste": "Claude François",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T02:58:42.736Z",
+            "ajouts": [
+                {
+                    "itemId": "3fe09dbb-bfb0-43f2-9559-4ccfe679b3a7",
+                    "songId": 37290,
+                    "titre": "Vamos a la playa",
+                    "artiste": "Loona (Carisma)",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:02:01.993Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "1dc13e3c-6376-49d2-8cf3-85b35d6dd293",
+                    "songId": 19896,
+                    "titre": "Suavemente (Merengue)",
+                    "artiste": "Elvis Crespo",
+                    "chanteur": "."
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:05:01.207Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "3fe09dbb-bfb0-43f2-9559-4ccfe679b3a7",
+                    "songId": 37290,
+                    "titre": "Vamos a la playa",
+                    "artiste": "Loona (Carisma)",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:09:10.227Z",
+            "ajouts": [
+                {
+                    "itemId": "49faba38-8977-49ca-bbe4-aa2b420b59fe",
+                    "songId": 38104,
+                    "titre": "What Makes You Beautiful",
+                    "artiste": "One Direction",
+                    "chanteur": "Em"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:09:16.582Z",
+            "ajouts": [
+                {
+                    "itemId": "fa52266d-3747-4d98-a855-441eb029424f",
+                    "songId": 44728,
+                    "titre": "Best Song Ever",
+                    "artiste": "One Direction",
+                    "chanteur": "Em"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:09:23.339Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "2309024f-d5c2-439e-a57e-810f63678dad",
+                    "songId": 5099,
+                    "titre": "Alexandrie Alexandra",
+                    "artiste": "Claude François",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:12:02.703Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "69971606-7ebe-451d-99cd-130b624d101f",
+                    "songId": 112899,
+                    "titre": "Jamaican (Bam Bam)",
+                    "artiste": "Hugel & Solto",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:15:49.906Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "0cb8024b-df1b-426c-acb3-0ce41fb45d82",
+                    "songId": 68578,
+                    "titre": "Laissez-moi danser (Monday, Tuesday)",
+                    "artiste": "Dalida",
+                    "chanteur": "Clara Baley"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:18:34.348Z",
+            "ajouts": [
+                {
+                    "itemId": "11ca748c-b02f-47e1-ae5b-4c218a31aa5a",
+                    "songId": 11022,
+                    "titre": "La tribu de Dana",
+                    "artiste": "Manau",
+                    "chanteur": "Bajammmmmmm"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:18:42.705Z",
+            "ajouts": [
+                {
+                    "itemId": "ceb7d3aa-fd25-41ab-b07b-ca780c80a593",
+                    "songId": 11758,
+                    "titre": "Je te promets",
+                    "artiste": "Johnny Hallyday",
+                    "chanteur": "Bajammmmmmm"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:19:11.149Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "0a2d3aba-849c-4b58-8570-561d51476350",
+                    "songId": 45411,
+                    "titre": "Game Over",
+                    "artiste": "Vitaa & GIMS",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:20:44.239Z",
+            "ajouts": [
+                {
+                    "itemId": "927e0f36-96a2-41b7-b4e2-cc95c1ce5251",
+                    "songId": 12297,
+                    "titre": "La boulette (génération nan nan)",
+                    "artiste": "Diam's",
+                    "chanteur": "rico"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:21:06.598Z",
+            "ajouts": [
+                {
+                    "itemId": "03add491-2301-4ca3-89fd-516ee3fb2193",
+                    "songId": 23430,
+                    "titre": "I Gotta Feeling",
+                    "artiste": "Black Eyed Peas",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:21:19.490Z",
+            "ajouts": [
+                {
+                    "itemId": "ac5d0f77-0120-4261-bff3-710c9c599abb",
+                    "songId": 8164,
+                    "titre": "Les démons de minuit",
+                    "artiste": "Images",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:23:51.540Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "0bef2e2d-9477-454e-82ed-a6a8329ba6ac",
+                    "songId": 12176,
+                    "titre": "3 nuits par semaine",
+                    "artiste": "Indochine",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:26:27.884Z",
+            "ajouts": [
+                {
+                    "itemId": "0db7e4a0-4382-4b2f-bc8b-a8e67651ec13",
+                    "songId": 8171,
+                    "titre": "J't'emmène au vent",
+                    "artiste": "Louise Attaque",
+                    "chanteur": "Bajam"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:26:49.670Z",
+            "ajouts": [
+                {
+                    "itemId": "d5bcccda-7287-485c-801f-1279500ea7db",
+                    "songId": 12763,
+                    "titre": "Jeune et con",
+                    "artiste": "Damien Saez",
+                    "chanteur": "Bajam"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:27:19.741Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "ac5d0f77-0120-4261-bff3-710c9c599abb",
+                    "songId": 8164,
+                    "titre": "Les démons de minuit",
+                    "artiste": "Images",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:31:24.956Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "03add491-2301-4ca3-89fd-516ee3fb2193",
+                    "songId": 23430,
+                    "titre": "I Gotta Feeling",
+                    "artiste": "Black Eyed Peas",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:33:23.656Z",
+            "ajouts": [
+                {
+                    "itemId": "aeaea9e4-dded-4c3f-b7c2-704194befc5c",
+                    "songId": 14311,
+                    "titre": "Il avait les mots",
+                    "artiste": "Sheryfa Luna",
+                    "chanteur": "Amber"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:34:52.688Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "927e0f36-96a2-41b7-b4e2-cc95c1ce5251",
+                    "songId": 12297,
+                    "titre": "La boulette (génération nan nan)",
+                    "artiste": "Diam's",
+                    "chanteur": "rico"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:37:57.869Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "0db7e4a0-4382-4b2f-bc8b-a8e67651ec13",
+                    "songId": 8171,
+                    "titre": "J't'emmène au vent",
+                    "artiste": "Louise Attaque",
+                    "chanteur": "Bajam"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:41:37.531Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "aeaea9e4-dded-4c3f-b7c2-704194befc5c",
+                    "songId": 14311,
+                    "titre": "Il avait les mots",
+                    "artiste": "Sheryfa Luna",
+                    "chanteur": "Amber"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:44:27.349Z",
+            "ajouts": [
+                {
+                    "itemId": "1ef5cb12-e917-421f-b5e3-afdd27ec0f7b",
+                    "songId": 20788,
+                    "titre": "Hot n Cold",
+                    "artiste": "Katy Perry",
+                    "chanteur": "Bajam"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:44:37.674Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "e7501a6c-4957-4e55-9edd-e14cbebdc749",
+                    "songId": 18179,
+                    "titre": "Sarà perché ti amo",
+                    "artiste": "Ricchi e Poveri",
+                    "chanteur": "Cate"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:45:09.846Z",
+            "ajouts": [
+                {
+                    "itemId": "8aaa16fc-fb25-4ad7-a3d7-55a8fcbc1ed9",
+                    "songId": 11876,
+                    "titre": "On s'attache",
+                    "artiste": "Christophe Maé",
+                    "chanteur": "Amber"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:46:09.499Z",
+            "ajouts": [
+                {
+                    "itemId": "5fcde771-b6e2-4e26-afc2-a5f1a419aec7",
+                    "songId": 11876,
+                    "titre": "On s'attache",
+                    "artiste": "Christophe Maé",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:47:49.861Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "d0e15aac-29c9-4b47-8209-d8f18fcfb52a",
+                    "songId": 20470,
+                    "titre": "Le chasseur",
+                    "artiste": "Michel Delpech",
+                    "chanteur": "Bajam"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:50:42.058Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "5fcde771-b6e2-4e26-afc2-a5f1a419aec7",
+                    "songId": 11876,
+                    "titre": "On s'attache",
+                    "artiste": "Christophe Maé",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:51:03.767Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "0dbffb58-8f45-43da-808f-17ce3bc43f65",
+                    "songId": 43983,
+                    "titre": "La dernière danse (ne rentre pas chez toi ce soir)",
+                    "artiste": "Slaï",
+                    "chanteur": "Lili"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:52:55.772Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "c490c311-97a7-468e-a882-2f3f137a3147",
+                    "songId": 10433,
+                    "titre": "Ces soirées-là",
+                    "artiste": "Yannick",
+                    "chanteur": "Phi phi"
+                },
+                {
+                    "itemId": "4bbec96d-14d2-4b9f-9e60-5448d086e3bc",
+                    "songId": 42407,
+                    "titre": "No Woman, No Cry (Album Version)",
+                    "artiste": "Bob Marley",
+                    "chanteur": "Lili"
+                },
+                {
+                    "itemId": "bdfb3c6d-0680-4955-a36f-1e88506b55ae",
+                    "songId": 26328,
+                    "titre": "Shy Guy",
+                    "artiste": "Diana King",
+                    "chanteur": "Lili"
+                },
+                {
+                    "itemId": "1418d8be-6f0e-4f36-84fd-b34342d93cb8",
+                    "songId": 12400,
+                    "titre": "Les lacs du Connemara",
+                    "artiste": "Michel Sardou",
+                    "chanteur": null
+                },
+                {
+                    "itemId": "8cd4f026-a9e8-4e9d-bd7c-7deafbc71391",
+                    "songId": 50164,
+                    "titre": "Sapés comme jamais",
+                    "artiste": "GIMS & Niska",
+                    "chanteur": "Phi phi"
+                },
+                {
+                    "itemId": "1c1cdbdb-4666-4acd-ac7a-741533470339",
+                    "songId": 18674,
+                    "titre": "Como la flor",
+                    "artiste": "Selena",
+                    "chanteur": "Los Dinos"
+                },
+                {
+                    "itemId": "f838cc5f-1c44-43ec-85e9-a86830f7cb0a",
+                    "songId": 11658,
+                    "titre": "L'envie",
+                    "artiste": "Johnny Hallyday",
+                    "chanteur": "Carlita"
+                },
+                {
+                    "itemId": "36965f54-83b9-4b27-ad26-d7391ef496f4",
+                    "songId": 15513,
+                    "titre": "Pour Some Sugar on Me",
+                    "artiste": "Def Leppard",
+                    "chanteur": "Sergyy"
+                },
+                {
+                    "itemId": "207e097b-18c5-41d2-9505-cec957db47ca",
+                    "songId": 19838,
+                    "titre": "Amor de mis amores",
+                    "artiste": "Paco",
+                    "chanteur": "Fifi"
+                },
+                {
+                    "itemId": "00310d02-52e3-4c6b-92a2-19e3510c0dcc",
+                    "songId": 35680,
+                    "titre": "Price Tag",
+                    "artiste": "Jessie J & B.o.B",
+                    "chanteur": "Ninon"
+                },
+                {
+                    "itemId": "c24e9497-c522-421e-bf7f-29ec90627c7f",
+                    "songId": 13272,
+                    "titre": "Teenage Dirtbag",
+                    "artiste": "Wheatus",
+                    "chanteur": "Ninon"
+                },
+                {
+                    "itemId": "0654c7f5-ebed-435a-858e-87850c086e24",
+                    "songId": 56332,
+                    "titre": "Bella ciao",
+                    "artiste": "Chico & The Gypsies",
+                    "chanteur": "Fifi"
+                },
+                {
+                    "itemId": "95f44b34-47a7-4481-9f72-69cd1a5ce0f0",
+                    "songId": 12800,
+                    "titre": "Englishman in New York",
+                    "artiste": "Sting",
+                    "chanteur": "Las súper nenas"
+                },
+                {
+                    "itemId": "b1d79716-834c-4ae1-aac1-9b9e83fef415",
+                    "songId": 99053,
+                    "titre": "Y viva España",
+                    "artiste": "Manolo Escobar",
+                    "chanteur": "Fifi"
+                },
+                {
+                    "itemId": "3787a775-5132-4c40-bcaa-c2077699e266",
+                    "songId": 10906,
+                    "titre": "Come On Eileen",
+                    "artiste": "Dexys Midnight Runners",
+                    "chanteur": "Ninon"
+                },
+                {
+                    "itemId": "fcf9ae9b-22c2-4d7e-9be6-8b9734520924",
+                    "songId": 23239,
+                    "titre": "Bulletproof",
+                    "artiste": "La Roux",
+                    "chanteur": "Ninon"
+                },
+                {
+                    "itemId": "8c0a4404-7e35-4d67-be3f-81c726b48213",
+                    "songId": 5616,
+                    "titre": "Somewhere Only We Know",
+                    "artiste": "Keane",
+                    "chanteur": "James"
+                },
+                {
+                    "itemId": "1ff2a81b-719b-4d84-b415-a4a8f118e0ad",
+                    "songId": 21012,
+                    "titre": "Urgent",
+                    "artiste": "Foreigner",
+                    "chanteur": "Sergyy"
+                },
+                {
+                    "itemId": "c9b8de49-878f-4895-802c-b4e88fc2f5b4",
+                    "songId": 114423,
+                    "titre": "Flower in a Hurricane",
+                    "artiste": "Grand Theft Auto VI",
+                    "chanteur": "Sabphil"
+                },
+                {
+                    "itemId": "d377002c-e142-48fe-ac51-cb47de523082",
+                    "songId": 101632,
+                    "titre": "Sexy Nana",
+                    "artiste": "Aya Nakamura & La Rvfleuze",
+                    "chanteur": "Phil and co"
+                },
+                {
+                    "itemId": "e2cff623-02b3-4ca8-b791-86208ffd5709",
+                    "songId": 45250,
+                    "titre": "Riptide",
+                    "artiste": "Vance Joy",
+                    "chanteur": "Barranca"
+                },
+                {
+                    "itemId": "642f9a4f-3058-4ad3-acb4-7994a70e70d5",
+                    "songId": 12208,
+                    "titre": "Umbrella",
+                    "artiste": "Rihanna & Jay-Z",
+                    "chanteur": "Barranca"
+                },
+                {
+                    "itemId": "1fb4c098-47a6-4145-9c02-74f74cce6588",
+                    "songId": 39993,
+                    "titre": "Starships",
+                    "artiste": "Nicki Minaj",
+                    "chanteur": "Barranca"
+                },
+                {
+                    "itemId": "9706b37f-21d0-442e-ba95-a4f64497c36a",
+                    "songId": 20788,
+                    "titre": "Hot n Cold",
+                    "artiste": "Katy Perry",
+                    "chanteur": "Barranca"
+                },
+                {
+                    "itemId": "a8cea2cd-6123-4a3e-be94-e1aaa8d61c01",
+                    "songId": 51007,
+                    "titre": "Kiss It Better",
+                    "artiste": "Rihanna",
+                    "chanteur": "Barranca"
+                },
+                {
+                    "itemId": "6ee6709a-4c3e-4acb-a845-562abf633bdb",
+                    "songId": 11646,
+                    "titre": "J'irai où tu iras",
+                    "artiste": "Céline Dion & Jean-Jacques Goldman",
+                    "chanteur": "Carlita"
+                },
+                {
+                    "itemId": "18672017-100f-472b-a6a4-a2473898023e",
+                    "songId": 51251,
+                    "titre": "This Is What You Came For",
+                    "artiste": "Calvin Harris & Rihanna",
+                    "chanteur": "James"
+                },
+                {
+                    "itemId": "720e7028-4d88-4b46-955c-59a7544b71d4",
+                    "songId": 19450,
+                    "titre": "Mexico",
+                    "artiste": "Luis Mariano",
+                    "chanteur": "Fifi"
+                },
+                {
+                    "itemId": "07b94b0b-0a42-4dc2-8d0a-44c5d026a0e4",
+                    "songId": 85156,
+                    "titre": "Fuck Love",
+                    "artiste": "XXXTentacion & Trippie Redd",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "c8a56da2-df1d-4450-9a3c-29ac87cd8e7c",
+                    "songId": 92030,
+                    "titre": "Fuck Being a Princess",
+                    "artiste": "Esme Rose",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "60670fd6-b4f3-4056-9feb-9a2882d1a986",
+                    "songId": 57273,
+                    "titre": "Fucked With An Anchor",
+                    "artiste": "Alestorm",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "3bb7cd0e-f6b4-4991-9f35-b4c36128a34a",
+                    "songId": 66797,
+                    "titre": "I Don't Fuck with You",
+                    "artiste": "Big Sean & E-40",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "864a5106-7904-4ac6-a4c3-c8933895705f",
+                    "songId": 57273,
+                    "titre": "Fucked With An Anchor",
+                    "artiste": "Alestorm",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "06a58b2b-fc99-453f-892a-fbc94aedaa6e",
+                    "songId": 71639,
+                    "titre": "Fuckboi",
+                    "artiste": "Electric Callboy & Conquer Divide",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "24fe572d-a26b-41a8-afd9-4978c04825e8",
+                    "songId": 77736,
+                    "titre": "Born to Fuck",
+                    "artiste": "Wheeler Walker, Jr.",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "1d477c48-622b-4e19-ac32-92b1ba07123e",
+                    "songId": 22867,
+                    "titre": "Fuck You",
+                    "artiste": "Lily Allen",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "248cd2be-4b82-40df-9fbd-7cdc471ba8d1",
+                    "songId": 57273,
+                    "titre": "Fucked With An Anchor",
+                    "artiste": "Alestorm",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "da7acfd5-f957-433a-9f49-3729066a920b",
+                    "songId": 66797,
+                    "titre": "I Don't Fuck with You",
+                    "artiste": "Big Sean & E-40",
+                    "chanteur": "JJ"
+                },
+                {
+                    "itemId": "5106f0f8-9595-4a2c-a422-05e81c0c67a9",
+                    "songId": 5132,
+                    "titre": "Allumer le feu",
+                    "artiste": "Johnny Hallyday",
+                    "chanteur": "Mariam"
+                },
+                {
+                    "itemId": "7a96ee7e-3611-4ed0-a4b8-6eb841e13191",
+                    "songId": 63219,
+                    "titre": "Maledetta Primavera",
+                    "artiste": "Loretta Goggi",
+                    "chanteur": "Barranca"
+                },
+                {
+                    "itemId": "e344fb1d-7e5f-4f31-b95f-1abef8cab5ec",
+                    "songId": 54811,
+                    "titre": "Reine",
+                    "artiste": "Dadju",
+                    "chanteur": "Bossssssssss"
+                },
+                {
+                    "itemId": "4878b3a3-81d1-4fd9-b651-63f6f6f70cc8",
+                    "songId": 11335,
+                    "titre": "Wonderwall",
+                    "artiste": "Oasis",
+                    "chanteur": "Bossssssssss"
+                },
+                {
+                    "itemId": "4087764f-a578-43ee-8e2d-3571c12da83e",
+                    "songId": 12536,
+                    "titre": "Être une femme",
+                    "artiste": "Michel Sardou",
+                    "chanteur": "Michel"
+                },
+                {
+                    "itemId": "64ec78a4-a266-4ad2-8da3-8aa564e0d727",
+                    "songId": 11975,
+                    "titre": "Le lundi au soleil",
+                    "artiste": "Claude François",
+                    "chanteur": "Michel"
+                },
+                {
+                    "itemId": "67291faa-d541-4dd0-b5df-2fd89339b988",
+                    "songId": 63503,
+                    "titre": "Les lacs du Connemara (live 2018 - à la Seine Musicale)",
+                    "artiste": "Michel Sardou",
+                    "chanteur": "Solal"
+                },
+                {
+                    "itemId": "987ec2d6-3d63-4b08-be9e-41e9699ea4f2",
+                    "songId": 6278,
+                    "titre": "World, Hold On (Children of the Sky)",
+                    "artiste": "Bob Sinclar",
+                    "chanteur": "STP MON FRERE"
+                },
+                {
+                    "itemId": "f15fc814-ee6f-4d82-81ad-04ada0b78bbd",
+                    "songId": 20470,
+                    "titre": "Le chasseur",
+                    "artiste": "Michel Delpech",
+                    "chanteur": "Lena"
+                },
+                {
+                    "itemId": "45cddab9-b2e9-4c81-8711-21f13ea9d1b8",
+                    "songId": 5980,
+                    "titre": "Dernière danse",
+                    "artiste": "Kyo",
+                    "chanteur": "Gr20"
+                },
+                {
+                    "itemId": "70d949ad-cde0-4756-a132-916c9a62f6e2",
+                    "songId": 86062,
+                    "titre": "BAILE INoLVIDABLE",
+                    "artiste": "Bad Bunny",
+                    "chanteur": "Laki"
+                },
+                {
+                    "itemId": "e0b80cfc-1114-41d0-bb09-7143b8a2093e",
+                    "songId": 85938,
+                    "titre": "DtMF",
+                    "artiste": "Bad Bunny",
+                    "chanteur": "Laki"
+                },
+                {
+                    "itemId": "e95577bb-1cf4-49dc-be4d-321773d353a3",
+                    "songId": 82194,
+                    "titre": "Si antes te hubiera conocido",
+                    "artiste": "Karol G",
+                    "chanteur": "Laki"
+                },
+                {
+                    "itemId": "2e53b3c9-34cd-491a-9423-079ac9a6ab48",
+                    "songId": 25856,
+                    "titre": "Dragostea din tei",
+                    "artiste": "O-Zone",
+                    "chanteur": "Bobby"
+                },
+                {
+                    "itemId": "b1d07b05-d21b-45bb-8cdc-fe1554c7b0a7",
+                    "songId": 19192,
+                    "titre": "99 Luftballons",
+                    "artiste": "Nena",
+                    "chanteur": "Filipo"
+                },
+                {
+                    "itemId": "b0f21676-bd2c-46fc-b668-2b90bf8e1c63",
+                    "songId": 12400,
+                    "titre": "Les lacs du Connemara",
+                    "artiste": "Michel Sardou",
+                    "chanteur": "Nicoco"
+                },
+                {
+                    "itemId": "e4f4c295-c6e9-48d1-ac63-8885e5325cfb",
+                    "songId": 16022,
+                    "titre": "Le pouvoir des fleurs",
+                    "artiste": "Laurent Voulzy",
+                    "chanteur": "Rodrigue et Lena "
+                },
+                {
+                    "itemId": "16fc392b-c51b-483e-9717-6ef2cbb434f5",
+                    "songId": 25856,
+                    "titre": "Dragostea din tei",
+                    "artiste": "O-Zone",
+                    "chanteur": "Bobby"
+                },
+                {
+                    "itemId": "3981531d-415b-4092-9975-f53b4b55c796",
+                    "songId": 7300,
+                    "titre": "Dancing Queen",
+                    "artiste": "ABBA",
+                    "chanteur": "Maël "
+                },
+                {
+                    "itemId": "ac8616bd-0f8d-4f96-95cb-659c270cb6e2",
+                    "songId": 6782,
+                    "titre": "L'envie d'aimer (Version single)",
+                    "artiste": "Les Dix Commandements",
+                    "chanteur": "Hemax"
+                },
+                {
+                    "itemId": "0b428389-6071-4f8b-b839-ac109fb7c372",
+                    "songId": 89933,
+                    "titre": "Parisienne",
+                    "artiste": "GIMS & La Mano 1.9",
+                    "chanteur": "Jiggly"
+                },
+                {
+                    "itemId": "6f31d3e9-1146-45ae-9901-8cec9c084593",
+                    "songId": 80987,
+                    "titre": "Alta marea",
+                    "artiste": "Antonello Venditti",
+                    "chanteur": "Cate"
+                },
+                {
+                    "itemId": "63c2bcd1-5b64-49b7-85c7-d61e7d1981c7",
+                    "songId": 68578,
+                    "titre": "Laissez-moi danser (Monday, Tuesday)",
+                    "artiste": "Dalida",
+                    "chanteur": "Jiggly"
+                },
+                {
+                    "itemId": "08930c25-08fa-4245-a5c4-933b301a9508",
+                    "songId": 54955,
+                    "titre": "Certe notti",
+                    "artiste": "Luciano Ligabue",
+                    "chanteur": "Cate"
+                },
+                {
+                    "itemId": "936d3b8a-11c3-45d2-aaa6-414b353f64ec",
+                    "songId": 12257,
+                    "titre": "Don't Stop Me Now",
+                    "artiste": "Queen",
+                    "chanteur": "Alma"
+                },
+                {
+                    "itemId": "986aef1e-76a1-4e03-8839-97f923ea4f7a",
+                    "songId": 57888,
+                    "titre": "Baila Baila Baila",
+                    "artiste": "Ozuna",
+                    "chanteur": "Jiggly"
+                },
+                {
+                    "itemId": "cd5c0c02-80b0-493d-8b01-5200a0042dac",
+                    "songId": 36019,
+                    "titre": "Set Fire to the Rain",
+                    "artiste": "Adele",
+                    "chanteur": "Manon and the boys  "
+                },
+                {
+                    "itemId": "ce38b7db-a66d-4093-95f4-ab58b8fe21f8",
+                    "songId": 85918,
+                    "titre": "NUEVAYoL",
+                    "artiste": "Bad Bunny",
+                    "chanteur": "Bob"
+                },
+                {
+                    "itemId": "040210d9-93a5-49c2-a22a-712036d05e98",
+                    "songId": 7869,
+                    "titre": "Belle",
+                    "artiste": "Notre-Dame de Paris",
+                    "chanteur": "Nathan "
+                },
+                {
+                    "itemId": "a5181d1b-2e63-488e-8565-100a851ee7cc",
+                    "songId": 23290,
+                    "titre": "Dans les yeux d'Emilie",
+                    "artiste": "Joe Dassin",
+                    "chanteur": "La réunion"
+                },
+                {
+                    "itemId": "2142be22-b36e-485e-9a5d-a27cb0fbbd38",
+                    "songId": 20435,
+                    "titre": "L'Italiano",
+                    "artiste": "Toto Cutugno",
+                    "chanteur": "Cate"
+                },
+                {
+                    "itemId": "bf568c76-d625-4a5c-a62b-8d3d35583fe6",
+                    "songId": 112807,
+                    "titre": "Maladie",
+                    "artiste": "Mauvais Djo",
+                    "chanteur": "Jiggly"
+                },
+                {
+                    "itemId": "2c2c4324-96e0-4681-95a9-34e399a6bccb",
+                    "songId": 19004,
+                    "titre": "When Love Takes Over",
+                    "artiste": "David Guetta & Kelly Rowland",
+                    "chanteur": "Bajam"
+                },
+                {
+                    "itemId": "725a1dc6-d49b-45d0-a32c-2b998dc6d3df",
+                    "songId": 74493,
+                    "titre": "Balader",
+                    "artiste": "Soolking & Niska",
+                    "chanteur": "Jiggly"
+                },
+                {
+                    "itemId": "233490c0-6a56-40e2-9f8c-bb3887ff9cf1",
+                    "songId": 102466,
+                    "titre": "Pilé",
+                    "artiste": "Mauvais Djo",
+                    "chanteur": "Jiggly"
+                },
+                {
+                    "itemId": "3a09f582-8e72-4dca-836b-6ba48861c612",
+                    "songId": 55731,
+                    "titre": "À nos souvenirs",
+                    "artiste": "Trois Cafés Gourmands",
+                    "chanteur": "Amber"
+                },
+                {
+                    "itemId": "095d495d-2140-482a-b88d-7458983f6d2d",
+                    "songId": 86637,
+                    "titre": "La morocha",
+                    "artiste": "Luck Ra & BM Brian Sánchez",
+                    "chanteur": "Léna et Nathan "
+                },
+                {
+                    "itemId": "c768182f-162f-4494-9dd2-b774711cede3",
+                    "songId": 22809,
+                    "titre": "A far l'amore comincia tu",
+                    "artiste": "Raffaella Carrà",
+                    "chanteur": "Cate"
+                },
+                {
+                    "itemId": "ea3b371e-d934-4d05-a344-2fc045dfc8ff",
+                    "songId": 12304,
+                    "titre": "Emmenez-moi",
+                    "artiste": "Charles Aznavour",
+                    "chanteur": "Moonyyyyyyyyy"
+                },
+                {
+                    "itemId": "fe2e1c3f-5598-4040-8632-71fd21f758b9",
+                    "songId": 60710,
+                    "titre": "Sere nere",
+                    "artiste": "Tiziano Ferro",
+                    "chanteur": "Berna"
+                },
+                {
+                    "itemId": "a6c24e0a-f937-45f5-9351-64f42ddb60d8",
+                    "songId": 66324,
+                    "titre": "Bande organisée",
+                    "artiste": "Jul & SCH, Kofs, Naps, Soso Maness, Elams, Houari & Solda",
+                    "chanteur": "bibo"
+                },
+                {
+                    "itemId": "ac481757-633e-4f0d-8d7f-2ad9b85f5da2",
+                    "songId": 21629,
+                    "titre": "Les Corons",
+                    "artiste": "Pierre Bachelet",
+                    "chanteur": "Rodriguo "
+                },
+                {
+                    "itemId": "b6b0c4ca-69f0-4b4f-9352-1ebf08411df6",
+                    "songId": 90104,
+                    "titre": "Paris",
+                    "artiste": "Nono la Grinta",
+                    "chanteur": "bibo"
+                },
+                {
+                    "itemId": "4140d7bb-d83a-4c04-8943-1b7e640b9ef4",
+                    "songId": 43055,
+                    "titre": "Una carezza in un pugno",
+                    "artiste": "Adriano Celentano",
+                    "chanteur": "Berna"
+                },
+                {
+                    "itemId": "eabfb760-8b23-4ab8-8900-9bb7334aa2ae",
+                    "songId": 69018,
+                    "titre": "Lettre à une femme",
+                    "artiste": "Ninho",
+                    "chanteur": "SasaleS"
+                },
+                {
+                    "itemId": "6626da6b-8c6e-462d-9be4-a5509d8eefe4",
+                    "songId": 55709,
+                    "titre": "Te boté (remix)",
+                    "artiste": "Bad Bunny & Casper, Nio García, Darrell, Ozuna & Nicky Jam",
+                    "chanteur": "Fr40"
+                },
+                {
+                    "itemId": "9b915bce-5d4d-41e2-aafb-8537c38214cc",
+                    "songId": 82194,
+                    "titre": "Si antes te hubiera conocido",
+                    "artiste": "Karol G",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "d2b69ffb-5f52-445e-9ec9-83ab31d78792",
+                    "songId": 61576,
+                    "titre": "Un'avventura",
+                    "artiste": "Lucio Battisti",
+                    "chanteur": "Pierp"
+                },
+                {
+                    "itemId": "464e2df6-041e-4f95-b403-fce392baecf7",
+                    "songId": 73646,
+                    "titre": "92i Veyron",
+                    "artiste": "Booba",
+                    "chanteur": "Baiseman"
+                },
+                {
+                    "itemId": "f15b9e6a-72fe-4f99-b920-7de251c43d89",
+                    "songId": 40221,
+                    "titre": "Wati by Night",
+                    "artiste": "Sexion d'Assaut & Dry",
+                    "chanteur": "Bobby"
+                },
+                {
+                    "itemId": "100b980b-3c3b-41bf-b453-61c6178a9994",
+                    "songId": 12293,
+                    "titre": "Le chanteur",
+                    "artiste": "Daniel Balavoine",
+                    "chanteur": "+33 6 52 50 96 02"
+                },
+                {
+                    "itemId": "29103370-48a0-431f-ba96-525771db1c5b",
+                    "songId": 59399,
+                    "titre": "Callaita",
+                    "artiste": "Bad Bunny & Tainy",
+                    "chanteur": "Como Camarón"
+                },
+                {
+                    "itemId": "a8416184-f308-4863-9321-28a8d8d57de0",
+                    "songId": 59399,
+                    "titre": "Callaita",
+                    "artiste": "Bad Bunny & Tainy",
+                    "chanteur": "Callaita"
+                },
+                {
+                    "itemId": "f68eb151-f129-4e3f-bbe4-4025a3678399",
+                    "songId": 27015,
+                    "titre": "Como camarón",
+                    "artiste": "Estopa",
+                    "chanteur": "Como Camarón "
+                },
+                {
+                    "itemId": "4c084e2a-26f5-4711-b59f-585cbbc9c12d",
+                    "songId": 91096,
+                    "titre": "Fiebre",
+                    "artiste": "Bad Gyal",
+                    "chanteur": "Fiebre "
+                },
+                {
+                    "itemId": "faa06e55-437b-4e96-9385-45aba751db0c",
+                    "songId": 97965,
+                    "titre": "Chulo",
+                    "artiste": "Bad Gyal",
+                    "chanteur": "Chulo"
+                },
+                {
+                    "itemId": "780f3ff9-95d7-42b0-8c74-b3a43e166487",
+                    "songId": 61036,
+                    "titre": "Amarillo",
+                    "artiste": "J Balvin",
+                    "chanteur": "Amarillo"
+                },
+                {
+                    "itemId": "97bbc665-18cb-45ce-8443-e1ffd0e77340",
+                    "songId": 60815,
+                    "titre": "La canción",
+                    "artiste": "J Balvin & Bad Bunny",
+                    "chanteur": "Amarillo"
+                },
+                {
+                    "itemId": "796a995c-5fa8-4430-b11c-5160bdc339bf",
+                    "songId": 55551,
+                    "titre": "Downtown",
+                    "artiste": "J Balvin & Anitta",
+                    "chanteur": "Amarillo"
+                },
+                {
+                    "itemId": "d7d4cb12-1951-45ae-8e2b-a480a2b9f72b",
+                    "songId": 49843,
+                    "titre": "Ginza",
+                    "artiste": "J Balvin",
+                    "chanteur": "Amarillo"
+                },
+                {
+                    "itemId": "ffea2045-8f93-4c42-b73c-6c7db2c36d1c",
+                    "songId": 69260,
+                    "titre": "Forever My Love",
+                    "artiste": "Ed Sheeran & J Balvin",
+                    "chanteur": "Amarillo"
+                },
+                {
+                    "itemId": "7eb9e148-b75d-4ead-8922-9a53b4f2bf99",
+                    "songId": 72490,
+                    "titre": "Safaera",
+                    "artiste": "Bad Bunny & Jowell & Randy & Ñengo Flow",
+                    "chanteur": "Amarillo"
+                },
+                {
+                    "itemId": "cc7a7862-ab26-4f3c-8af3-712c467b23b4",
+                    "songId": 59399,
+                    "titre": "Callaita",
+                    "artiste": "Bad Bunny & Tainy",
+                    "chanteur": "Aina"
+                },
+                {
+                    "itemId": "6638fa8c-8de7-4373-bb95-5ff1b181b281",
+                    "songId": 48931,
+                    "titre": "El Taxi",
+                    "artiste": "Pitbull feat. Osmani Garcia & Sensato",
+                    "chanteur": "Ainairati "
+                },
+                {
+                    "itemId": "a66ef4ce-460a-4349-b78f-8f969f8d9b25",
+                    "songId": 11335,
+                    "titre": "Wonderwall",
+                    "artiste": "Oasis",
+                    "chanteur": "Bajam"
+                },
+                {
+                    "itemId": "d964f99a-6463-4de6-aded-65ec1e58be88",
+                    "songId": 52233,
+                    "titre": "Adrenalina",
+                    "artiste": "Ricky Martin & Jennifer Lopez & Wisin",
+                    "chanteur": "Irati"
+                },
+                {
+                    "itemId": "ccb689ff-0711-4968-be35-62a83be03e8d",
+                    "songId": 11975,
+                    "titre": "Le lundi au soleil",
+                    "artiste": "Claude François",
+                    "chanteur": "Michel"
+                },
+                {
+                    "itemId": "28ab7517-7c1c-49e6-b483-d1c1a806ee80",
+                    "songId": 21351,
+                    "titre": "Human",
+                    "artiste": "The Killers",
+                    "chanteur": "Henry"
+                },
+                {
+                    "itemId": "0acd7a3e-da98-4ca1-beb0-d7f2ce591fc3",
+                    "songId": 88542,
+                    "titre": "Baddies",
+                    "artiste": "Aya Nakamura & Joé Dwèt Filé",
+                    "chanteur": "A2s"
+                },
+                {
+                    "itemId": "0fec24ed-4433-42b8-b277-77cce4fc05e3",
+                    "songId": 11902,
+                    "titre": "Confessions nocturnes",
+                    "artiste": "Diam's & Vitaa",
+                    "chanteur": "A2s"
+                },
+                {
+                    "itemId": "10fcd35a-0227-4f21-b6f2-b6e14b8830ec",
+                    "songId": 5091,
+                    "titre": "Ma philosophie",
+                    "artiste": "Amel Bent",
+                    "chanteur": "Nora"
+                },
+                {
+                    "itemId": "9e020119-b67f-439d-bbfe-51c9792949cd",
+                    "songId": 70624,
+                    "titre": "La vie qu'on mène",
+                    "artiste": "Ninho",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "b49f52b9-3450-4461-97df-38e6899626ae",
+                    "songId": 70624,
+                    "titre": "La vie qu'on mène",
+                    "artiste": "Ninho",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "0edee627-4adb-449e-b980-89e11c12e3d2",
+                    "songId": 70624,
+                    "titre": "La vie qu'on mène",
+                    "artiste": "Ninho",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "924f9f2c-7bb5-40ca-8a4b-ee5a2e827787",
+                    "songId": 70624,
+                    "titre": "La vie qu'on mène",
+                    "artiste": "Ninho",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "e2019167-d065-4935-bc70-ea7262338d48",
+                    "songId": 70624,
+                    "titre": "La vie qu'on mène",
+                    "artiste": "Ninho",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "8810df24-b4a5-4489-a1d0-f44fd9251c2f",
+                    "songId": 20470,
+                    "titre": "Le chasseur",
+                    "artiste": "Michel Delpech",
+                    "chanteur": "Bajam"
+                },
+                {
+                    "itemId": "0981d0f3-b7ed-49ae-a223-a785ac69d157",
+                    "songId": 21891,
+                    "titre": "Addictions",
+                    "artiste": "Superbus",
+                    "chanteur": "AntoineDu69"
+                },
+                {
+                    "itemId": "ffd29116-d683-4515-967a-c86104cb5ac4",
+                    "songId": 73646,
+                    "titre": "92i Veyron",
+                    "artiste": "Booba",
+                    "chanteur": "SasaleS"
+                },
+                {
+                    "itemId": "8841e821-1d55-4af1-9ee2-879b96996574",
+                    "songId": 47571,
+                    "titre": "Andalouse",
+                    "artiste": "Kendji Girac",
+                    "chanteur": "huglastar"
+                },
+                {
+                    "itemId": "39195cec-4fb0-4b36-9eb6-f46f46956b22",
+                    "songId": 39625,
+                    "titre": "Le sens de la vie",
+                    "artiste": "Tal",
+                    "chanteur": "huglastar"
+                },
+                {
+                    "itemId": "88615a36-ba7c-4cbd-b62c-5b88328d271f",
+                    "songId": 80390,
+                    "titre": "Lay All Your Love on Me",
+                    "artiste": "Mamma Mia! (film) (Dominic Cooper & Amanda Seyfried)",
+                    "chanteur": "Clara Baley"
+                },
+                {
+                    "itemId": "e4ccadc3-aed1-4d38-a90e-26d7e8a229f4",
+                    "songId": 76561,
+                    "titre": "Money Money Money (version Française)",
+                    "artiste": "Mamma Mia! (musical)",
+                    "chanteur": "Clara Baley"
+                },
+                {
+                    "itemId": "bd5e89a0-5172-425f-bcfc-f6061baf11b6",
+                    "songId": 8734,
+                    "titre": "Mambo No. 5",
+                    "artiste": "Lou Bega",
+                    "chanteur": "Clara Baley"
+                },
+                {
+                    "itemId": "a79bd633-5871-42ff-8194-0a19ff08c07c",
+                    "songId": 11646,
+                    "titre": "J'irai où tu iras",
+                    "artiste": "Céline Dion & Jean-Jacques Goldman",
+                    "chanteur": "Clara Baley"
+                },
+                {
+                    "itemId": "c54f1e4d-974d-41a9-9a00-3959c6124366",
+                    "songId": 5132,
+                    "titre": "Allumer le feu",
+                    "artiste": "Johnny Hallyday",
+                    "chanteur": "Xavier Dupont"
+                },
+                {
+                    "itemId": "58595ecb-2a53-4062-9da4-33852c39bebe",
+                    "songId": 74641,
+                    "titre": "Fade up",
+                    "artiste": "Zeg P & Hamza & SCH",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "4707ff8d-a4b9-406d-b4c9-666efd1c51ea",
+                    "songId": 91605,
+                    "titre": "A7",
+                    "artiste": "SCH",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "1f0bb4eb-bc87-41c1-aa8b-d6b4e5e05b5d",
+                    "songId": 114675,
+                    "titre": "En boucle",
+                    "artiste": "Adèle Castillon & Zamdane",
+                    "chanteur": "Geogeoshowww"
+                },
+                {
+                    "itemId": "af59713b-e132-4cde-9395-d188c357704c",
+                    "songId": 21891,
+                    "titre": "Addictions",
+                    "artiste": "Superbus",
+                    "chanteur": "cesanneesla75"
+                },
+                {
+                    "itemId": "6205896f-9c48-4bc3-a41a-2440919c5a34",
+                    "songId": 5115,
+                    "titre": "Place des grands hommes",
+                    "artiste": "Patrick Bruel",
+                    "chanteur": "huglastar"
+                },
+                {
+                    "itemId": "2d6875cc-e962-41db-a3fd-1fdf13431fe2",
+                    "songId": 12758,
+                    "titre": "Qui a le droit... (live)",
+                    "artiste": "Patrick Bruel",
+                    "chanteur": "huglastar"
+                },
+                {
+                    "itemId": "0e79e7f2-381b-42b2-9b29-807a40a83047",
+                    "songId": 12235,
+                    "titre": "Casser la voix",
+                    "artiste": "Patrick Bruel",
+                    "chanteur": "huglastar"
+                },
+                {
+                    "itemId": "c6f66717-411d-4b86-84e0-905c1d91c1c0",
+                    "songId": 73646,
+                    "titre": "92i Veyron",
+                    "artiste": "Booba",
+                    "chanteur": "SasaleS"
+                },
+                {
+                    "itemId": "8dbf9dbf-2b3a-4911-a952-f0dc69ee6677",
+                    "songId": 14311,
+                    "titre": "Il avait les mots",
+                    "artiste": "Sheryfa Luna",
+                    "chanteur": "cesanneesla75"
+                },
+                {
+                    "itemId": "457e30bd-84bb-4369-9295-c3af5f9fc8f4",
+                    "songId": 11760,
+                    "titre": "The Sweet Escape",
+                    "artiste": "Gwen Stefani & Akon",
+                    "chanteur": "cesanneesla75"
+                },
+                {
+                    "itemId": "49faba38-8977-49ca-bbe4-aa2b420b59fe",
+                    "songId": 38104,
+                    "titre": "What Makes You Beautiful",
+                    "artiste": "One Direction",
+                    "chanteur": "Em"
+                },
+                {
+                    "itemId": "fa52266d-3747-4d98-a855-441eb029424f",
+                    "songId": 44728,
+                    "titre": "Best Song Ever",
+                    "artiste": "One Direction",
+                    "chanteur": "Em"
+                },
+                {
+                    "itemId": "11ca748c-b02f-47e1-ae5b-4c218a31aa5a",
+                    "songId": 11022,
+                    "titre": "La tribu de Dana",
+                    "artiste": "Manau",
+                    "chanteur": "Bajammmmmmm"
+                },
+                {
+                    "itemId": "ceb7d3aa-fd25-41ab-b07b-ca780c80a593",
+                    "songId": 11758,
+                    "titre": "Je te promets",
+                    "artiste": "Johnny Hallyday",
+                    "chanteur": "Bajammmmmmm"
+                },
+                {
+                    "itemId": "d5bcccda-7287-485c-801f-1279500ea7db",
+                    "songId": 12763,
+                    "titre": "Jeune et con",
+                    "artiste": "Damien Saez",
+                    "chanteur": "Bajam"
+                },
+                {
+                    "itemId": "8aaa16fc-fb25-4ad7-a3d7-55a8fcbc1ed9",
+                    "songId": 11876,
+                    "titre": "On s'attache",
+                    "artiste": "Christophe Maé",
+                    "chanteur": "Amber"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:53:12.005Z",
+            "ajouts": [
+                {
+                    "itemId": "35bc3280-0d4d-4741-8a39-a5ba708bcc7c",
+                    "songId": 7302,
+                    "titre": "Mamma Mia",
+                    "artiste": "ABBA",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:53:21.250Z",
+            "ajouts": [
+                {
+                    "itemId": "7eb320fb-6527-4a93-b13b-6119d49dcdb4",
+                    "songId": 31485,
+                    "titre": "Tic, Tic Tac",
+                    "artiste": "Carrapicho",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:54:43.922Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "1ef5cb12-e917-421f-b5e3-afdd27ec0f7b",
+                    "songId": 20788,
+                    "titre": "Hot n Cold",
+                    "artiste": "Katy Perry",
+                    "chanteur": "Bajam"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:55:26.665Z",
+            "ajouts": [
+                {
+                    "itemId": "b427b7bc-3aea-4321-90cf-5825c7039bc5",
+                    "songId": 19004,
+                    "titre": "When Love Takes Over",
+                    "artiste": "David Guetta & Kelly Rowland",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T03:58:27.125Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "35bc3280-0d4d-4741-8a39-a5ba708bcc7c",
+                    "songId": 7302,
+                    "titre": "Mamma Mia",
+                    "artiste": "ABBA",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T03:59:24.633Z",
+            "ajouts": [
+                {
+                    "itemId": "456d14e3-25a9-4a91-ad7f-afec7334132c",
+                    "songId": 21629,
+                    "titre": "Les Corons",
+                    "artiste": "Pierre Bachelet",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T04:01:37.287Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "b427b7bc-3aea-4321-90cf-5825c7039bc5",
+                    "songId": 19004,
+                    "titre": "When Love Takes Over",
+                    "artiste": "David Guetta & Kelly Rowland",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T04:02:52.856Z",
+            "ajouts": [
+                {
+                    "itemId": "e487ed0e-531d-47ef-843e-2efc87be1050",
+                    "songId": 5980,
+                    "titre": "Dernière danse",
+                    "artiste": "Kyo",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T04:03:44.116Z",
+            "ajouts": [
+                {
+                    "itemId": "10c54d8b-83e5-49ec-af4d-cedacf547503",
+                    "songId": 19829,
+                    "titre": "Femme que j'aime",
+                    "artiste": "Jean-Luc Lahaye",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-13T04:03:45.121Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "7eb320fb-6527-4a93-b13b-6119d49dcdb4",
+                    "songId": 31485,
+                    "titre": "Tic, Tic Tac",
+                    "artiste": "Carrapicho",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T04:05:37.416Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "456d14e3-25a9-4a91-ad7f-afec7334132c",
+                    "songId": 21629,
+                    "titre": "Les Corons",
+                    "artiste": "Pierre Bachelet",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T04:09:21.543Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "10c54d8b-83e5-49ec-af4d-cedacf547503",
+                    "songId": 19829,
+                    "titre": "Femme que j'aime",
+                    "artiste": "Jean-Luc Lahaye",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-13T04:13:07.737Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "e487ed0e-531d-47ef-843e-2efc87be1050",
+                    "songId": 5980,
+                    "titre": "Dernière danse",
+                    "artiste": "Kyo",
+                    "chanteur": null
+                }
+            ]
+        }
+    ]
+}
