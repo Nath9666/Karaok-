@@ -1,11 +1,12 @@
 // Usage : node probe.js <code_session> [HH:MM|now]
 //   - <code_session> : le code de la session KaraFun (ex. 079802)
-//   - [HH:MM]        : heure à laquelle lancer la connexion (défaut 22:30).
+//   - [HH:MM]        : heure à laquelle lancer la connexion (défaut : tout de suite).
 //                      Mettre "now" pour se connecter tout de suite.
 //
 // Écoute une session KaraFun Remote (API non officielle) et enregistre la soirée
 // dans soirees/<date>_<code>.json :
 //   - "chantees"       : chaque chanson qui démarre, dans l'ordre, avec qui la chante
+//   - "enCours"        : la chanson en lecture en ce moment (null entre deux chansons)
 //   - "fileActuelle"   : la file d'attente du moment
 //   - "evenementsFile" : l'évolution de la file en léger — à chaque changement, seulement
 //                        ce qui a été AJOUTÉ et RETIRÉ (pas une photo complète à chaque fois),
@@ -26,9 +27,8 @@ if (!channel) {
     console.error("Usage : node probe.js <code_session> [HH:MM|now]");
     process.exit(1);
 }
-const heureDepart = (
-    process.argv[3] || new Date().getHours() + ":" + new Date().getMinutes()
-).toLowerCase();
+// Sans heure, on démarre tout de suite.
+const heureDepart = (process.argv[3] || "now").toLowerCase();
 
 const BASE = `https://www.karafun.fr/${channel}/`;
 const HEADERS = {
@@ -53,6 +53,7 @@ const soiree = existsSync(FILE)
           debut: new Date().toISOString(),
           majLe: null,
           chantees: [],
+          enCours: null,
           fileActuelle: [],
           evenementsFile: [],
       };
@@ -143,7 +144,15 @@ function handle(msg, ws) {
         }
         case "remote.StatusEvent": {
             const cur = msg.payload?.status?.current;
-            if (!cur || cur.id === lastCurrentId) break;
+            if (!cur) {
+                // plus rien en lecture (entre deux chansons, ou fin de soirée)
+                if (soiree.enCours) {
+                    soiree.enCours = null;
+                    save();
+                }
+                break;
+            }
+            if (cur.id === lastCurrentId) break;
             lastCurrentId = cur.id;
             const item = toItem(cur);
             const entry = {
@@ -155,6 +164,7 @@ function handle(msg, ws) {
                 demarreeA: new Date().toISOString(),
             };
             soiree.chantees.push(entry);
+            soiree.enCours = entry;
             save();
             console.log(
                 `\n▶ En cours : ${entry.titre} - ${entry.artiste} par ${entry.chanteur}  (${soiree.chantees.length} chantées ce soir)`,
