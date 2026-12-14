@@ -1,6 +1,6 @@
 import { useMemo } from "react";
-import { dateCourte, dateLongue, heure, nomPlaylistSoiree, passagesDe, pluriel, nomValide } from "../donnees.js";
-import { Bientot, BoutonSpotify, Carte, LigneChanson, Stat, Vide } from "../ui/composants.jsx";
+import { dateCourte, dateLongue, heure, nomPlaylistSoiree, passagesDe, pluriel, nomValide, profilMood } from "../donnees.js";
+import { BoutonSpotify, Carte, LigneChanson, Stat, Vide } from "../ui/composants.jsx";
 
 // Historique des soirées : liste à gauche, détail à droite (#/soirees/<id>).
 export default function Soirees({ base, param }) {
@@ -81,12 +81,7 @@ function DetailSoiree({ base, s }) {
         </Carte>
 
         <aside className="panneau">
-          <Carte titre="Profil de la soirée" action={<Bientot etape={2} />}>
-            <ProfilVide label="Énergie moyenne" />
-            <ProfilVide label="Tempo moyen" />
-            <ProfilVide label="Genres dominants" />
-            <p className="aide">Calculé à partir du genre, du tempo et de l'énergie de chaque chanson une fois le backend en place.</p>
-          </Carte>
+          <ProfilSoiree chansons={passages.map((p) => p.c)} />
           <Carte titre="Chanteurs les plus actifs">
             {topChanteurs.length ? (
               <ol className="classement">
@@ -108,11 +103,38 @@ function DetailSoiree({ base, s }) {
   );
 }
 
-function ProfilVide({ label }) {
+// Énergie et tempo moyens, genres dominants des chansons chantées pendant la soirée.
+function ProfilSoiree({ chansons }) {
+  const p = useMemo(() => profilMood(chansons), [chansons]);
   return (
-    <div className="profil">
-      <span className="muet petit">{label}</span>
-      <span className="jauge jauge-vide"><span /></span>
-    </div>
+    <Carte titre="Profil de la soirée" action={p.connues > 0 && <span className="muet petit">{p.connues}/{chansons.length} connues</span>}>
+      <div className="profil">
+        <span className="muet petit">Énergie moyenne{p.energie != null && ` · ${Math.round(p.energie * 100)} %`}</span>
+        <span className={`jauge ${p.energie == null ? "jauge-vide" : ""}`} style={{ width: "100%" }}>
+          <span style={{ width: `${(p.energie ?? 0) * 100}%` }} />
+        </span>
+      </div>
+      <div className="profil">
+        <span className="muet petit">Tempo moyen</span>
+        <span>{p.tempo != null ? `${Math.round(p.tempo)} BPM` : "—"}</span>
+      </div>
+      <div className="profil">
+        <span className="muet petit">Genres dominants</span>
+        {p.genres.length ? (
+          <div className="tags">
+            {p.genres.map(([g, n]) => (
+              <span key={g} className="tag">{g} · {n}</span>
+            ))}
+          </div>
+        ) : (
+          <span>—</span>
+        )}
+      </div>
+      {p.connues === 0 && (
+        <p className="aide">
+          Lance <code>npm run enrichir</code> à la racine du projet pour connaître le genre, le tempo et l'énergie des chansons.
+        </p>
+      )}
+    </Carte>
   );
 }

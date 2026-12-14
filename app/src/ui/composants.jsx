@@ -15,10 +15,11 @@ export function Pochette({ c, taille = 44 }) {
   );
 }
 
-// Étiquettes de mood d'une chanson (vides tant que l'étape 2 n'est pas faite).
+// Étiquettes de mood d'une chanson (vides tant qu'elle n'est pas enrichie).
 export function TagsMood({ c }) {
   const tags = [];
   if (c.genre) tags.push(<span key="g" className="tag">{c.genre}</span>);
+  if (c.annee) tags.push(<span key="a" className="tag">{c.annee}</span>);
   if (c.tempo != null) tags.push(<span key="t" className="tag">{Math.round(c.tempo)} BPM</span>);
   if (c.energie != null)
     tags.push(

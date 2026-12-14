@@ -1,10 +1,12 @@
 // Classement des suggestions.
 // - Par mood : énergie (0-1), tempo (BPM) et genres.
 // - Par chanson de départ : chansons proches.
-// Tant que genre/tempo/énergie ne sont pas renseignés (étape 2), on retombe sur
-// ce que les données de soirées savent déjà : popularité et chanteurs en commun.
+// Genre, tempo et énergie viennent du serveur (npm run enrichir). Pour une chanson
+// pas encore enrichie, on retombe sur ce que les soirées savent déjà : popularité et
+// chanteurs en commun.
+// Une chanson a des « etiquettes » (donnees.js) : son genre, sa décennie, « Ballade ».
 
-export const GENRES = ["Pop", "Rock", "Variété française", "Rap / Hip-hop", "Dance / Électro", "R&B / Soul", "Disco / Funk", "Ballade", "Années 80", "Années 2000"];
+export const GENRES = ["Pop", "Rock", "Variété française", "Rap / Hip-hop", "Dance / Électro", "R&B / Soul", "Disco / Funk", "Films / Comédies musicales", "Ballade", "Années 80", "Années 90", "Années 2000"];
 
 export const TEMPOS = [
   { id: "lent", label: "Lent", min: 0, max: 95 },
@@ -37,8 +39,9 @@ export function classeParMood(chansons, { energie, tempo, genres }) {
         score += c.tempo >= t.min && c.tempo < t.max ? 1 : 0.2;
         poids++;
       }
-      if (genres.length && c.genre) {
-        score += genres.includes(c.genre) ? 1 : 0;
+      const etiquettes = c.etiquettes ?? (c.genre ? [c.genre] : []);
+      if (genres.length && etiquettes.length) {
+        score += etiquettes.some((e) => genres.includes(e)) ? 1 : 0;
         poids++;
       }
       const mood = poids ? score / poids : null;
@@ -60,10 +63,17 @@ export function classeParDepart(base, depart) {
       if (c.artiste === depart.artiste) score += 0.8;
       if (depart.genre && c.genre === depart.genre) score += 0.6;
       if (depart.energie != null && c.energie != null) score += (1 - Math.abs(c.energie - depart.energie)) * 0.6;
+      const procheTempo = depart.tempo != null && c.tempo != null && Math.abs(c.tempo - depart.tempo) <= 8;
+      if (depart.tempo != null && c.tempo != null) score += Math.max(0, 1 - Math.abs(c.tempo - depart.tempo) / 40) * 0.4;
+      const memeEpoque = depart.annee && c.annee && Math.abs(c.annee - depart.annee) <= 5;
+      if (memeEpoque) score += 0.2;
       const raisons = [];
       if (c.artiste === depart.artiste) raisons.push("même artiste");
       if (communs.length) raisons.push(`chantée aussi par ${communs.slice(0, 2).join(", ")}`);
       if (depart.genre && c.genre === depart.genre) raisons.push(c.genre);
+      if (procheTempo) raisons.push("même tempo");
+      if (depart.energie != null && c.energie != null && Math.abs(c.energie - depart.energie) <= 0.1) raisons.push("même énergie");
+      if (memeEpoque) raisons.push("même époque");
       return { c, score, raisons };
     })
     .sort((a, b) => b.score - a.score);

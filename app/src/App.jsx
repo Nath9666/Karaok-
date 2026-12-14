@@ -29,7 +29,7 @@ export default function App() {
   useEffect(() => {
     chargeBase()
       .then(setBase)
-      .catch(() => setErreur("Impossible de charger base.json. Lance « node base.js » dans capture/."));
+      .catch(() => setErreur("Impossible de charger les données. Lance « npm run dev » à la racine du projet (voir README)."));
     const maj = () => {
       setRoute(lireHash());
       window.scrollTo(0, 0);
@@ -61,6 +61,9 @@ export default function App() {
           <div className="nav-pied">
             <div>{base.resume.nbChansons} chansons · {base.resume.nbSoirees} soirées</div>
             {base.genereLe && <div>Données du {dateCourte(base.genereLe)}</div>}
+            <div title={base.source === "serveur" ? "Données lues depuis le serveur" : "Données lues depuis base.json (serveur arrêté)"}>
+              {base.source === "serveur" ? "● Serveur" : "○ Fichier"} · {base.enrichies} enrichies
+            </div>
           </div>
         )}
       </nav>

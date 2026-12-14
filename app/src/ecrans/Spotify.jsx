@@ -44,7 +44,7 @@ export default function Spotify({ base }) {
       </div>
 
       <h2 className="section-titre">Une playlist par mood</h2>
-      {base.enrichies === 0 && <p className="muet petit">Ces playlists se rempliront quand genre, tempo et énergie seront connus pour chaque chanson <Bientot etape={2} />.</p>}
+      {base.enrichies === 0 && <p className="muet petit">Ces playlists se rempliront quand genre, tempo et énergie seront connus : lance <code>npm run enrichir</code> à la racine du projet.</p>}
       <div className="grille">
         {parMood.map((p) => <CartePlaylist key={p.id} p={p} />)}
       </div>

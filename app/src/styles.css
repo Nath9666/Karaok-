@@ -190,8 +190,8 @@ input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border: 0; bo
 .etat.lecture { background: var(--rose); }
 .etat.en-file { background: var(--violet); }
 
-.tags { display: flex; gap: 5px; margin-top: 4px; }
-.tag { font-size: 0.7rem; padding: 1px 7px; border-radius: 6px; background: var(--surface-2); color: var(--muet); }
+.tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+.tag { font-size: 0.7rem; padding: 1px 7px; border-radius: 6px; background: var(--surface-2); color: var(--muet); white-space: nowrap; }
 .jauge { display: inline-block; width: 64px; height: 6px; border-radius: 999px; background: var(--surface-2); overflow: hidden; vertical-align: middle; }
 .jauge > span { display: block; height: 100%; background: var(--degrade); border-radius: inherit; }
 .jauge-vide { width: 100%; background: repeating-linear-gradient(90deg, var(--surface-2) 0 8px, transparent 8px 12px); }

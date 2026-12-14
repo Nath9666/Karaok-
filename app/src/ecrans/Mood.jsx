@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { AMBIANCES, GENRES, TEMPOS, classeParDepart, classeParMood } from "../mood.js";
 import { pluriel } from "../donnees.js";
-import { Bientot, BoutonSpotify, Carte, LigneChanson, Pochette, Vide } from "../ui/composants.jsx";
+import { BoutonSpotify, Carte, LigneChanson, Pochette, Vide } from "../ui/composants.jsx";
 import { aller } from "../donnees.js";
 
 // Deux façons d'obtenir des suggestions : choisir un mood (énergie, tempo,
@@ -28,16 +28,32 @@ export default function Mood({ base, param }) {
         </button>
       </div>
 
-      {base.enrichies === 0 && (
-        <div className="bandeau">
-          <span>
-            Genre, tempo et énergie ne sont pas encore connus pour les chansons <Bientot etape={2} />. Le classement
-            utilise pour l'instant ce que disent vos soirées : popularité et chanteurs en commun.
-          </span>
-        </div>
-      )}
+      <BandeauEnrichissement base={base} />
 
       {mode === "mood" ? <ParMood base={base} /> : <ParDepart base={base} departId={departId} />}
+    </div>
+  );
+}
+
+// Dit si genre, tempo et énergie sont connus, et comment les obtenir sinon.
+function BandeauEnrichissement({ base }) {
+  const total = base.chansons.length;
+  if (total && base.enrichies >= total * 0.9) return null;
+  return (
+    <div className="bandeau">
+      <span>
+        {base.enrichies === 0 ? (
+          <>Genre, tempo et énergie ne sont pas encore connus. </>
+        ) : (
+          <>Genre, tempo et énergie connus pour {base.enrichies} chansons sur {total}. </>
+        )}
+        {base.source === "serveur" ? (
+          <>Lance <code>npm run enrichir</code> à la racine du projet pour compléter, puis recharge la page.</>
+        ) : (
+          <>Lance le serveur (<code>npm run dev</code> à la racine du projet) puis <code>npm run enrichir</code>.</>
+        )}{" "}
+        En attendant, le classement utilise aussi ce que disent vos soirées : popularité et chanteurs en commun.
+      </span>
     </div>
   );
 }
