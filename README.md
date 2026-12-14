@@ -13,9 +13,19 @@ et enregistrent ce qui est chanté.
 
 Voir `capture/NOTES.md` pour le détail de l'API KaraFun (non officielle).
 
-## `app/` — explorer les soirées
-Appli React (Vite) qui affiche toutes les chansons des soirées (chantées ou seulement demandées) :
-recherche, tri, filtres, chanson en lecture et file d'attente. Lit `app/public/base.json`.
+## `app/` — l'appli
+Appli React (Vite) qui lit `app/public/base.json` (produit par `capture/base.js`).
+Cinq écrans, pensés pour les étapes de la feuille de route :
+- **Ce soir** : session KaraFun Remote (en lecture, file, déjà chanté, similaires).
+- **Suggestions** : par mood (énergie, tempo, genres, ambiances) ou à partir d'une chanson.
+- **Soirées** : historique, déroulé de chaque soirée, chanteurs, profil de mood.
+- **Catalogue** : toutes les chansons, recherche, tri, filtres.
+- **Spotify** : une playlist par soirée (« Karaoké du 12/12 ») et une par mood.
+
+Ce qui n'est pas encore branché (connexion en direct, genre/tempo/énergie,
+export Spotify) est affiché avec un badge « Bientôt · étape N ». Les champs
+`genre`, `tempo` (BPM) et `energie` (0 à 1) d'une chanson sont déjà lus par
+l'appli s'ils sont présents dans `base.json`.
 
 ```
 cd app
