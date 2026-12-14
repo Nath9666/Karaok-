@@ -108,3 +108,22 @@ test("demarrerCapture refuse un code invalide", async () => {
   const { demarrerCapture } = await import("./capture.js");
   assert.throws(() => demarrerCapture("abc"), /Code de session invalide/);
 });
+
+test("une soirée qui passe minuit reste une seule soirée, datée du jour où elle commence", async () => {
+  const { construireBase, dateSoiree } = await import("../capture/construire-base.js");
+  // Heure de Paris en hiver = UTC+1
+  assert.equal(dateSoiree("2026-12-14T21:30:00Z"), "2026-12-14"); // 22h30
+  assert.equal(dateSoiree("2026-12-15T03:59:00Z"), "2026-12-14"); // 4h59 le lendemain
+  assert.equal(dateSoiree("2026-12-15T12:00:00Z"), "2026-12-15"); // 13h : nouvelle journée
+  const chanson = (songId, demarreeA) => ({ songId, titre: `T${songId}`, artiste: "A", demarreeA });
+  // Capture lancée à 22h30, puis relancée à 1h (ancien probe.js : nouveau fichier daté du 15).
+  const base = construireBase([
+    { id: "2026-12-14_079802", data: { session: "079802", date: "2026-12-14", majLe: "2026-12-14T23:50:00Z", chantees: [chanson(1, "2026-12-14T21:40:00Z"), chanson(2, "2026-12-14T23:10:00Z")] } },
+    { id: "2026-12-15_079802", data: { session: "079802", date: "2026-12-15", majLe: "2026-12-15T04:00:00Z", chantees: [chanson(3, "2026-12-15T00:20:00Z"), chanson(4, "2026-12-15T03:50:00Z")] } },
+  ]);
+  assert.equal(base.soirees.length, 1);
+  assert.equal(base.soirees[0].id, "2026-12-14_079802");
+  assert.equal(base.soirees[0].nbChantees, 4);
+  assert.equal(base.soirees[0].fin, "2026-12-15T04:00:00Z");
+  assert.deepEqual(base.chansons.find((c) => c.id === "4").soirees, ["2026-12-14"]);
+});

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genereLe": "2026-12-14T09:47:45.103Z",
+  "genereLe": "2026-12-14T21:16:10.005Z",
   "resume": {
     "nbSoirees": 4,
     "nbChansons": 419,
@@ -9,7 +9,7 @@
     "nbChanteurs": 76
   },
   "maintenant": {
-    "soiree": "2026-12-14_079802",
+    "soiree": "2026-12-13_079802",
     "majLe": "2026-12-14T09:47:27.891Z",
     "enLecture": null,
     "file": []
@@ -27,7 +27,7 @@
       "foisDemandee": 11,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": "2026-12-13T04:01:37.275Z",
@@ -46,7 +46,7 @@
       "foisDemandee": 7,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Lolo": 1
@@ -68,7 +68,7 @@
       "soirees": [
         "2026-12-10",
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Meufs du 10": 1
@@ -89,7 +89,7 @@
       "foisDemandee": 5,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Le S": 1,
@@ -133,7 +133,7 @@
       "soirees": [
         "2026-12-10",
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": "2026-12-11T00:21:00.791Z",
@@ -153,7 +153,7 @@
       "soirees": [
         "2026-12-10",
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Meufs du 10": 1
@@ -174,7 +174,7 @@
       "foisDemandee": 5,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Alex117": 1
@@ -196,7 +196,7 @@
       "soirees": [
         "2026-12-10",
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Leo": 1
@@ -217,7 +217,7 @@
       "foisDemandee": 5,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Bajam": 1
@@ -281,7 +281,7 @@
       "soirees": [
         "2026-12-10",
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "...": 1,
@@ -322,7 +322,7 @@
       "foisDemandee": 4,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "LA DERNIERE": 1
@@ -343,7 +343,7 @@
       "foisDemandee": 4,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "QUEEN": 1,
@@ -365,7 +365,7 @@
       "foisDemandee": 4,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Hviby": 1
@@ -386,7 +386,7 @@
       "foisDemandee": 4,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -425,7 +425,7 @@
       "soirees": [
         "2026-12-10",
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": "2026-12-11T01:07:01.694Z",
@@ -466,7 +466,7 @@
       "soirees": [
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Man": 1
@@ -488,7 +488,7 @@
       "soirees": [
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Bastos": 2,
@@ -510,7 +510,7 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "QUEEN": 1,
@@ -533,8 +533,8 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-11",
-        "2026-12-13",
-        "2026-12-14"
+        "2026-12-12",
+        "2026-12-13"
       ],
       "chanteurs": {
         ".": 3
@@ -556,7 +556,7 @@
       "soirees": [
         "2026-12-10",
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Marianna": 1,
@@ -602,7 +602,7 @@
       "soirees": [
         "2026-12-10",
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Edhec": 1
@@ -624,7 +624,7 @@
       "soirees": [
         "2026-12-10",
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Leo": 1,
@@ -646,7 +646,7 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "KING": 1
@@ -709,7 +709,7 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Hop la": 1,
@@ -731,7 +731,7 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-10",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "PALATA": 1
@@ -773,7 +773,7 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-10",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Doble D": 1,
@@ -816,8 +816,8 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-11",
-        "2026-12-13",
-        "2026-12-14"
+        "2026-12-12",
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": "2026-12-12T01:30:27.808Z",
@@ -836,7 +836,7 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Mimi": 1
@@ -876,7 +876,7 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "ChriChri": 1
@@ -937,7 +937,7 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Yung Gambling": 1
@@ -957,8 +957,8 @@
       "foisPasChantee": 2,
       "foisDemandee": 3,
       "soirees": [
-        "2026-12-13",
-        "2026-12-14"
+        "2026-12-12",
+        "2026-12-13"
       ],
       "chanteurs": {
         "Mimi": 1
@@ -996,7 +996,7 @@
       "foisPasChantee": 3,
       "foisDemandee": 3,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -1015,7 +1015,7 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -1033,7 +1033,7 @@
       "foisPasChantee": 3,
       "foisDemandee": 3,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -1070,7 +1070,7 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -1107,7 +1107,7 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -1126,7 +1126,7 @@
       "foisDemandee": 3,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -1182,8 +1182,8 @@
       "foisPasChantee": 0,
       "foisDemandee": 2,
       "soirees": [
-        "2026-12-13",
-        "2026-12-14"
+        "2026-12-12",
+        "2026-12-13"
       ],
       "chanteurs": {
         "princesseleïla": 1
@@ -1241,7 +1241,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-10",
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": "2026-12-11T01:54:10.806Z",
@@ -1322,7 +1322,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Hop la": 1,
@@ -1425,7 +1425,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": "2026-12-12T00:37:21.172Z",
@@ -1463,7 +1463,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-10",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Le schlong de D": 1
@@ -1484,7 +1484,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Yung Gambling": 1,
@@ -1528,7 +1528,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "QUEEN": 1
@@ -1591,7 +1591,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-10",
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": "2026-12-10T23:06:03.009Z",
@@ -1648,7 +1648,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-10",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Doble D": 1
@@ -1806,7 +1806,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 2,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Bajam": 1
@@ -1827,7 +1827,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "princesseleïla": 1
@@ -1848,7 +1848,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "rico": 1
@@ -1869,7 +1869,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Lulu": 1
@@ -1889,7 +1889,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 2,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Clara Baley": 1
@@ -1950,7 +1950,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Inés Atemir": 1
@@ -2010,7 +2010,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-10",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Meufs du 10": 1
@@ -2051,7 +2051,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "#laurastar": 1
@@ -2112,7 +2112,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Nic C": 1
@@ -2132,7 +2132,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 2,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": "2026-12-13T03:58:27.112Z",
@@ -2150,7 +2150,7 @@
       "foisPasChantee": 2,
       "foisDemandee": 2,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -2168,7 +2168,7 @@
       "foisPasChantee": 2,
       "foisDemandee": 2,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -2205,7 +2205,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -2242,7 +2242,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -2260,7 +2260,7 @@
       "foisPasChantee": 2,
       "foisDemandee": 2,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -2296,7 +2296,7 @@
       "foisPasChantee": 2,
       "foisDemandee": 2,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -2333,7 +2333,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -2352,7 +2352,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -2389,7 +2389,7 @@
       "foisDemandee": 2,
       "soirees": [
         "2026-12-11",
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -2523,7 +2523,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": "2026-12-13T03:05:01.165Z",
@@ -2541,7 +2541,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Prismoria": 1
@@ -2581,7 +2581,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": "2026-12-14T03:03:59.662Z",
@@ -2599,7 +2599,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Mimi": 1
@@ -2619,7 +2619,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": "2026-12-14T01:16:14.160Z",
@@ -2677,7 +2677,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": "2026-12-13T02:57:44.171Z",
@@ -2733,7 +2733,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Mimi": 1
@@ -2813,7 +2813,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": "2026-12-14T03:18:22.626Z",
@@ -2871,7 +2871,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": "2026-12-14T03:00:44.720Z",
@@ -2947,7 +2947,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": "2026-12-13T04:05:37.407Z",
@@ -2985,7 +2985,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": "2026-12-14T01:22:26.611Z",
@@ -3003,7 +3003,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": "2026-12-13T03:15:49.887Z",
@@ -3061,7 +3061,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Mimi": 1
@@ -3101,7 +3101,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Mimi": 1
@@ -3121,7 +3121,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Mimi": 1
@@ -3141,7 +3141,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": "2026-12-13T03:27:19.729Z",
@@ -3257,7 +3257,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Mimi": 1
@@ -3277,7 +3277,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "#laurastar": 1
@@ -3297,7 +3297,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Mimi": 1
@@ -3335,7 +3335,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "#laurastar": 1
@@ -3355,7 +3355,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {
         "Lili": 1
@@ -3395,7 +3395,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Loulou": 1
@@ -3591,7 +3591,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Mimi": 1
@@ -3611,7 +3611,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "#laurastar": 1
@@ -3631,7 +3631,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": "2026-12-14T02:37:10.251Z",
@@ -3727,7 +3727,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": "2026-12-14T01:17:08.378Z",
@@ -3763,7 +3763,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "elial": 1
@@ -3979,7 +3979,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": "2026-12-14T01:19:56.309Z",
@@ -4057,7 +4057,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Lo": 1
@@ -4135,7 +4135,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Che": 1
@@ -4155,7 +4155,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "#laurastar": 1
@@ -4333,7 +4333,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {
         "Mimi": 1
@@ -4353,7 +4353,7 @@
       "foisPasChantee": 0,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": "2026-12-14T03:23:42.759Z",
@@ -4407,7 +4407,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4425,7 +4425,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4443,7 +4443,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4461,7 +4461,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4515,7 +4515,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4533,7 +4533,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4551,7 +4551,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4641,7 +4641,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4659,7 +4659,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4677,7 +4677,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4695,7 +4695,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4749,7 +4749,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4767,7 +4767,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4785,7 +4785,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4857,7 +4857,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4893,7 +4893,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -4929,7 +4929,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5001,7 +5001,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5037,7 +5037,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5073,7 +5073,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5109,7 +5109,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5127,7 +5127,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5145,7 +5145,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5217,7 +5217,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5289,7 +5289,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-14"
+        "2026-12-13"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5343,7 +5343,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5361,7 +5361,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5397,7 +5397,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5433,7 +5433,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5469,7 +5469,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5487,7 +5487,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5523,7 +5523,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5577,7 +5577,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5631,7 +5631,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5685,7 +5685,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5721,7 +5721,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5739,7 +5739,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5757,7 +5757,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5775,7 +5775,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5793,7 +5793,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -5865,7 +5865,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6063,7 +6063,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6099,7 +6099,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6135,7 +6135,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6171,7 +6171,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6189,7 +6189,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6243,7 +6243,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6315,7 +6315,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6351,7 +6351,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6387,7 +6387,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6423,7 +6423,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6477,7 +6477,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6585,7 +6585,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6657,7 +6657,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6729,7 +6729,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6765,7 +6765,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6855,7 +6855,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6873,7 +6873,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6927,7 +6927,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -6999,7 +6999,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7017,7 +7017,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7053,7 +7053,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7143,7 +7143,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7179,7 +7179,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7215,7 +7215,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7251,7 +7251,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7269,7 +7269,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7323,7 +7323,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7467,7 +7467,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7485,7 +7485,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7539,7 +7539,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7557,7 +7557,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7665,7 +7665,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7683,7 +7683,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7719,7 +7719,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7827,7 +7827,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7863,7 +7863,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -7899,7 +7899,7 @@
       "foisPasChantee": 1,
       "foisDemandee": 1,
       "soirees": [
-        "2026-12-13"
+        "2026-12-12"
       ],
       "chanteurs": {},
       "premiere": null,
@@ -9164,7 +9164,7 @@
       "id": "2026-12-10_079802",
       "date": "2026-12-10",
       "session": "079802",
-      "debut": "2026-12-10T21:35:17.242Z",
+      "debut": "2026-12-10T21:43:54.420Z",
       "fin": "2026-12-11T03:52:39.723Z",
       "nbChantees": 79,
       "nbChansonsDifferentes": 70,
@@ -9176,7 +9176,7 @@
       "id": "2026-12-11_079802",
       "date": "2026-12-11",
       "session": "079802",
-      "debut": "2026-12-11T11:39:26.501Z",
+      "debut": "2026-12-11T21:30:30.949Z",
       "fin": "2026-12-12T04:12:31.904Z",
       "nbChantees": 115,
       "nbChansonsDifferentes": 104,
@@ -9185,10 +9185,10 @@
       "suiviFile": "photos"
     },
     {
-      "id": "2026-12-13_079802",
-      "date": "2026-12-13",
+      "id": "2026-12-12_079802",
+      "date": "2026-12-12",
       "session": "079802",
-      "debut": "2026-12-13T02:55:34.558Z",
+      "debut": "2026-12-13T02:57:44.171Z",
       "fin": "2026-12-13T04:13:14.494Z",
       "nbChantees": 23,
       "nbChansonsDifferentes": 23,
@@ -9197,10 +9197,10 @@
       "suiviFile": "complet"
     },
     {
-      "id": "2026-12-14_079802",
-      "date": "2026-12-14",
+      "id": "2026-12-13_079802",
+      "date": "2026-12-13",
       "session": "079802",
-      "debut": "2026-12-14T00:58:50.531Z",
+      "debut": "2026-12-14T00:59:21.144Z",
       "fin": "2026-12-14T09:47:27.891Z",
       "nbChantees": 42,
       "nbChansonsDifferentes": 42,
@@ -10375,391 +10375,391 @@
       "chanteur": "LA DERNIERE"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T02:57:44.171Z",
       "chanson": "37486",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T02:57:53.050Z",
       "chanson": "19896",
       "chanteur": "."
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:02:01.984Z",
       "chanson": "37290",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:05:01.165Z",
       "chanson": "5099",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:09:23.326Z",
       "chanson": "112899",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:12:02.689Z",
       "chanson": "68578",
       "chanteur": "Clara Baley"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:15:49.887Z",
       "chanson": "45411",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:19:11.135Z",
       "chanson": "12176",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:23:51.528Z",
       "chanson": "8164",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:27:19.729Z",
       "chanson": "23430",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:31:24.944Z",
       "chanson": "12297",
       "chanteur": "rico"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:34:52.676Z",
       "chanson": "8171",
       "chanteur": "Bajam"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:37:57.858Z",
       "chanson": "14311",
       "chanteur": "Amber"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:41:37.521Z",
       "chanson": "18179",
       "chanteur": "Cate"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:44:37.664Z",
       "chanson": "20470",
       "chanteur": "Bajam"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:47:49.848Z",
       "chanson": "11876",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:50:42.046Z",
       "chanson": "43983",
       "chanteur": "Lili"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:51:03.757Z",
       "chanson": "20788",
       "chanteur": "Bajam"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:54:43.912Z",
       "chanson": "7302",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T03:58:27.112Z",
       "chanson": "19004",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T04:01:37.275Z",
       "chanson": "21629",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T04:05:37.407Z",
       "chanson": "19829",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "demarreeA": "2026-12-13T04:09:21.536Z",
       "chanson": "5980",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T00:59:21.144Z",
       "chanson": "12176",
       "chanteur": "princesseleïla"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:02:39.335Z",
       "chanson": "12205",
       "chanteur": "princesseleïla"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:06:31.595Z",
       "chanson": "79097",
       "chanteur": "elial"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:10:52.875Z",
       "chanson": "9660",
       "chanteur": "princesseleïla"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:16:14.160Z",
       "chanson": "91464",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:17:08.378Z",
       "chanson": "70003",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:19:56.309Z",
       "chanson": "90754",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:22:26.611Z",
       "chanson": "71225",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:24:10.481Z",
       "chanson": "106461",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:27:59.637Z",
       "chanson": "5610",
       "chanteur": "Mimi"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:31:48.659Z",
       "chanson": "14236",
       "chanteur": "Mimi"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:36:23.839Z",
       "chanson": "12543",
       "chanteur": "Mimi"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:40:22.990Z",
       "chanson": "37264",
       "chanteur": "Mimi"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:43:43.876Z",
       "chanson": "13961",
       "chanteur": "#laurastar"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:48:37.082Z",
       "chanson": "11335",
       "chanteur": "Mimi"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:52:53.313Z",
       "chanson": "10065",
       "chanteur": "Che"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T01:58:46.487Z",
       "chanson": "5632",
       "chanteur": "Mimi"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:02:29.633Z",
       "chanson": "24207",
       "chanteur": "079802"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:05:53.862Z",
       "chanson": "11229",
       "chanteur": "Mimi"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:12:56.144Z",
       "chanson": "7557",
       "chanteur": "Mimi"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:16:41.402Z",
       "chanson": "9874",
       "chanteur": "#laurastar"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:20:33.579Z",
       "chanson": "7960",
       "chanteur": "Mimi"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:24:20.794Z",
       "chanson": "82337",
       "chanteur": "#laurastar"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:27:40.283Z",
       "chanson": "8579",
       "chanteur": "Mimi"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:31:01.434Z",
       "chanson": "20944",
       "chanteur": "#laurastar"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:31:47.400Z",
       "chanson": "79966",
       "chanteur": "Loulou"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:33:16.597Z",
       "chanson": "85212",
       "chanteur": "Prismoria"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:37:10.251Z",
       "chanson": "39886",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:37:37.802Z",
       "chanson": "31485",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:40:22.599Z",
       "chanson": "89875",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:43:06.858Z",
       "chanson": "15115",
       "chanteur": "Bastos"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:46:42.020Z",
       "chanson": "47637",
       "chanteur": "Lo"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:49:19.135Z",
       "chanson": "75424",
       "chanteur": "#laurastar"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:52:45.311Z",
       "chanson": "19896",
       "chanteur": "."
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T02:57:14.508Z",
       "chanson": "25882",
       "chanteur": "Mimi"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T03:00:44.720Z",
       "chanson": "43073",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T03:03:59.662Z",
       "chanson": "12617",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T03:10:01.844Z",
       "chanson": "25701",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T03:14:25.002Z",
       "chanson": "35327",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T03:18:22.626Z",
       "chanson": "71298",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T03:19:55.577Z",
       "chanson": "41540",
       "chanteur": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "demarreeA": "2026-12-14T03:23:42.759Z",
       "chanson": "91320",
       "chanteur": null
@@ -13519,7 +13519,7 @@
       "chanteeA": "2026-12-12T04:01:47.436Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "37486",
       "chanteur": null,
@@ -13527,7 +13527,7 @@
       "chanteeA": "2026-12-13T02:57:44.171Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "19896",
       "chanteur": ".",
@@ -13535,7 +13535,7 @@
       "chanteeA": "2026-12-13T02:57:53.050Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "112899",
       "chanteur": null,
@@ -13543,7 +13543,7 @@
       "chanteeA": "2026-12-13T03:09:23.326Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "68578",
       "chanteur": "Clara Baley",
@@ -13551,7 +13551,7 @@
       "chanteeA": "2026-12-13T03:12:02.689Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "45411",
       "chanteur": null,
@@ -13559,7 +13559,7 @@
       "chanteeA": "2026-12-13T03:15:49.887Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "12176",
       "chanteur": null,
@@ -13567,7 +13567,7 @@
       "chanteeA": "2026-12-13T03:19:11.135Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "20470",
       "chanteur": "Bajam",
@@ -13575,7 +13575,7 @@
       "chanteeA": "2026-12-13T03:44:37.664Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "43983",
       "chanteur": "Lili",
@@ -13583,7 +13583,7 @@
       "chanteeA": "2026-12-13T03:50:42.046Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "10433",
       "chanteur": "Phi phi",
@@ -13591,7 +13591,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "42407",
       "chanteur": "Lili",
@@ -13599,7 +13599,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "26328",
       "chanteur": "Lili",
@@ -13607,7 +13607,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "12400",
       "chanteur": null,
@@ -13615,7 +13615,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "50164",
       "chanteur": "Phi phi",
@@ -13623,7 +13623,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "18674",
       "chanteur": "Los Dinos",
@@ -13631,7 +13631,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "11658",
       "chanteur": "Carlita",
@@ -13639,7 +13639,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "15513",
       "chanteur": "Sergyy",
@@ -13647,7 +13647,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "19838",
       "chanteur": "Fifi",
@@ -13655,7 +13655,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "35680",
       "chanteur": "Ninon",
@@ -13663,7 +13663,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "13272",
       "chanteur": "Ninon",
@@ -13671,7 +13671,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "56332",
       "chanteur": "Fifi",
@@ -13679,7 +13679,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "12800",
       "chanteur": "Las súper nenas",
@@ -13687,7 +13687,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "99053",
       "chanteur": "Fifi",
@@ -13695,7 +13695,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "10906",
       "chanteur": "Ninon",
@@ -13703,7 +13703,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "23239",
       "chanteur": "Ninon",
@@ -13711,7 +13711,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "5616",
       "chanteur": "James",
@@ -13719,7 +13719,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "21012",
       "chanteur": "Sergyy",
@@ -13727,7 +13727,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "114423",
       "chanteur": "Sabphil",
@@ -13735,7 +13735,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "101632",
       "chanteur": "Phil and co",
@@ -13743,7 +13743,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "45250",
       "chanteur": "Barranca",
@@ -13751,7 +13751,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "12208",
       "chanteur": "Barranca",
@@ -13759,7 +13759,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "39993",
       "chanteur": "Barranca",
@@ -13767,7 +13767,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "20788",
       "chanteur": "Barranca",
@@ -13775,7 +13775,7 @@
       "chanteeA": "2026-12-13T03:51:03.757Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "51007",
       "chanteur": "Barranca",
@@ -13783,7 +13783,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "11646",
       "chanteur": "Carlita",
@@ -13791,7 +13791,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "51251",
       "chanteur": "James",
@@ -13799,7 +13799,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "19450",
       "chanteur": "Fifi",
@@ -13807,7 +13807,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "85156",
       "chanteur": "JJ",
@@ -13815,7 +13815,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "92030",
       "chanteur": "JJ",
@@ -13823,7 +13823,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "57273",
       "chanteur": "JJ",
@@ -13831,7 +13831,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "66797",
       "chanteur": "JJ",
@@ -13839,7 +13839,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "57273",
       "chanteur": "JJ",
@@ -13847,7 +13847,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "71639",
       "chanteur": "JJ",
@@ -13855,7 +13855,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "77736",
       "chanteur": "JJ",
@@ -13863,7 +13863,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "22867",
       "chanteur": "JJ",
@@ -13871,7 +13871,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "57273",
       "chanteur": "JJ",
@@ -13879,7 +13879,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "66797",
       "chanteur": "JJ",
@@ -13887,7 +13887,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "5132",
       "chanteur": "Mariam",
@@ -13895,7 +13895,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "63219",
       "chanteur": "Barranca",
@@ -13903,7 +13903,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "54811",
       "chanteur": "Bossssssssss",
@@ -13911,7 +13911,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "11335",
       "chanteur": "Bossssssssss",
@@ -13919,7 +13919,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "12536",
       "chanteur": "Michel",
@@ -13927,7 +13927,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "11975",
       "chanteur": "Michel",
@@ -13935,7 +13935,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "63503",
       "chanteur": "Solal",
@@ -13943,7 +13943,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "6278",
       "chanteur": "STP MON FRERE",
@@ -13951,7 +13951,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "20470",
       "chanteur": "Lena",
@@ -13959,7 +13959,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "5980",
       "chanteur": "Gr20",
@@ -13967,7 +13967,7 @@
       "chanteeA": "2026-12-13T04:09:21.536Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "86062",
       "chanteur": "Laki",
@@ -13975,7 +13975,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "85938",
       "chanteur": "Laki",
@@ -13983,7 +13983,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "82194",
       "chanteur": "Laki",
@@ -13991,7 +13991,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "25856",
       "chanteur": "Bobby",
@@ -13999,7 +13999,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "19192",
       "chanteur": "Filipo",
@@ -14007,7 +14007,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "12400",
       "chanteur": "Nicoco",
@@ -14015,7 +14015,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "16022",
       "chanteur": "Rodrigue et Lena",
@@ -14023,7 +14023,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "25856",
       "chanteur": "Bobby",
@@ -14031,7 +14031,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "7300",
       "chanteur": "Maël",
@@ -14039,7 +14039,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "6782",
       "chanteur": "Hemax",
@@ -14047,7 +14047,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "89933",
       "chanteur": "Jiggly",
@@ -14055,7 +14055,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "80987",
       "chanteur": "Cate",
@@ -14063,7 +14063,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "68578",
       "chanteur": "Jiggly",
@@ -14071,7 +14071,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "54955",
       "chanteur": "Cate",
@@ -14079,7 +14079,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "12257",
       "chanteur": "Alma",
@@ -14087,7 +14087,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "57888",
       "chanteur": "Jiggly",
@@ -14095,7 +14095,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "36019",
       "chanteur": "Manon and the boys",
@@ -14103,7 +14103,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "85918",
       "chanteur": "Bob",
@@ -14111,7 +14111,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "7869",
       "chanteur": "Nathan",
@@ -14119,7 +14119,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "23290",
       "chanteur": "La réunion",
@@ -14127,7 +14127,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "20435",
       "chanteur": "Cate",
@@ -14135,7 +14135,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "112807",
       "chanteur": "Jiggly",
@@ -14143,7 +14143,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "19004",
       "chanteur": "Bajam",
@@ -14151,7 +14151,7 @@
       "chanteeA": "2026-12-13T03:58:27.112Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "74493",
       "chanteur": "Jiggly",
@@ -14159,7 +14159,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "102466",
       "chanteur": "Jiggly",
@@ -14167,7 +14167,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "55731",
       "chanteur": "Amber",
@@ -14175,7 +14175,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "18179",
       "chanteur": "Cate",
@@ -14183,7 +14183,7 @@
       "chanteeA": "2026-12-13T03:41:37.521Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "86637",
       "chanteur": "Léna et Nathan",
@@ -14191,7 +14191,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "22809",
       "chanteur": "Cate",
@@ -14199,7 +14199,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "12304",
       "chanteur": "Moonyyyyyyyyy",
@@ -14207,7 +14207,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "60710",
       "chanteur": "Berna",
@@ -14215,7 +14215,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "66324",
       "chanteur": "bibo",
@@ -14223,7 +14223,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "21629",
       "chanteur": "Rodriguo",
@@ -14231,7 +14231,7 @@
       "chanteeA": "2026-12-13T04:01:37.275Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "90104",
       "chanteur": "bibo",
@@ -14239,7 +14239,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "43055",
       "chanteur": "Berna",
@@ -14247,7 +14247,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "69018",
       "chanteur": "SasaleS",
@@ -14255,7 +14255,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "55709",
       "chanteur": "Fr40",
@@ -14263,7 +14263,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "82194",
       "chanteur": "Geogeoshowww",
@@ -14271,7 +14271,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "61576",
       "chanteur": "Pierp",
@@ -14279,7 +14279,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "73646",
       "chanteur": "Baiseman",
@@ -14287,7 +14287,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "40221",
       "chanteur": "Bobby",
@@ -14295,7 +14295,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "12293",
       "chanteur": "+33 6 52 50 96 02",
@@ -14303,7 +14303,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "59399",
       "chanteur": "Como Camarón",
@@ -14311,7 +14311,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "59399",
       "chanteur": "Callaita",
@@ -14319,7 +14319,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "27015",
       "chanteur": "Como Camarón",
@@ -14327,7 +14327,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "91096",
       "chanteur": "Fiebre",
@@ -14335,7 +14335,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "97965",
       "chanteur": "Chulo",
@@ -14343,7 +14343,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "61036",
       "chanteur": "Amarillo",
@@ -14351,7 +14351,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "60815",
       "chanteur": "Amarillo",
@@ -14359,7 +14359,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "55551",
       "chanteur": "Amarillo",
@@ -14367,7 +14367,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "49843",
       "chanteur": "Amarillo",
@@ -14375,7 +14375,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "69260",
       "chanteur": "Amarillo",
@@ -14383,7 +14383,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "72490",
       "chanteur": "Amarillo",
@@ -14391,7 +14391,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "59399",
       "chanteur": "Aina",
@@ -14399,7 +14399,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "48931",
       "chanteur": "Ainairati",
@@ -14407,7 +14407,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "11335",
       "chanteur": "Bajam",
@@ -14415,7 +14415,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "52233",
       "chanteur": "Irati",
@@ -14423,7 +14423,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "11975",
       "chanteur": "Michel",
@@ -14431,7 +14431,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "21351",
       "chanteur": "Henry",
@@ -14439,7 +14439,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "88542",
       "chanteur": "A2s",
@@ -14447,7 +14447,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "11902",
       "chanteur": "A2s",
@@ -14455,7 +14455,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "5091",
       "chanteur": "Nora",
@@ -14463,7 +14463,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "70624",
       "chanteur": "Geogeoshowww",
@@ -14471,7 +14471,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "70624",
       "chanteur": "Geogeoshowww",
@@ -14479,7 +14479,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "70624",
       "chanteur": "Geogeoshowww",
@@ -14487,7 +14487,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "70624",
       "chanteur": "Geogeoshowww",
@@ -14495,7 +14495,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "70624",
       "chanteur": "Geogeoshowww",
@@ -14503,7 +14503,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "20470",
       "chanteur": "Bajam",
@@ -14511,7 +14511,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "21891",
       "chanteur": "AntoineDu69",
@@ -14519,7 +14519,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "73646",
       "chanteur": "SasaleS",
@@ -14527,7 +14527,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "47571",
       "chanteur": "huglastar",
@@ -14535,7 +14535,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "39625",
       "chanteur": "huglastar",
@@ -14543,7 +14543,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "80390",
       "chanteur": "Clara Baley",
@@ -14551,7 +14551,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "76561",
       "chanteur": "Clara Baley",
@@ -14559,7 +14559,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "8734",
       "chanteur": "Clara Baley",
@@ -14567,7 +14567,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "11646",
       "chanteur": "Clara Baley",
@@ -14575,7 +14575,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "5132",
       "chanteur": "Xavier Dupont",
@@ -14583,7 +14583,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "74641",
       "chanteur": "Geogeoshowww",
@@ -14591,7 +14591,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "91605",
       "chanteur": "Geogeoshowww",
@@ -14599,7 +14599,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "114675",
       "chanteur": "Geogeoshowww",
@@ -14607,7 +14607,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "21891",
       "chanteur": "cesanneesla75",
@@ -14615,7 +14615,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "5115",
       "chanteur": "huglastar",
@@ -14623,7 +14623,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "12758",
       "chanteur": "huglastar",
@@ -14631,7 +14631,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "12235",
       "chanteur": "huglastar",
@@ -14639,7 +14639,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "73646",
       "chanteur": "SasaleS",
@@ -14647,7 +14647,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "14311",
       "chanteur": "cesanneesla75",
@@ -14655,7 +14655,7 @@
       "chanteeA": "2026-12-13T03:37:57.858Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:57:44.190Z",
       "chanson": "11760",
       "chanteur": "cesanneesla75",
@@ -14663,7 +14663,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:58:32.654Z",
       "chanson": "5099",
       "chanteur": null,
@@ -14671,7 +14671,7 @@
       "chanteeA": "2026-12-13T03:05:01.165Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T02:58:42.736Z",
       "chanson": "37290",
       "chanteur": null,
@@ -14679,7 +14679,7 @@
       "chanteeA": "2026-12-13T03:02:01.984Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:09:10.227Z",
       "chanson": "38104",
       "chanteur": "Em",
@@ -14687,7 +14687,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:09:16.582Z",
       "chanson": "44728",
       "chanteur": "Em",
@@ -14695,7 +14695,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:18:34.348Z",
       "chanson": "11022",
       "chanteur": "Bajammmmmmm",
@@ -14703,7 +14703,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:18:42.705Z",
       "chanson": "11758",
       "chanteur": "Bajammmmmmm",
@@ -14711,7 +14711,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:20:44.239Z",
       "chanson": "12297",
       "chanteur": "rico",
@@ -14719,7 +14719,7 @@
       "chanteeA": "2026-12-13T03:31:24.944Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:21:06.598Z",
       "chanson": "23430",
       "chanteur": null,
@@ -14727,7 +14727,7 @@
       "chanteeA": "2026-12-13T03:27:19.729Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:21:19.490Z",
       "chanson": "8164",
       "chanteur": null,
@@ -14735,7 +14735,7 @@
       "chanteeA": "2026-12-13T03:23:51.528Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:26:27.884Z",
       "chanson": "8171",
       "chanteur": "Bajam",
@@ -14743,7 +14743,7 @@
       "chanteeA": "2026-12-13T03:34:52.676Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:26:49.670Z",
       "chanson": "12763",
       "chanteur": "Bajam",
@@ -14751,7 +14751,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:33:23.656Z",
       "chanson": "14311",
       "chanteur": "Amber",
@@ -14759,7 +14759,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:44:27.349Z",
       "chanson": "20788",
       "chanteur": "Bajam",
@@ -14767,7 +14767,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:45:09.846Z",
       "chanson": "11876",
       "chanteur": "Amber",
@@ -14775,7 +14775,7 @@
       "chanteeA": "2026-12-13T03:47:49.848Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:46:09.499Z",
       "chanson": "11876",
       "chanteur": null,
@@ -14783,7 +14783,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:53:12.005Z",
       "chanson": "7302",
       "chanteur": null,
@@ -14791,7 +14791,7 @@
       "chanteeA": "2026-12-13T03:54:43.912Z"
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:53:21.250Z",
       "chanson": "31485",
       "chanteur": null,
@@ -14799,7 +14799,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:55:26.665Z",
       "chanson": "19004",
       "chanteur": null,
@@ -14807,7 +14807,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T03:59:24.633Z",
       "chanson": "21629",
       "chanteur": null,
@@ -14815,7 +14815,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T04:02:52.856Z",
       "chanson": "5980",
       "chanteur": null,
@@ -14823,7 +14823,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-13_079802",
+      "soiree": "2026-12-12_079802",
       "ajouteeA": "2026-12-13T04:03:44.116Z",
       "chanson": "19829",
       "chanteur": null,
@@ -14831,7 +14831,7 @@
       "chanteeA": "2026-12-13T04:05:37.407Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T00:59:21.149Z",
       "chanson": "12176",
       "chanteur": "princesseleïla",
@@ -14839,7 +14839,7 @@
       "chanteeA": "2026-12-14T00:59:21.144Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T00:59:21.149Z",
       "chanson": "12205",
       "chanteur": "princesseleïla",
@@ -14847,7 +14847,7 @@
       "chanteeA": "2026-12-14T01:02:39.335Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T00:59:21.149Z",
       "chanson": "79097",
       "chanteur": "elial",
@@ -14855,7 +14855,7 @@
       "chanteeA": "2026-12-14T01:06:31.595Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T00:59:21.149Z",
       "chanson": "9660",
       "chanteur": "princesseleïla",
@@ -14863,7 +14863,7 @@
       "chanteeA": "2026-12-14T01:10:52.875Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:16:14.165Z",
       "chanson": "91464",
       "chanteur": null,
@@ -14871,7 +14871,7 @@
       "chanteeA": "2026-12-14T01:16:14.160Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:16:57.102Z",
       "chanson": "70003",
       "chanteur": null,
@@ -14879,7 +14879,7 @@
       "chanteeA": "2026-12-14T01:17:08.378Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:17:00.857Z",
       "chanson": "81325",
       "chanteur": null,
@@ -14887,7 +14887,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:17:39.559Z",
       "chanson": "71225",
       "chanteur": null,
@@ -14895,7 +14895,7 @@
       "chanteeA": "2026-12-14T01:22:26.611Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:19:52.450Z",
       "chanson": "90754",
       "chanteur": null,
@@ -14903,7 +14903,7 @@
       "chanteeA": "2026-12-14T01:19:56.309Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:19:59.323Z",
       "chanson": "78126",
       "chanteur": null,
@@ -14911,7 +14911,7 @@
       "chanteeA": null
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:20:14.963Z",
       "chanson": "106461",
       "chanteur": null,
@@ -14919,7 +14919,7 @@
       "chanteeA": "2026-12-14T01:24:10.481Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:21:29.199Z",
       "chanson": "5610",
       "chanteur": "Mimi",
@@ -14927,7 +14927,7 @@
       "chanteeA": "2026-12-14T01:27:59.637Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:21:47.353Z",
       "chanson": "37264",
       "chanteur": "Mimi",
@@ -14935,7 +14935,7 @@
       "chanteeA": "2026-12-14T01:40:22.990Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:22:17.725Z",
       "chanson": "14236",
       "chanteur": "Mimi",
@@ -14943,7 +14943,7 @@
       "chanteeA": "2026-12-14T01:31:48.659Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:22:21.517Z",
       "chanson": "12543",
       "chanteur": "Mimi",
@@ -14951,7 +14951,7 @@
       "chanteeA": "2026-12-14T01:36:23.839Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:31:38.841Z",
       "chanson": "11335",
       "chanteur": "Mimi",
@@ -14959,7 +14959,7 @@
       "chanteeA": "2026-12-14T01:48:37.082Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:31:46.796Z",
       "chanson": "5632",
       "chanteur": "Mimi",
@@ -14967,7 +14967,7 @@
       "chanteeA": "2026-12-14T01:58:46.487Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:40:18.195Z",
       "chanson": "13961",
       "chanteur": "#laurastar",
@@ -14975,7 +14975,7 @@
       "chanteeA": "2026-12-14T01:43:43.876Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:49:18.718Z",
       "chanson": "10065",
       "chanteur": "Che",
@@ -14983,7 +14983,7 @@
       "chanteeA": "2026-12-14T01:52:53.313Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:49:24.977Z",
       "chanson": "24207",
       "chanteur": "079802",
@@ -14991,7 +14991,7 @@
       "chanteeA": "2026-12-14T02:02:29.633Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:52:33.547Z",
       "chanson": "11229",
       "chanteur": "Mimi",
@@ -14999,7 +14999,7 @@
       "chanteeA": "2026-12-14T02:05:53.862Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:52:38.530Z",
       "chanson": "7557",
       "chanteur": "Mimi",
@@ -15007,7 +15007,7 @@
       "chanteeA": "2026-12-14T02:12:56.144Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:53:07.666Z",
       "chanson": "7960",
       "chanteur": "Mimi",
@@ -15015,7 +15015,7 @@
       "chanteeA": "2026-12-14T02:20:33.579Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:53:15.067Z",
       "chanson": "8579",
       "chanteur": "Mimi",
@@ -15023,7 +15023,7 @@
       "chanteeA": "2026-12-14T02:27:40.283Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:56:18.602Z",
       "chanson": "9874",
       "chanteur": "#laurastar",
@@ -15031,7 +15031,7 @@
       "chanteeA": "2026-12-14T02:16:41.402Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T01:58:41.745Z",
       "chanson": "82337",
       "chanteur": "#laurastar",
@@ -15039,7 +15039,7 @@
       "chanteeA": "2026-12-14T02:24:20.794Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T02:06:18.669Z",
       "chanson": "20944",
       "chanteur": "#laurastar",
@@ -15047,7 +15047,7 @@
       "chanteeA": "2026-12-14T02:31:01.434Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T02:27:34.226Z",
       "chanson": "25882",
       "chanteur": "Mimi",
@@ -15055,7 +15055,7 @@
       "chanteeA": "2026-12-14T02:57:14.508Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T02:31:47.405Z",
       "chanson": "79966",
       "chanteur": "Loulou",
@@ -15063,7 +15063,7 @@
       "chanteeA": "2026-12-14T02:31:47.400Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T02:33:16.604Z",
       "chanson": "85212",
       "chanteur": "Prismoria",
@@ -15071,7 +15071,7 @@
       "chanteeA": "2026-12-14T02:33:16.597Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T02:36:00.257Z",
       "chanson": "39886",
       "chanteur": null,
@@ -15079,7 +15079,7 @@
       "chanteeA": "2026-12-14T02:37:10.251Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T02:37:37.807Z",
       "chanson": "31485",
       "chanteur": null,
@@ -15087,7 +15087,7 @@
       "chanteeA": "2026-12-14T02:37:37.802Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T02:39:09.626Z",
       "chanson": "47637",
       "chanteur": "Lo",
@@ -15095,7 +15095,7 @@
       "chanteeA": "2026-12-14T02:46:42.020Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T02:39:45.180Z",
       "chanson": "19896",
       "chanteur": ".",
@@ -15103,7 +15103,7 @@
       "chanteeA": "2026-12-14T02:52:45.311Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T02:40:22.605Z",
       "chanson": "89875",
       "chanteur": null,
@@ -15111,7 +15111,7 @@
       "chanteeA": "2026-12-14T02:40:22.599Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T02:42:07.429Z",
       "chanson": "15115",
       "chanteur": "Bastos",
@@ -15119,7 +15119,7 @@
       "chanteeA": "2026-12-14T02:43:06.858Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T02:43:00.240Z",
       "chanson": "75424",
       "chanteur": "#laurastar",
@@ -15127,7 +15127,7 @@
       "chanteeA": "2026-12-14T02:49:19.135Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T03:00:41.370Z",
       "chanson": "43073",
       "chanteur": null,
@@ -15135,7 +15135,7 @@
       "chanteeA": "2026-12-14T03:00:44.720Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T03:01:05.424Z",
       "chanson": "25701",
       "chanteur": null,
@@ -15143,7 +15143,7 @@
       "chanteeA": "2026-12-14T03:10:01.844Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T03:01:41.915Z",
       "chanson": "12617",
       "chanteur": null,
@@ -15151,7 +15151,7 @@
       "chanteeA": "2026-12-14T03:03:59.662Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T03:12:10.044Z",
       "chanson": "35327",
       "chanteur": null,
@@ -15159,7 +15159,7 @@
       "chanteeA": "2026-12-14T03:14:25.002Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T03:17:57.495Z",
       "chanson": "91320",
       "chanteur": null,
@@ -15167,7 +15167,7 @@
       "chanteeA": "2026-12-14T03:23:42.759Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T03:18:04.262Z",
       "chanson": "41540",
       "chanteur": null,
@@ -15175,7 +15175,7 @@
       "chanteeA": "2026-12-14T03:19:55.577Z"
     },
     {
-      "soiree": "2026-12-14_079802",
+      "soiree": "2026-12-13_079802",
       "ajouteeA": "2026-12-14T03:18:20.567Z",
       "chanson": "71298",
       "chanteur": null,
