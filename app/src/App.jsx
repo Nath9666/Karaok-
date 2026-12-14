@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { chargeBase, dateCourte } from "./donnees.js";
 import CeSoir from "./ecrans/CeSoir.jsx";
 import Mood from "./ecrans/Mood.jsx";
@@ -25,11 +25,11 @@ export default function App() {
   const [base, setBase] = useState(null);
   const [erreur, setErreur] = useState(null);
   const [route, setRoute] = useState(lireHash);
+  // Relit les données (utilisé par « Ce soir » pendant une capture en direct).
+  const recharger = useCallback(() => chargeBase().then(setBase), []);
 
   useEffect(() => {
-    chargeBase()
-      .then(setBase)
-      .catch(() => setErreur("Impossible de charger les données. Lance « npm run dev » à la racine du projet (voir README)."));
+    recharger().catch(() => setErreur("Impossible de charger les données. Lance « npm run dev » à la racine du projet (voir README)."));
     const maj = () => {
       setRoute(lireHash());
       window.scrollTo(0, 0);
@@ -71,7 +71,7 @@ export default function App() {
       <main className="contenu">
         {erreur && <p className="erreur">{erreur}</p>}
         {!erreur && !base && <Squelette />}
-        {base && <Comp base={base} param={route.param} />}
+        {base && <Comp base={base} param={route.param} recharger={recharger} />}
       </main>
     </div>
   );

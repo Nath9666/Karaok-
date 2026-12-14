@@ -90,3 +90,21 @@ test("import des vraies soirées dans SQLite, puis relecture au format base.json
   assert.equal(chansonsAEnrichir(db).length, resume.nbChansons - 1);
   db.close();
 });
+
+test("chansonsAEnrichir vérifie la base : déjà faites jamais redemandées, erreurs seulement en manuel", () => {
+  const db = ouvrirDb(":memory:");
+  importerSoirees(db, lireFichiersSoirees());
+  const [a, b] = chansonsAEnrichir(db);
+  enregistrerEnrichissement(db, a.id, { statut: "ok", genre: "Pop" });
+  enregistrerEnrichissement(db, b.id, { statut: "erreur", erreur: "réseau" });
+  const nouvelles = chansonsAEnrichir(db, { nouvelles: true }).map((c) => c.id);
+  assert.ok(!nouvelles.includes(a.id) && !nouvelles.includes(b.id));
+  const manuel = chansonsAEnrichir(db).map((c) => c.id);
+  assert.ok(!manuel.includes(a.id) && manuel.includes(b.id));
+  db.close();
+});
+
+test("demarrerCapture refuse un code invalide", async () => {
+  const { demarrerCapture } = await import("./capture.js");
+  assert.throws(() => demarrerCapture("abc"), /Code de session invalide/);
+});
