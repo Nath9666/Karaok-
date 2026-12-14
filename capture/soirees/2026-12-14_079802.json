@@ -1,0 +1,1454 @@
+{
+  "session": "079802",
+  "date": "2026-12-14",
+  "debut": "2026-12-14T00:58:50.531Z",
+  "majLe": "2026-12-14T09:47:27.891Z",
+  "chantees": [
+    {
+      "songId": 12176,
+      "titre": "3 nuits par semaine",
+      "artiste": "Indochine",
+      "chanteur": "princesseleïla",
+      "queueItemId": "94dc8a17-61aa-47a9-8bf5-06eda0b45df3",
+      "demarreeA": "2026-12-14T00:59:21.144Z"
+    },
+    {
+      "songId": 12205,
+      "titre": "L'aventurier",
+      "artiste": "Indochine",
+      "chanteur": "princesseleïla",
+      "queueItemId": "0d6d34ba-1d41-4da0-a61f-ddd51af77d7d",
+      "demarreeA": "2026-12-14T01:02:39.335Z"
+    },
+    {
+      "songId": 79097,
+      "titre": "Pink Pony Club",
+      "artiste": "Chappell Roan",
+      "chanteur": "elial",
+      "queueItemId": "9052e81e-6a66-487d-9dd0-8116364fb0bb",
+      "demarreeA": "2026-12-14T01:06:31.595Z"
+    },
+    {
+      "songId": 9660,
+      "titre": "Désenchantée",
+      "artiste": "Mylène Farmer",
+      "chanteur": "princesseleïla",
+      "queueItemId": "a7fc764f-ae15-4b9f-8bc6-55b0a7e5d35f",
+      "demarreeA": "2026-12-14T01:10:52.875Z"
+    },
+    {
+      "songId": 91464,
+      "titre": "Canon",
+      "artiste": "La Mano 1.9 & Niska",
+      "chanteur": null,
+      "queueItemId": "fe3b8bf6-7893-495f-83d5-8f518d4bc222",
+      "demarreeA": "2026-12-14T01:16:14.160Z"
+    },
+    {
+      "songId": 70003,
+      "titre": "Petrouchka",
+      "artiste": "Soso Maness & PLK",
+      "chanteur": null,
+      "queueItemId": "2f61724a-f33a-4e6e-bff5-29fde06d4bc9",
+      "demarreeA": "2026-12-14T01:17:08.378Z"
+    },
+    {
+      "songId": 90754,
+      "titre": "Shamballa",
+      "artiste": "Anyme023 & SHAYDEE'S",
+      "chanteur": null,
+      "queueItemId": "dd5e6200-0c93-4643-b221-041d409f671b",
+      "demarreeA": "2026-12-14T01:19:56.309Z"
+    },
+    {
+      "songId": 71225,
+      "titre": "Freestyle du sale",
+      "artiste": "Lorenzo",
+      "chanteur": null,
+      "queueItemId": "196120c5-276f-4a44-b78f-c877b2fd90fe",
+      "demarreeA": "2026-12-14T01:22:26.611Z"
+    },
+    {
+      "songId": 106461,
+      "titre": "Parfum quartier",
+      "artiste": "Jul",
+      "chanteur": null,
+      "queueItemId": "a2f941a4-8cae-4ece-9ee5-1976938a01c5",
+      "demarreeA": "2026-12-14T01:24:10.481Z"
+    },
+    {
+      "songId": 5610,
+      "titre": "Holiday",
+      "artiste": "Green Day",
+      "chanteur": "Mimi",
+      "queueItemId": "d0671e4b-6133-4fd3-a827-5072bfe101fe",
+      "demarreeA": "2026-12-14T01:27:59.637Z"
+    },
+    {
+      "songId": 14236,
+      "titre": "Zombie",
+      "artiste": "The Cranberries",
+      "chanteur": "Mimi",
+      "queueItemId": "8f96cab8-437c-4b60-861c-7ddb487e90eb",
+      "demarreeA": "2026-12-14T01:31:48.659Z"
+    },
+    {
+      "songId": 12543,
+      "titre": "Creep",
+      "artiste": "Radiohead",
+      "chanteur": "Mimi",
+      "queueItemId": "1ddf62bd-b505-42c5-aac9-48b2de5c94ec",
+      "demarreeA": "2026-12-14T01:36:23.839Z"
+    },
+    {
+      "songId": 37264,
+      "titre": "Jet Lag (feat. Natasha Bedingfield)",
+      "artiste": "Simple Plan",
+      "chanteur": "Mimi",
+      "queueItemId": "8dfaca78-6219-46bb-aae3-383808e99b97",
+      "demarreeA": "2026-12-14T01:40:22.990Z"
+    },
+    {
+      "songId": 13961,
+      "titre": "Killing Me Softly with His Song",
+      "artiste": "Roberta Flack",
+      "chanteur": "#laurastar",
+      "queueItemId": "22457f1b-ad84-4728-a85e-d0c8256666b0",
+      "demarreeA": "2026-12-14T01:43:43.876Z"
+    },
+    {
+      "songId": 11335,
+      "titre": "Wonderwall",
+      "artiste": "Oasis",
+      "chanteur": "Mimi",
+      "queueItemId": "8bb8aa34-d9bd-4ec3-8cf2-fabf797d11e5",
+      "demarreeA": "2026-12-14T01:48:37.082Z"
+    },
+    {
+      "songId": 10065,
+      "titre": "The Power of Love",
+      "artiste": "Céline Dion",
+      "chanteur": "Che",
+      "queueItemId": "bcaafdd8-ca2c-4364-9f72-ae35b739f4dd",
+      "demarreeA": "2026-12-14T01:52:53.313Z"
+    },
+    {
+      "songId": 5632,
+      "titre": "Mr. Brightside",
+      "artiste": "The Killers",
+      "chanteur": "Mimi",
+      "queueItemId": "2fe85ea0-7a23-4c9e-a571-a2ccff9c44af",
+      "demarreeA": "2026-12-14T01:58:46.487Z"
+    },
+    {
+      "songId": 24207,
+      "titre": "Party in the U.S.A.",
+      "artiste": "Miley Cyrus",
+      "chanteur": "079802",
+      "queueItemId": "5b2c05af-ec62-4108-bc17-16a327b1f83f",
+      "demarreeA": "2026-12-14T02:02:29.633Z"
+    },
+    {
+      "songId": 11229,
+      "titre": "Hey Jude",
+      "artiste": "The Beatles",
+      "chanteur": "Mimi",
+      "queueItemId": "0aac0470-fe3a-43ae-9210-c4e9ddc473b2",
+      "demarreeA": "2026-12-14T02:05:53.862Z"
+    },
+    {
+      "songId": 7557,
+      "titre": "It's My Life",
+      "artiste": "Bon Jovi",
+      "chanteur": "Mimi",
+      "queueItemId": "fe30be79-25fc-4a50-a2f2-70ae90e85a2b",
+      "demarreeA": "2026-12-14T02:12:56.144Z"
+    },
+    {
+      "songId": 9874,
+      "titre": "My All",
+      "artiste": "Mariah Carey",
+      "chanteur": "#laurastar",
+      "queueItemId": "a6a0b73d-f488-4941-9176-9c88bf6a646a",
+      "demarreeA": "2026-12-14T02:16:41.402Z"
+    },
+    {
+      "songId": 7960,
+      "titre": "How You Remind Me",
+      "artiste": "Nickelback",
+      "chanteur": "Mimi",
+      "queueItemId": "a90d1861-3160-427b-b562-077d4d6a9863",
+      "demarreeA": "2026-12-14T02:20:33.579Z"
+    },
+    {
+      "songId": 82337,
+      "titre": "The Girl, So Confusing (version with Lorde)",
+      "artiste": "Charli XCX",
+      "chanteur": "#laurastar",
+      "queueItemId": "6515f418-73f9-4677-a4c2-569403ba84e3",
+      "demarreeA": "2026-12-14T02:24:20.794Z"
+    },
+    {
+      "songId": 8579,
+      "titre": "All Star",
+      "artiste": "Smash Mouth",
+      "chanteur": "Mimi",
+      "queueItemId": "b426281c-d2e8-4c66-98a8-0a7fab587ea3",
+      "demarreeA": "2026-12-14T02:27:40.283Z"
+    },
+    {
+      "songId": 20944,
+      "titre": "This Is Me",
+      "artiste": "Camp Rock",
+      "chanteur": "#laurastar",
+      "queueItemId": "83e8773e-2e5a-4725-9ca4-9649288d95d5",
+      "demarreeA": "2026-12-14T02:31:01.434Z"
+    },
+    {
+      "songId": 79966,
+      "titre": "La_original.mp3",
+      "artiste": "Emilia Mernes & Tini Martina Stoessel",
+      "chanteur": "Loulou",
+      "queueItemId": "3f7ee3ac-4d79-4266-ae52-86f9ea2b7fbc",
+      "demarreeA": "2026-12-14T02:31:47.400Z"
+    },
+    {
+      "songId": 85212,
+      "titre": "Baby's on Fire",
+      "artiste": "Die Antwoord",
+      "chanteur": "Prismoria",
+      "queueItemId": "882146a4-f3be-45a1-8114-91b541aca749",
+      "demarreeA": "2026-12-14T02:33:16.597Z"
+    },
+    {
+      "songId": 39886,
+      "titre": "My Name Is Stain",
+      "artiste": "Shaka Ponk",
+      "chanteur": null,
+      "queueItemId": "d29a3faa-7d28-42d1-a2c4-a928ada445c3",
+      "demarreeA": "2026-12-14T02:37:10.251Z"
+    },
+    {
+      "songId": 31485,
+      "titre": "Tic, Tic Tac",
+      "artiste": "Carrapicho",
+      "chanteur": null,
+      "queueItemId": "5577365f-7398-47d1-a8db-87d4e7c99a58",
+      "demarreeA": "2026-12-14T02:37:37.802Z"
+    },
+    {
+      "songId": 89875,
+      "titre": "Y qué fue?",
+      "artiste": "Don Miguelo",
+      "chanteur": null,
+      "queueItemId": "d6a7e5ed-1c3a-4f30-8a2e-8cc413caf991",
+      "demarreeA": "2026-12-14T02:40:22.599Z"
+    },
+    {
+      "songId": 15115,
+      "titre": "Pump It",
+      "artiste": "Black Eyed Peas",
+      "chanteur": "Bastos",
+      "queueItemId": "a21b965a-e069-4682-b891-9da961ecd384",
+      "demarreeA": "2026-12-14T02:43:06.858Z"
+    },
+    {
+      "songId": 47637,
+      "titre": "Take Me to Church",
+      "artiste": "Hozier",
+      "chanteur": "Lo",
+      "queueItemId": "046be30a-5b74-4920-9fad-490a3b8680b7",
+      "demarreeA": "2026-12-14T02:46:42.020Z"
+    },
+    {
+      "songId": 75424,
+      "titre": "Je hebt een vriend",
+      "artiste": "K3",
+      "chanteur": "#laurastar",
+      "queueItemId": "538d004f-29bf-45b9-bd97-c07f3b6d101c",
+      "demarreeA": "2026-12-14T02:49:19.135Z"
+    },
+    {
+      "songId": 19896,
+      "titre": "Suavemente (Merengue)",
+      "artiste": "Elvis Crespo",
+      "chanteur": ".",
+      "queueItemId": "0441d2e6-8279-4c51-bed4-65f49056092f",
+      "demarreeA": "2026-12-14T02:52:45.311Z"
+    },
+    {
+      "songId": 25882,
+      "titre": "Breaking Free",
+      "artiste": "High School Musical",
+      "chanteur": "Mimi",
+      "queueItemId": "60bf7783-8f9e-4c86-912a-4f62a98325db",
+      "demarreeA": "2026-12-14T02:57:14.508Z"
+    },
+    {
+      "songId": 43073,
+      "titre": "Dusty Men",
+      "artiste": "Saule & Charlie Winston",
+      "chanteur": null,
+      "queueItemId": "fd302820-80cb-4dea-a0e9-7faf9aae00f6",
+      "demarreeA": "2026-12-14T03:00:44.720Z"
+    },
+    {
+      "songId": 12617,
+      "titre": "Bohemian Rhapsody",
+      "artiste": "Queen",
+      "chanteur": null,
+      "queueItemId": "fa063308-95a0-4e64-a0df-4fc851d81f7c",
+      "demarreeA": "2026-12-14T03:03:59.662Z"
+    },
+    {
+      "songId": 25701,
+      "titre": "Bad Romance",
+      "artiste": "Lady Gaga",
+      "chanteur": null,
+      "queueItemId": "2467b8c7-69cf-4d0e-969e-c9adb2dce96a",
+      "demarreeA": "2026-12-14T03:10:01.844Z"
+    },
+    {
+      "songId": 35327,
+      "titre": "S&M",
+      "artiste": "Rihanna",
+      "chanteur": null,
+      "queueItemId": "6fbf8d8a-fa80-44be-b4aa-5b10c05179b0",
+      "demarreeA": "2026-12-14T03:14:25.002Z"
+    },
+    {
+      "songId": 71298,
+      "titre": "Doja",
+      "artiste": "Central Cee",
+      "chanteur": null,
+      "queueItemId": "271db655-b4b9-44e0-a96f-c4012daa8d9a",
+      "demarreeA": "2026-12-14T03:18:22.626Z"
+    },
+    {
+      "songId": 41540,
+      "titre": "C'est la vie",
+      "artiste": "Khaled",
+      "chanteur": null,
+      "queueItemId": "67fce794-6376-4c26-aa3c-290c483a6b50",
+      "demarreeA": "2026-12-14T03:19:55.577Z"
+    },
+    {
+      "songId": 91320,
+      "titre": "ZOU BISOU",
+      "artiste": "Theodora & Jul",
+      "chanteur": null,
+      "queueItemId": "fc483427-4a3e-484d-a60d-c88734d6e8fb",
+      "demarreeA": "2026-12-14T03:23:42.759Z"
+    }
+  ],
+  "enCours": null,
+  "fileActuelle": [],
+  "evenementsFile": [
+    {
+      "a": "2026-12-14T00:59:21.149Z",
+      "ajouts": [
+        {
+          "itemId": "94dc8a17-61aa-47a9-8bf5-06eda0b45df3",
+          "songId": 12176,
+          "titre": "3 nuits par semaine",
+          "artiste": "Indochine",
+          "chanteur": "princesseleïla"
+        },
+        {
+          "itemId": "0d6d34ba-1d41-4da0-a61f-ddd51af77d7d",
+          "songId": 12205,
+          "titre": "L'aventurier",
+          "artiste": "Indochine",
+          "chanteur": "princesseleïla"
+        },
+        {
+          "itemId": "9052e81e-6a66-487d-9dd0-8116364fb0bb",
+          "songId": 79097,
+          "titre": "Pink Pony Club",
+          "artiste": "Chappell Roan",
+          "chanteur": "elial"
+        },
+        {
+          "itemId": "a7fc764f-ae15-4b9f-8bc6-55b0a7e5d35f",
+          "songId": 9660,
+          "titre": "Désenchantée",
+          "artiste": "Mylène Farmer",
+          "chanteur": "princesseleïla"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:02:39.341Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "94dc8a17-61aa-47a9-8bf5-06eda0b45df3",
+          "songId": 12176,
+          "titre": "3 nuits par semaine",
+          "artiste": "Indochine",
+          "chanteur": "princesseleïla"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:06:31.603Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "0d6d34ba-1d41-4da0-a61f-ddd51af77d7d",
+          "songId": 12205,
+          "titre": "L'aventurier",
+          "artiste": "Indochine",
+          "chanteur": "princesseleïla"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:10:52.884Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "9052e81e-6a66-487d-9dd0-8116364fb0bb",
+          "songId": 79097,
+          "titre": "Pink Pony Club",
+          "artiste": "Chappell Roan",
+          "chanteur": "elial"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:16:06.072Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "a7fc764f-ae15-4b9f-8bc6-55b0a7e5d35f",
+          "songId": 9660,
+          "titre": "Désenchantée",
+          "artiste": "Mylène Farmer",
+          "chanteur": "princesseleïla"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:16:14.165Z",
+      "ajouts": [
+        {
+          "itemId": "fe3b8bf6-7893-495f-83d5-8f518d4bc222",
+          "songId": 91464,
+          "titre": "Canon",
+          "artiste": "La Mano 1.9 & Niska",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:16:57.102Z",
+      "ajouts": [
+        {
+          "itemId": "2f61724a-f33a-4e6e-bff5-29fde06d4bc9",
+          "songId": 70003,
+          "titre": "Petrouchka",
+          "artiste": "Soso Maness & PLK",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:17:00.857Z",
+      "ajouts": [
+        {
+          "itemId": "995410bd-2971-4527-bddd-79d95f2bdec0",
+          "songId": 81325,
+          "titre": "Distant",
+          "artiste": "Maes & Ninho",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:17:08.383Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "fe3b8bf6-7893-495f-83d5-8f518d4bc222",
+          "songId": 91464,
+          "titre": "Canon",
+          "artiste": "La Mano 1.9 & Niska",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:17:39.559Z",
+      "ajouts": [
+        {
+          "itemId": "196120c5-276f-4a44-b78f-c877b2fd90fe",
+          "songId": 71225,
+          "titre": "Freestyle du sale",
+          "artiste": "Lorenzo",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:19:52.450Z",
+      "ajouts": [
+        {
+          "itemId": "dd5e6200-0c93-4643-b221-041d409f671b",
+          "songId": 90754,
+          "titre": "Shamballa",
+          "artiste": "Anyme023 & SHAYDEE'S",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:19:56.313Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "2f61724a-f33a-4e6e-bff5-29fde06d4bc9",
+          "songId": 70003,
+          "titre": "Petrouchka",
+          "artiste": "Soso Maness & PLK",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:19:59.323Z",
+      "ajouts": [
+        {
+          "itemId": "e9f82080-a0f6-430f-8d50-27dbefbd5d2d",
+          "songId": 78126,
+          "titre": "Bolide allemand",
+          "artiste": "SDM",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:20:14.963Z",
+      "ajouts": [
+        {
+          "itemId": "a2f941a4-8cae-4ece-9ee5-1976938a01c5",
+          "songId": 106461,
+          "titre": "Parfum quartier",
+          "artiste": "Jul",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:21:29.199Z",
+      "ajouts": [
+        {
+          "itemId": "d0671e4b-6133-4fd3-a827-5072bfe101fe",
+          "songId": 5610,
+          "titre": "Holiday",
+          "artiste": "Green Day",
+          "chanteur": "Mimi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:21:47.353Z",
+      "ajouts": [
+        {
+          "itemId": "8dfaca78-6219-46bb-aae3-383808e99b97",
+          "songId": 37264,
+          "titre": "Jet Lag (feat. Natasha Bedingfield)",
+          "artiste": "Simple Plan",
+          "chanteur": "Mimi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:22:17.725Z",
+      "ajouts": [
+        {
+          "itemId": "8f96cab8-437c-4b60-861c-7ddb487e90eb",
+          "songId": 14236,
+          "titre": "Zombie",
+          "artiste": "The Cranberries",
+          "chanteur": "Mimi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:22:21.517Z",
+      "ajouts": [
+        {
+          "itemId": "1ddf62bd-b505-42c5-aac9-48b2de5c94ec",
+          "songId": 12543,
+          "titre": "Creep",
+          "artiste": "Radiohead",
+          "chanteur": "Mimi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:22:26.675Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "dd5e6200-0c93-4643-b221-041d409f671b",
+          "songId": 90754,
+          "titre": "Shamballa",
+          "artiste": "Anyme023 & SHAYDEE'S",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:23:18.468Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "995410bd-2971-4527-bddd-79d95f2bdec0",
+          "songId": 81325,
+          "titre": "Distant",
+          "artiste": "Maes & Ninho",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:24:10.486Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "196120c5-276f-4a44-b78f-c877b2fd90fe",
+          "songId": 71225,
+          "titre": "Freestyle du sale",
+          "artiste": "Lorenzo",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:27:59.641Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "a2f941a4-8cae-4ece-9ee5-1976938a01c5",
+          "songId": 106461,
+          "titre": "Parfum quartier",
+          "artiste": "Jul",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:31:37.836Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "e9f82080-a0f6-430f-8d50-27dbefbd5d2d",
+          "songId": 78126,
+          "titre": "Bolide allemand",
+          "artiste": "SDM",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:31:38.841Z",
+      "ajouts": [
+        {
+          "itemId": "8bb8aa34-d9bd-4ec3-8cf2-fabf797d11e5",
+          "songId": 11335,
+          "titre": "Wonderwall",
+          "artiste": "Oasis",
+          "chanteur": "Mimi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:31:46.796Z",
+      "ajouts": [
+        {
+          "itemId": "2fe85ea0-7a23-4c9e-a571-a2ccff9c44af",
+          "songId": 5632,
+          "titre": "Mr. Brightside",
+          "artiste": "The Killers",
+          "chanteur": "Mimi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:31:48.664Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "d0671e4b-6133-4fd3-a827-5072bfe101fe",
+          "songId": 5610,
+          "titre": "Holiday",
+          "artiste": "Green Day",
+          "chanteur": "Mimi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:36:23.844Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "8f96cab8-437c-4b60-861c-7ddb487e90eb",
+          "songId": 14236,
+          "titre": "Zombie",
+          "artiste": "The Cranberries",
+          "chanteur": "Mimi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:40:18.195Z",
+      "ajouts": [
+        {
+          "itemId": "22457f1b-ad84-4728-a85e-d0c8256666b0",
+          "songId": 13961,
+          "titre": "Killing Me Softly with His Song",
+          "artiste": "Roberta Flack",
+          "chanteur": "#laurastar"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:40:22.997Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "1ddf62bd-b505-42c5-aac9-48b2de5c94ec",
+          "songId": 12543,
+          "titre": "Creep",
+          "artiste": "Radiohead",
+          "chanteur": "Mimi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:43:43.880Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "8dfaca78-6219-46bb-aae3-383808e99b97",
+          "songId": 37264,
+          "titre": "Jet Lag (feat. Natasha Bedingfield)",
+          "artiste": "Simple Plan",
+          "chanteur": "Mimi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:48:37.088Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "22457f1b-ad84-4728-a85e-d0c8256666b0",
+          "songId": 13961,
+          "titre": "Killing Me Softly with His Song",
+          "artiste": "Roberta Flack",
+          "chanteur": "#laurastar"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:49:18.718Z",
+      "ajouts": [
+        {
+          "itemId": "bcaafdd8-ca2c-4364-9f72-ae35b739f4dd",
+          "songId": 10065,
+          "titre": "The Power of Love",
+          "artiste": "Céline Dion",
+          "chanteur": "Che"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:49:24.977Z",
+      "ajouts": [
+        {
+          "itemId": "5b2c05af-ec62-4108-bc17-16a327b1f83f",
+          "songId": 24207,
+          "titre": "Party in the U.S.A.",
+          "artiste": "Miley Cyrus",
+          "chanteur": "079802"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:52:33.547Z",
+      "ajouts": [
+        {
+          "itemId": "0aac0470-fe3a-43ae-9210-c4e9ddc473b2",
+          "songId": 11229,
+          "titre": "Hey Jude",
+          "artiste": "The Beatles",
+          "chanteur": "Mimi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:52:38.530Z",
+      "ajouts": [
+        {
+          "itemId": "fe30be79-25fc-4a50-a2f2-70ae90e85a2b",
+          "songId": 7557,
+          "titre": "It's My Life",
+          "artiste": "Bon Jovi",
+          "chanteur": "Mimi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:52:53.320Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "8bb8aa34-d9bd-4ec3-8cf2-fabf797d11e5",
+          "songId": 11335,
+          "titre": "Wonderwall",
+          "artiste": "Oasis",
+          "chanteur": "Mimi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T01:53:07.666Z",
+      "ajouts": [
+        {
+          "itemId": "a90d1861-3160-427b-b562-077d4d6a9863",
+          "songId": 7960,
+          "titre": "How You Remind Me",
+          "artiste": "Nickelback",
+          "chanteur": "Mimi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:53:15.067Z",
+      "ajouts": [
+        {
+          "itemId": "b426281c-d2e8-4c66-98a8-0a7fab587ea3",
+          "songId": 8579,
+          "titre": "All Star",
+          "artiste": "Smash Mouth",
+          "chanteur": "Mimi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:56:18.602Z",
+      "ajouts": [
+        {
+          "itemId": "a6a0b73d-f488-4941-9176-9c88bf6a646a",
+          "songId": 9874,
+          "titre": "My All",
+          "artiste": "Mariah Carey",
+          "chanteur": "#laurastar"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:58:41.745Z",
+      "ajouts": [
+        {
+          "itemId": "6515f418-73f9-4677-a4c2-569403ba84e3",
+          "songId": 82337,
+          "titre": "The Girl, So Confusing (version with Lorde)",
+          "artiste": "Charli XCX",
+          "chanteur": "#laurastar"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T01:58:46.493Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "bcaafdd8-ca2c-4364-9f72-ae35b739f4dd",
+          "songId": 10065,
+          "titre": "The Power of Love",
+          "artiste": "Céline Dion",
+          "chanteur": "Che"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:02:29.637Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "2fe85ea0-7a23-4c9e-a571-a2ccff9c44af",
+          "songId": 5632,
+          "titre": "Mr. Brightside",
+          "artiste": "The Killers",
+          "chanteur": "Mimi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:05:53.866Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "5b2c05af-ec62-4108-bc17-16a327b1f83f",
+          "songId": 24207,
+          "titre": "Party in the U.S.A.",
+          "artiste": "Miley Cyrus",
+          "chanteur": "079802"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:06:18.669Z",
+      "ajouts": [
+        {
+          "itemId": "83e8773e-2e5a-4725-9ca4-9649288d95d5",
+          "songId": 20944,
+          "titre": "This Is Me",
+          "artiste": "Camp Rock",
+          "chanteur": "#laurastar"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T02:12:56.151Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "0aac0470-fe3a-43ae-9210-c4e9ddc473b2",
+          "songId": 11229,
+          "titre": "Hey Jude",
+          "artiste": "The Beatles",
+          "chanteur": "Mimi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:16:41.408Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "fe30be79-25fc-4a50-a2f2-70ae90e85a2b",
+          "songId": 7557,
+          "titre": "It's My Life",
+          "artiste": "Bon Jovi",
+          "chanteur": "Mimi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:20:33.585Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "a6a0b73d-f488-4941-9176-9c88bf6a646a",
+          "songId": 9874,
+          "titre": "My All",
+          "artiste": "Mariah Carey",
+          "chanteur": "#laurastar"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:24:20.800Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "a90d1861-3160-427b-b562-077d4d6a9863",
+          "songId": 7960,
+          "titre": "How You Remind Me",
+          "artiste": "Nickelback",
+          "chanteur": "Mimi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:27:34.226Z",
+      "ajouts": [
+        {
+          "itemId": "60bf7783-8f9e-4c86-912a-4f62a98325db",
+          "songId": 25882,
+          "titre": "Breaking Free",
+          "artiste": "High School Musical",
+          "chanteur": "Mimi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T02:27:40.287Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "6515f418-73f9-4677-a4c2-569403ba84e3",
+          "songId": 82337,
+          "titre": "The Girl, So Confusing (version with Lorde)",
+          "artiste": "Charli XCX",
+          "chanteur": "#laurastar"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:31:01.439Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "b426281c-d2e8-4c66-98a8-0a7fab587ea3",
+          "songId": 8579,
+          "titre": "All Star",
+          "artiste": "Smash Mouth",
+          "chanteur": "Mimi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:31:47.405Z",
+      "ajouts": [
+        {
+          "itemId": "3f7ee3ac-4d79-4266-ae52-86f9ea2b7fbc",
+          "songId": 79966,
+          "titre": "La_original.mp3",
+          "artiste": "Emilia Mernes & Tini Martina Stoessel",
+          "chanteur": "Loulou"
+        }
+      ],
+      "retraits": [
+        {
+          "itemId": "83e8773e-2e5a-4725-9ca4-9649288d95d5",
+          "songId": 20944,
+          "titre": "This Is Me",
+          "artiste": "Camp Rock",
+          "chanteur": "#laurastar"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:33:16.604Z",
+      "ajouts": [
+        {
+          "itemId": "882146a4-f3be-45a1-8114-91b541aca749",
+          "songId": 85212,
+          "titre": "Baby's on Fire",
+          "artiste": "Die Antwoord",
+          "chanteur": "Prismoria"
+        }
+      ],
+      "retraits": [
+        {
+          "itemId": "3f7ee3ac-4d79-4266-ae52-86f9ea2b7fbc",
+          "songId": 79966,
+          "titre": "La_original.mp3",
+          "artiste": "Emilia Mernes & Tini Martina Stoessel",
+          "chanteur": "Loulou"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:36:00.257Z",
+      "ajouts": [
+        {
+          "itemId": "d29a3faa-7d28-42d1-a2c4-a928ada445c3",
+          "songId": 39886,
+          "titre": "My Name Is Stain",
+          "artiste": "Shaka Ponk",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T02:37:10.257Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "882146a4-f3be-45a1-8114-91b541aca749",
+          "songId": 85212,
+          "titre": "Baby's on Fire",
+          "artiste": "Die Antwoord",
+          "chanteur": "Prismoria"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:37:37.807Z",
+      "ajouts": [
+        {
+          "itemId": "5577365f-7398-47d1-a8db-87d4e7c99a58",
+          "songId": 31485,
+          "titre": "Tic, Tic Tac",
+          "artiste": "Carrapicho",
+          "chanteur": null
+        }
+      ],
+      "retraits": [
+        {
+          "itemId": "d29a3faa-7d28-42d1-a2c4-a928ada445c3",
+          "songId": 39886,
+          "titre": "My Name Is Stain",
+          "artiste": "Shaka Ponk",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:39:09.626Z",
+      "ajouts": [
+        {
+          "itemId": "046be30a-5b74-4920-9fad-490a3b8680b7",
+          "songId": 47637,
+          "titre": "Take Me to Church",
+          "artiste": "Hozier",
+          "chanteur": "Lo"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T02:39:45.180Z",
+      "ajouts": [
+        {
+          "itemId": "0441d2e6-8279-4c51-bed4-65f49056092f",
+          "songId": 19896,
+          "titre": "Suavemente (Merengue)",
+          "artiste": "Elvis Crespo",
+          "chanteur": "."
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T02:40:22.605Z",
+      "ajouts": [
+        {
+          "itemId": "d6a7e5ed-1c3a-4f30-8a2e-8cc413caf991",
+          "songId": 89875,
+          "titre": "Y qué fue?",
+          "artiste": "Don Miguelo",
+          "chanteur": null
+        }
+      ],
+      "retraits": [
+        {
+          "itemId": "5577365f-7398-47d1-a8db-87d4e7c99a58",
+          "songId": 31485,
+          "titre": "Tic, Tic Tac",
+          "artiste": "Carrapicho",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:42:07.429Z",
+      "ajouts": [
+        {
+          "itemId": "a21b965a-e069-4682-b891-9da961ecd384",
+          "songId": 15115,
+          "titre": "Pump It",
+          "artiste": "Black Eyed Peas",
+          "chanteur": "Bastos"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T02:43:00.240Z",
+      "ajouts": [
+        {
+          "itemId": "538d004f-29bf-45b9-bd97-c07f3b6d101c",
+          "songId": 75424,
+          "titre": "Je hebt een vriend",
+          "artiste": "K3",
+          "chanteur": "#laurastar"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T02:43:06.867Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "d6a7e5ed-1c3a-4f30-8a2e-8cc413caf991",
+          "songId": 89875,
+          "titre": "Y qué fue?",
+          "artiste": "Don Miguelo",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:46:42.027Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "a21b965a-e069-4682-b891-9da961ecd384",
+          "songId": 15115,
+          "titre": "Pump It",
+          "artiste": "Black Eyed Peas",
+          "chanteur": "Bastos"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:49:19.139Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "046be30a-5b74-4920-9fad-490a3b8680b7",
+          "songId": 47637,
+          "titre": "Take Me to Church",
+          "artiste": "Hozier",
+          "chanteur": "Lo"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:52:45.318Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "538d004f-29bf-45b9-bd97-c07f3b6d101c",
+          "songId": 75424,
+          "titre": "Je hebt een vriend",
+          "artiste": "K3",
+          "chanteur": "#laurastar"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T02:57:14.514Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "0441d2e6-8279-4c51-bed4-65f49056092f",
+          "songId": 19896,
+          "titre": "Suavemente (Merengue)",
+          "artiste": "Elvis Crespo",
+          "chanteur": "."
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T03:00:41.370Z",
+      "ajouts": [
+        {
+          "itemId": "fd302820-80cb-4dea-a0e9-7faf9aae00f6",
+          "songId": 43073,
+          "titre": "Dusty Men",
+          "artiste": "Saule & Charlie Winston",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T03:00:44.730Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "60bf7783-8f9e-4c86-912a-4f62a98325db",
+          "songId": 25882,
+          "titre": "Breaking Free",
+          "artiste": "High School Musical",
+          "chanteur": "Mimi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T03:01:05.424Z",
+      "ajouts": [
+        {
+          "itemId": "2467b8c7-69cf-4d0e-969e-c9adb2dce96a",
+          "songId": 25701,
+          "titre": "Bad Romance",
+          "artiste": "Lady Gaga",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T03:01:41.915Z",
+      "ajouts": [
+        {
+          "itemId": "fa063308-95a0-4e64-a0df-4fc851d81f7c",
+          "songId": 12617,
+          "titre": "Bohemian Rhapsody",
+          "artiste": "Queen",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T03:03:59.671Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "fd302820-80cb-4dea-a0e9-7faf9aae00f6",
+          "songId": 43073,
+          "titre": "Dusty Men",
+          "artiste": "Saule & Charlie Winston",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T03:10:01.852Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "fa063308-95a0-4e64-a0df-4fc851d81f7c",
+          "songId": 12617,
+          "titre": "Bohemian Rhapsody",
+          "artiste": "Queen",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T03:12:10.044Z",
+      "ajouts": [
+        {
+          "itemId": "6fbf8d8a-fa80-44be-b4aa-5b10c05179b0",
+          "songId": 35327,
+          "titre": "S&M",
+          "artiste": "Rihanna",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T03:14:25.008Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "2467b8c7-69cf-4d0e-969e-c9adb2dce96a",
+          "songId": 25701,
+          "titre": "Bad Romance",
+          "artiste": "Lady Gaga",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T03:17:57.495Z",
+      "ajouts": [
+        {
+          "itemId": "fc483427-4a3e-484d-a60d-c88734d6e8fb",
+          "songId": 91320,
+          "titre": "ZOU BISOU",
+          "artiste": "Theodora & Jul",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T03:18:04.262Z",
+      "ajouts": [
+        {
+          "itemId": "67fce794-6376-4c26-aa3c-290c483a6b50",
+          "songId": 41540,
+          "titre": "C'est la vie",
+          "artiste": "Khaled",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T03:18:20.567Z",
+      "ajouts": [
+        {
+          "itemId": "271db655-b4b9-44e0-a96f-c4012daa8d9a",
+          "songId": 71298,
+          "titre": "Doja",
+          "artiste": "Central Cee",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-14T03:18:22.631Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "6fbf8d8a-fa80-44be-b4aa-5b10c05179b0",
+          "songId": 35327,
+          "titre": "S&M",
+          "artiste": "Rihanna",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T03:19:55.581Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "271db655-b4b9-44e0-a96f-c4012daa8d9a",
+          "songId": 71298,
+          "titre": "Doja",
+          "artiste": "Central Cee",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T03:23:42.766Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "67fce794-6376-4c26-aa3c-290c483a6b50",
+          "songId": 41540,
+          "titre": "C'est la vie",
+          "artiste": "Khaled",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-14T03:26:27.928Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "fc483427-4a3e-484d-a60d-c88734d6e8fb",
+          "songId": 91320,
+          "titre": "ZOU BISOU",
+          "artiste": "Theodora & Jul",
+          "chanteur": null
+        }
+      ]
+    }
+  ]
+}
