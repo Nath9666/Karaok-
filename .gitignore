@@ -6,3 +6,7 @@ debug-page.html
 
 # base générée par capture/base.js (la copie lue par l'appli est dans app/public/)
 capture/base.json
+
+# base SQLite du serveur (recréée par « npm run importer », l'enrichissement est à refaire)
+serveur/karaoke.db
+serveur/karaoke.db-*

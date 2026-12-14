@@ -1,0 +1,18 @@
+{
+    "name": "karaoke",
+    "private": true,
+    "type": "module",
+    "description": "Playlists karaoké à partir des soirées KaraFun",
+    "engines": {
+        "node": ">=22.13"
+    },
+    "scripts": {
+        "installer": "npm --prefix app install",
+        "dev": "node dev.js",
+        "serveur": "node --disable-warning=ExperimentalWarning serveur/serveur.js",
+        "importer": "node --disable-warning=ExperimentalWarning serveur/cli.js importer",
+        "enrichir": "node --disable-warning=ExperimentalWarning serveur/cli.js enrichir",
+        "exporter": "node --disable-warning=ExperimentalWarning serveur/cli.js exporter",
+        "test": "node --disable-warning=ExperimentalWarning --test serveur/serveur.test.js"
+    }
+}
