@@ -11,7 +11,8 @@
 //   - "evenementsFile" : l'évolution de la file en léger — à chaque changement, seulement
 //                        ce qui a été AJOUTÉ et RETIRÉ (pas une photo complète à chaque fois),
 //                        pour que le fichier reste petit même sur une longue soirée.
-// Si on relance le script le même jour sur la même session, il reprend le même fichier.
+// Si on relance le script pendant la même soirée (même après minuit) sur la même session,
+// il reprend le même fichier.
 // Aucune dépendance : Node 22+ (fetch et WebSocket intégrés).
 import {
     existsSync,
@@ -21,6 +22,7 @@ import {
     writeFileSync,
 } from "node:fs";
 import { join } from "node:path";
+import { dateSoiree } from "./construire-base.js";
 
 const channel = process.argv[2];
 if (!channel) {
@@ -42,7 +44,9 @@ const PROTOCOL = "kcpj~v3+emuping"; // sous-protocole WebSocket attendu par le s
 // ---------- Fichier JSON de la soirée ----------
 const DIR = "soirees";
 mkdirSync(DIR, { recursive: true });
-const today = new Date().toLocaleDateString("sv-SE"); // AAAA-MM-JJ en heure locale
+// Date de la soirée, pas du jour : le bar ferme à 5h, donc une capture lancée ou relancée
+// après minuit (avant midi) continue le fichier de la veille.
+const today = dateSoiree(); // AAAA-MM-JJ
 const FILE = join(DIR, `${today}_${channel}.json`);
 
 const soiree = existsSync(FILE)

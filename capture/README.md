@@ -9,7 +9,13 @@ node probe.js 079802 now      # démarre tout de suite
 node probe.js 079802 21:00    # démarre à 21:00
 ```
 Laisse la fenêtre ouverte pendant la soirée. Ctrl+C pour arrêter et sauvegarder.
-Chaque soirée est enregistrée dans `soirees/<date>_<code>.json` :
+Chaque soirée est enregistrée dans `soirees/<date>_<code>.json`. La date est celle du **début
+de la soirée** : le bar ferme à 5h, donc tout ce qui arrive avant midi compte pour la veille
+(heure de Paris, modifiable avec la variable `KARAOKE_FUSEAU`). Relancer la capture à 1h du matin
+reprend le fichier de la veille. La base range de toute façon chaque chanson dans sa soirée
+d'après son heure, même si une soirée est répartie sur deux fichiers.
+
+Contenu du fichier :
 - `chantees` : chaque chanson lancée, avec qui la chante et l'heure ;
 - `enCours` : la chanson en lecture en ce moment ;
 - `fileActuelle` : la file d'attente du moment ;

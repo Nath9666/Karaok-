@@ -1,8 +1,14 @@
 // Calcul de la base des soirées, partagé par capture/base.js (fichier base.json)
 // et par le serveur (base SQLite). Aucune dépendance.
 //
-// construireBase(soirees) : soirees = [{ id: "2026-12-11_079802", data: <contenu du fichier> }, ...]
-// triées par date. Renvoie l'objet base (voir README.md de capture/ pour son contenu).
+// construireBase(fichiers) : fichiers = [{ id: "2026-12-11_079802", data: <contenu du fichier> }, ...]
+// Renvoie l'objet base (voir README.md de capture/ pour son contenu).
+//
+// Une soirée = une nuit au bar (ouvert de 22h30 à 5h) : elle est datée du jour où elle
+// commence, même si elle finit après minuit. Tout ce qui arrive avant midi (heure de Paris)
+// compte pour la veille. Les chansons sont rangées dans leur soirée d'après leur heure, pas
+// d'après le nom du fichier : un fichier qui couvre deux nuits, ou deux fichiers pour la
+// même nuit (capture relancée après minuit), donnent quand même les bonnes soirées.
 
 const TOLERANCE_MS = 60_000; // une chanson peut démarrer quelques ms avant qu'on voie la file bouger
 
@@ -37,7 +43,76 @@ function ajoutsEnFile(data) {
 }
 
 
-export function construireBase(soirees) {
+export const FUSEAU = process.env.KARAOKE_FUSEAU || "Europe/Paris";
+const HEURE_COUPURE = 12; // avant midi, on est encore dans la soirée de la veille
+const formatJour = new Intl.DateTimeFormat("sv-SE", { timeZone: FUSEAU, year: "numeric", month: "2-digit", day: "2-digit" });
+
+// Date de la soirée (AAAA-MM-JJ) à laquelle appartient un instant : 2026-12-14 à 01h30 → 2026-12-13.
+export function dateSoiree(instant = new Date()) {
+  const t = new Date(instant);
+  if (Number.isNaN(t.getTime())) return null;
+  return formatJour.format(new Date(t.getTime() - HEURE_COUPURE * 3600_000));
+}
+
+// Redécoupe les fichiers de capture en soirées (une par nuit et par session KaraFun).
+export function regrouperParSoiree(fichiers) {
+  const nuits = new Map(); // "date_session" -> soirée
+  const nuit = (date, session) => {
+    const id = `${date}_${session ?? "inconnue"}`;
+    if (!nuits.has(id))
+      nuits.set(id, { id, data: { date, session, debut: null, majLe: null, chantees: [], _ajouts: [], fileActuelle: [], enCours: null, _suivi: "aucun" } });
+    return nuits.get(id).data;
+  };
+  const rangSuivi = { aucun: 0, photos: 1, complet: 2 };
+  const etendre = (d, t) => {
+    if (!t) return;
+    if (!d.debut || t < d.debut) d.debut = t;
+    if (!d.majLe || t > d.majLe) d.majLe = t;
+  };
+
+  const parMaj = [...fichiers].sort((a, b) => (a.data.majLe ?? "").localeCompare(b.data.majLe ?? ""));
+  for (const { id, data } of parMaj) {
+    const session = data.session ?? id.split("_")[1] ?? null;
+    const dateFichier = data.date ?? id.slice(0, 10);
+    const dateDe = (t) => (t ? dateSoiree(t) : null) ?? dateFichier;
+    const suivi = data.evenementsFile?.length ? "complet" : data.historiqueFile?.length ? "photos" : "aucun";
+    const touchees = new Set();
+
+    for (const c of data.chantees ?? []) {
+      const d = nuit(dateDe(c.demarreeA), session);
+      d.chantees.push(c);
+      etendre(d, c.demarreeA);
+      touchees.add(d);
+    }
+    for (const a of ajoutsEnFile(data)) {
+      const d = nuit(dateDe(a.a), session);
+      d._ajouts.push(a);
+      etendre(d, a.a);
+      touchees.add(d);
+    }
+    // La file et la chanson en cours appartiennent à la dernière nuit de ce fichier.
+    const derniere = [...touchees].sort((a, b) => a.date.localeCompare(b.date)).at(-1) ?? nuit(dateDe(data.majLe ?? data.debut), session);
+    derniere.fileActuelle = data.fileActuelle ?? [];
+    derniere.enCours = data.enCours ?? null;
+    if (!derniere.debut) derniere.debut = data.debut ?? null;
+    if (data.majLe && (!derniere.majLe || data.majLe > derniere.majLe)) derniere.majLe = data.majLe;
+    for (const d of [...touchees, derniere]) if (rangSuivi[suivi] > rangSuivi[d._suivi]) d._suivi = suivi;
+  }
+
+  for (const { data } of nuits.values()) {
+    data.chantees.sort((a, b) => (a.demarreeA ?? "").localeCompare(b.demarreeA ?? ""));
+    data._ajouts.sort((a, b) => (a.a ?? "").localeCompare(b.a ?? ""));
+  }
+  // Une nuit sans aucune chanson (capture lancée pour rien) n'est pas une soirée.
+  return [...nuits.values()]
+    .filter(({ data }) => data.chantees.length || data._ajouts.length || data.fileActuelle.length || data.enCours)
+    .sort((a, b) => a.id.localeCompare(b.id) || (a.data.majLe ?? "").localeCompare(b.data.majLe ?? ""));
+}
+
+export function construireBase(fichiers) {
+  const soirees = regrouperParSoiree(fichiers);
+  // La dernière capture (pour « maintenant ») = la soirée mise à jour le plus récemment.
+  const plusRecente = [...soirees].sort((a, b) => (a.data.majLe ?? "").localeCompare(b.data.majLe ?? "")).at(-1);
   const chansons = new Map(); // cle -> fiche
   function fiche(s) {
     const k = cle(s);
@@ -69,7 +144,7 @@ export function construireBase(soirees) {
   const resumes = [];
 
   for (const { id, data } of soirees) {
-    const date = data.date ?? id.slice(0, 10);
+    const date = data.date;
 
     const chantees = (data.chantees ?? []).map((s) => ({
       soiree: id,
@@ -93,7 +168,7 @@ export function construireBase(soirees) {
     // Chaque ajout en file est rapproché du passage qui l'a suivi (même entrée de file
     // si on la connaît, sinon même chanson lancée ensuite), pour savoir ce qu'il est devenu.
     const fileFin = new Set((data.fileActuelle ?? []).map((s) => s.itemId ?? cle(s)));
-    for (const s of ajoutsEnFile(data)) {
+    for (const s of data._ajouts) {
       const k = cle(s);
       const tAjout = s.a ? Date.parse(s.a) - TOLERANCE_MS : -Infinity;
       const p =
@@ -135,15 +210,15 @@ export function construireBase(soirees) {
       nbChansonsDifferentes: new Set(chantees.map((p) => p.chanson)).size,
       nbAjoutsEnFile: demandes.filter((d) => d.soiree === id).length,
       nbChanteurs: chanteursSoiree.size,
-      suiviFile: data.evenementsFile?.length ? "complet" : data.historiqueFile?.length ? "photos" : "aucun",
+      suiviFile: data._suivi,
     });
   }
 
   // ---------- Ce qui se passe « maintenant » (dernière capture) ----------
-  const derniere = soirees.at(-1)?.data;
+  const derniere = plusRecente?.data;
   const enCours = derniere?.enCours ?? null; // noté par probe.js depuis la v0.3
   const maintenant = {
-    soiree: soirees.at(-1)?.id ?? null,
+    soiree: plusRecente?.id ?? null,
     majLe: derniere?.majLe ?? null,
     enLecture: enCours
       ? { chanson: cle(enCours), titre: enCours.titre, artiste: enCours.artiste, chanteur: nom(enCours.chanteur), depuis: enCours.demarreeA ?? null }
