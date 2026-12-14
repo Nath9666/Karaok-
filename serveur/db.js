@@ -262,12 +262,18 @@ export function lireBase(db) {
   };
 }
 
-// Chansons à enrichir : jamais tentées, ou en erreur (on réessaie). « introuvable » n'est
-// retenté qu'avec l'option `tout`.
-export function chansonsAEnrichir(db, { tout = false } = {}) {
-  const filtre = tout ? "" : "WHERE e.chanson IS NULL OR e.statut = 'erreur'";
+// Chansons à enrichir, en vérifiant d'abord la base : celles qui ont déjà un résultat
+// ne sont pas redemandées. Ordre : en lecture, puis dans la file, puis les plus demandées.
+//   - par défaut : jamais tentées + celles en erreur (on réessaie) ;
+//   - nouvelles : seulement les jamais tentées (enrichissement automatique du serveur) ;
+//   - tout : aussi les « introuvables ».
+export function chansonsAEnrichir(db, { tout = false, nouvelles = false } = {}) {
+  const filtre = tout ? "" : nouvelles ? "WHERE e.chanson IS NULL" : "WHERE e.chanson IS NULL OR e.statut = 'erreur'";
   return db
-    .prepare(`SELECT c.id, c.titre, c.artiste FROM chansons c LEFT JOIN enrichissements e ON e.chanson = c.id ${filtre} ORDER BY c.rang`)
+    .prepare(
+      `SELECT c.id, c.titre, c.artiste FROM chansons c LEFT JOIN enrichissements e ON e.chanson = c.id ${filtre}
+       ORDER BY CASE c.statut WHEN 'en_lecture' THEN 0 WHEN 'en_file' THEN 1 ELSE 2 END, c.rang`,
+    )
     .all();
 }
 

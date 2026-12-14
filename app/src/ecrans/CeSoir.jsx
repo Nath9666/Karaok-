@@ -1,18 +1,45 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { classeParDepart } from "../mood.js";
 import { dateLongue, heure, passagesDe, pluriel, nomValide } from "../donnees.js";
 import { Bientot, Carte, LigneChanson, Pochette, Vide } from "../ui/composants.jsx";
 import { aller } from "../donnees.js";
 
 // Écran « session KaraFun Remote » : ce qui passe, la file, l'historique de la
-// soirée et les similaires. Aujourd'hui alimenté par la dernière capture de
-// probe.js ; demain par une connexion en direct via le backend.
-export default function CeSoir({ base }) {
+// soirée et les similaires. « Se connecter » demande au serveur de lancer la capture
+// (probe.js) ; pendant qu'elle tourne, l'écran se met à jour toutes les 10 secondes.
+export default function CeSoir({ base, recharger }) {
   const m = base.maintenant || { file: [] };
   const derniere = base.soirees[0];
   const [onglet, setOnglet] = useState(m.file.length ? "file" : "historique");
-  const code = derniere?.session || "";
-  const enDirect = false; // passera à true quand le backend relaiera la session
+  const capture = base.capture;
+  const enDirect = Boolean(capture?.enCours);
+  const [code, setCode] = useState(capture?.code || derniere?.session || "");
+  const [erreurCapture, setErreurCapture] = useState(null);
+  const avecServeur = base.source === "serveur";
+  const enrichissementEnCours = Boolean(base.enrichissement?.enCours);
+
+  // Mise à jour régulière pendant la capture ou l'enrichissement.
+  useEffect(() => {
+    if (!enDirect && !enrichissementEnCours) return;
+    const t = setInterval(() => recharger?.().catch(() => {}), 10_000);
+    return () => clearInterval(t);
+  }, [enDirect, enrichissementEnCours, recharger]);
+
+  async function basculerCapture() {
+    setErreurCapture(null);
+    try {
+      const r = await fetch(enDirect ? "/api/capture/arreter" : "/api/capture", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ code }),
+      });
+      const j = await r.json();
+      if (!r.ok) throw new Error(j.erreur || r.status);
+      await recharger?.();
+    } catch (e) {
+      setErreurCapture(e.message);
+    }
+  }
 
   const enLecture = m.enLecture ? base.parId.get(m.enLecture.chanson) || m.enLecture : null;
   const historique = useMemo(() => (derniere ? passagesDe(base, derniere.id).reverse() : []), [base, derniere]);
@@ -36,16 +63,32 @@ export default function CeSoir({ base }) {
           </div>
           <div className="champ-code">
             <label htmlFor="code">Code de session</label>
-            <input id="code" defaultValue={code} inputMode="numeric" maxLength={6} placeholder="079802" />
+            <input id="code" value={code} onChange={(e) => setCode(e.target.value.replace(/\D/g, ""))} disabled={enDirect} inputMode="numeric" maxLength={6} placeholder="079802" />
           </div>
-          <button className="btn btn-principal" disabled title="La connexion en direct depuis l'appli arrive avec le backend (étape 2)">
-            Se connecter
+          <button
+            className={`btn ${enDirect ? "" : "btn-principal"}`}
+            disabled={!avecServeur || (!enDirect && code.length < 4)}
+            title={avecServeur ? "" : "Lance le serveur : npm run dev à la racine du projet"}
+            onClick={basculerCapture}
+          >
+            {enDirect ? "Arrêter" : "Se connecter"}
           </button>
         </div>
         <p className="aide">
+          {enDirect && capture.journal?.length ? <>{capture.journal.at(-1)} · </> : null}
           {m.majLe ? <>Dernière capture le {dateLongue(m.majLe)} à {heure(m.majLe)}. </> : null}
-          En attendant la connexion directe <Bientot etape={2} />, lance <code>node probe.js {code || "<code>"}</code> dans <code>capture/</code> puis <code>node base.js</code>.
+          {enrichissementEnCours && <>Recherche du genre, du tempo et de l'énergie : {base.enrichissement.faites}/{base.enrichissement.total}… </>}
+          {avecServeur ? (
+            enDirect ? (
+              <>Les nouvelles chansons reçoivent leur genre, leur tempo et leur énergie automatiquement.</>
+            ) : (
+              <>Entre le code affiché dans KaraFun et connecte-toi : la soirée est enregistrée et chaque nouvelle chanson est enrichie automatiquement.</>
+            )
+          ) : (
+            <>Le serveur ne tourne pas : lance <code>npm run dev</code> à la racine du projet pour te connecter depuis ici.</>
+          )}
         </p>
+        {erreurCapture && <p className="erreur">{erreurCapture}</p>}
       </Carte>
 
       <Carte className={`scene ${enLecture ? "" : "scene-vide"}`}>

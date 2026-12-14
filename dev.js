@@ -1,5 +1,6 @@
 // npm run dev : lance le serveur (port 3001) ET l'appli (port 5173) dans la même fenêtre.
-// Ctrl+C arrête les deux.
+// npm run dev -- 079802 : lance aussi la capture de la soirée KaraFun 079802.
+// Ctrl+C arrête tout.
 import { spawn } from "node:child_process";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
@@ -27,7 +28,7 @@ const lancer = (nom, args, cwd = ".") => {
 };
 
 const enfants = [
-  lancer("serveur", ["--disable-warning=ExperimentalWarning", join("serveur", "serveur.js")]),
+  lancer("serveur", ["--disable-warning=ExperimentalWarning", join("serveur", "serveur.js"), ...process.argv.slice(2, 3)]),
   lancer("appli", [join("node_modules", "vite", "bin", "vite.js")], "app"),
 ];
 

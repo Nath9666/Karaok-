@@ -31,18 +31,31 @@ On peut l'arrêter avec `Ctrl+C` à tout moment : la fois suivante, il reprend l
 et ne refait que les nouvelles chansons. Recharge la page de l'appli pour voir le résultat.
 `npm run enrichir -- tout` réessaie aussi les chansons qui n'avaient pas été trouvées.
 
-### Après une soirée
-Quand `probe.js` enregistre une soirée dans `capture/soirees/`, le serveur la voit tout seul
-et met la base à jour. Lance ensuite `npm run enrichir` pour les nouvelles chansons.
+### Pendant une soirée : tout est automatique
+Avec `npm run dev` lancé, va sur l'écran **Ce soir**, entre le code de session KaraFun
+(ex. `079802`) et clique sur **Se connecter**. Tu peux aussi lancer directement
+`npm run dev -- 079802`.
+1. le serveur lance la capture (`capture/probe.js`), qui enregistre la soirée dans `capture/soirees/` ;
+2. à chaque changement, le serveur réimporte la base (le même calcul que `base.js`) ;
+3. chaque chanson **jamais vue** reçoit tout de suite son genre, son tempo et son énergie, en commençant
+   par celle en lecture puis la file. Le serveur vérifie d'abord la base : une chanson déjà enrichie
+   n'est jamais redemandée.
+
+L'écran se met à jour toutes les 10 secondes. **Arrêter** (ou `Ctrl+C`) arrête la capture sans rien perdre.
+Lancer `probe.js` à la main dans `capture/` marche toujours : le serveur voit aussi ces fichiers.
+
+Si internet coupe, les chansons concernées sont notées « en erreur » : `npm run enrichir` les réessaie.
+Pour couper l'enrichissement automatique : variable d'environnement `KARAOKE_ENRICHIR_AUTO=0`.
 
 ### Toutes les commandes
 | Commande | Ce qu'elle fait |
 |---|---|
 | `npm run installer` | installe l'appli (une seule fois, ou après une mise à jour) |
 | `npm run dev` | lance le serveur (port 3001) et l'appli (port 5173) |
+| `npm run dev -- 079802` | pareil, et lance la capture de la session KaraFun 079802 |
 | `npm run serveur` | lance seulement le serveur |
 | `npm run importer` | relit `capture/soirees/` et remplit la base (le serveur le fait aussi tout seul) |
-| `npm run enrichir` | cherche genre, tempo et énergie des chansons pas encore faites |
+| `npm run enrichir` | cherche genre, tempo et énergie des chansons pas encore faites ou en erreur (le serveur fait les nouvelles tout seul) |
 | `npm run exporter` | écrit `app/public/base.json` avec genre/tempo/énergie, pour utiliser l'appli sans serveur |
 | `npm test` | vérifie que le serveur fonctionne (sans internet) |
 
@@ -65,7 +78,8 @@ Petit serveur Node, sans dépendance, avec une base **SQLite** dans `serveur/kar
 - Tables : `soirees`, `chansons`, `passages` (chaque chanson chantée), `demandes` (chaque ajout en file),
   `chanteurs`, et `enrichissements` (genre, année, tempo, énergie, dansabilité, valence, ISRC).
 - API : `GET /api/base` (toute la base, même format que `base.json` + genre/tempo/énergie),
-  `GET /api/sante`, `POST /api/importer`, `GET|POST /api/enrichir`.
+  `GET /api/sante`, `POST /api/importer`, `GET|POST /api/enrichir`,
+  `GET /api/capture`, `POST /api/capture` (`{"code":"079802"}`), `POST /api/capture/arreter`.
 
 D'où viennent genre, tempo et énergie ? L'API Spotify qui donnait ces infos est fermée aux nouvelles
 applis depuis novembre 2024. On utilise donc deux services gratuits, sans compte ni clé :
@@ -88,7 +102,7 @@ Cinq écrans :
 - **Catalogue** : toutes les chansons, recherche, tri, filtres.
 - **Spotify** : une playlist par soirée (« Karaoké du 12/12 ») et une par mood.
 
-Ce qui n'est pas encore branché (connexion en direct, export Spotify) est affiché avec un badge
+Ce qui n'est pas encore branché (similaires KaraFun, export Spotify) est affiché avec un badge
 « Bientôt · étape N ».
 
 ## Prochaines étapes
