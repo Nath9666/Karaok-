@@ -9,6 +9,12 @@
 //   GET  /api/capture          → la capture KaraFun tourne-t-elle ? (code, journal)
 //   POST /api/capture          → { "code": "079802" } : lance la capture de la soirée (probe.js)
 //   POST /api/capture/arreter  → arrête la capture
+//   GET  /api/spotify          → connecté ? playlists déjà exportées, export en cours
+//   POST /api/spotify/reglages → { "clientId": "…" } : Client ID de ton appli Spotify
+//   POST /api/spotify/connexion → { url } : page Spotify où se connecter
+//   GET  /api/spotify/retour   → Spotify y renvoie après la connexion (adresse à déclarer chez Spotify)
+//   POST /api/spotify/deconnexion
+//   POST /api/spotify/exporter → { cle, nom, description, chansons: [id…] } : crée ou met à jour la playlist
 //
 // Ce qui se passe tout seul :
 //   1. probe.js (lancé par l'appli ou à la main) écrit la soirée dans capture/soirees/ ;
@@ -23,10 +29,12 @@ import { existsSync, mkdirSync, watch } from "node:fs";
 import { DOSSIER_SOIREES, chansonsAEnrichir, enregistrerEnrichissement, importerSoirees, lireBase, ouvrirDb } from "./db.js";
 import { enrichirTout } from "./enrichir.js";
 import { arreterCapture, demarrerCapture, etatCapture } from "./capture.js";
+import { creerSpotify } from "./spotify.js";
 
 const PORT = Number(process.env.PORT) || 3001;
 const AUTO = process.env.KARAOKE_ENRICHIR_AUTO !== "0"; // KARAOKE_ENRICHIR_AUTO=0 pour désactiver
 const db = ouvrirDb();
+const spotify = creerSpotify(db, { port: PORT });
 
 // ---------- Enrichissement (un seul à la fois) ----------
 let enrichissement = { enCours: false, total: 0, faites: 0, ok: 0, introuvables: 0, erreurs: 0, derniere: null, arret: null };
@@ -117,6 +125,10 @@ const serveur = createServer(async (req, res) => {
       res.writeHead(204, { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST", "Access-Control-Allow-Headers": "Content-Type" });
       return res.end();
     }
+    // Les routes Spotify agissent sur ton compte : seulement depuis l'appli (pas depuis un autre site).
+    const origine = req.headers.origin;
+    if (pathname.startsWith("/api/spotify") && req.method === "POST" && origine && !/^http:\/\/(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/.test(origine))
+      return repondre(res, 403, { erreur: "Origine refusée" });
     switch (route) {
       case "GET /api/sante": {
         const { resume } = lireBase(db);
@@ -141,6 +153,21 @@ const serveur = createServer(async (req, res) => {
       }
       case "POST /api/capture/arreter":
         return repondre(res, 200, arreterCapture());
+      case "GET /api/spotify":
+        return repondre(res, 200, spotify.etat());
+      case "POST /api/spotify/reglages":
+        return repondre(res, 200, spotify.configurer((await lireCorps(req)).clientId));
+      case "POST /api/spotify/connexion":
+        return repondre(res, 200, { url: spotify.urlConnexion((await lireCorps(req)).retour) });
+      case "GET /api/spotify/retour": {
+        const retour = await spotify.recevoirRetour(new URL(req.url, "http://localhost").searchParams);
+        res.writeHead(302, { Location: retour });
+        return res.end();
+      }
+      case "POST /api/spotify/deconnexion":
+        return repondre(res, 200, spotify.deconnecter());
+      case "POST /api/spotify/exporter":
+        return repondre(res, 202, spotify.lancerExport(await lireCorps(req)).etat);
       default:
         return repondre(res, 404, { erreur: `Route inconnue : ${route}` });
     }
