@@ -1,0 +1,3754 @@
+{
+  "session": "079802",
+  "date": "2026-12-20",
+  "debut": "2026-12-20T22:30:42.474Z",
+  "majLe": "2026-12-21T03:33:12.417Z",
+  "chantees": [
+    {
+      "songId": 12617,
+      "titre": "Bohemian Rhapsody",
+      "artiste": "Queen",
+      "chanteur": "The hills",
+      "queueItemId": "d17ffad4-9e23-402c-b911-afe129876591",
+      "demarreeA": "2026-12-20T22:31:13.080Z"
+    },
+    {
+      "songId": 12968,
+      "titre": "Magnolias For Ever",
+      "artiste": "Claude François",
+      "chanteur": "Michel",
+      "queueItemId": "87ebe1c3-2d4f-4956-b312-ba64d87e2e3f",
+      "demarreeA": "2026-12-20T22:33:12.734Z"
+    },
+    {
+      "songId": 35574,
+      "titre": "California Love",
+      "artiste": "2Pac & Dr. Dre & Roger Troutman",
+      "chanteur": "Lauren",
+      "queueItemId": "dda3065f-40de-4f60-9301-bb0b36207dfa",
+      "demarreeA": "2026-12-20T22:37:26.984Z"
+    },
+    {
+      "songId": 11335,
+      "titre": "Wonderwall",
+      "artiste": "Oasis",
+      "chanteur": "The hills",
+      "queueItemId": "958b4117-c870-4841-bbe4-179bd826b16b",
+      "demarreeA": "2026-12-20T22:42:14.911Z"
+    },
+    {
+      "songId": 51878,
+      "titre": "Starboy",
+      "artiste": "The Weeknd & Daft Punk",
+      "chanteur": "The hills",
+      "queueItemId": "90ceb740-9475-48aa-8318-6894cbef2918",
+      "demarreeA": "2026-12-20T22:46:31.123Z"
+    },
+    {
+      "songId": 14228,
+      "titre": "Careless Whisper",
+      "artiste": "George Michael (Wham!)",
+      "chanteur": "The hills",
+      "queueItemId": "5edf589c-1226-4af7-ade8-3294a2539b09",
+      "demarreeA": "2026-12-20T22:50:19.301Z"
+    },
+    {
+      "songId": 5459,
+      "titre": "Money, Money, Money",
+      "artiste": "ABBA",
+      "chanteur": "Michel",
+      "queueItemId": "7a536875-1963-401a-aab0-8b3d90107874",
+      "demarreeA": "2026-12-20T22:54:44.801Z"
+    },
+    {
+      "songId": 113306,
+      "titre": "Stop the Wedding!",
+      "artiste": "Ashe",
+      "chanteur": "Lauren",
+      "queueItemId": "280f068c-e0bc-406b-aa06-772e1de0a54a",
+      "demarreeA": "2026-12-20T22:57:51.959Z"
+    },
+    {
+      "songId": 38595,
+      "titre": "It's Beginning to Look a Lot Like Christmas",
+      "artiste": "Michael Bublé",
+      "chanteur": "The hills",
+      "queueItemId": "fbf1ae4a-1e2c-44aa-ac7f-9ae136d81a76",
+      "demarreeA": "2026-12-20T23:01:11.185Z"
+    },
+    {
+      "songId": 5483,
+      "titre": "The Winner Takes It All",
+      "artiste": "ABBA",
+      "chanteur": "The hills",
+      "queueItemId": "97d36641-df6f-4b75-be64-ee878b7e3342",
+      "demarreeA": "2026-12-20T23:04:38.444Z"
+    },
+    {
+      "songId": 69124,
+      "titre": "Sweet Dreams (Are Made of This)",
+      "artiste": "Eurythmics",
+      "chanteur": "Vasco",
+      "queueItemId": "880452e9-d420-43e6-abfd-eef7cbb9cf31",
+      "demarreeA": "2026-12-20T23:09:23.113Z"
+    },
+    {
+      "songId": 92139,
+      "titre": "ARE WE STILL FRIENDS?",
+      "artiste": "Tyler, The Creator",
+      "chanteur": "The hills",
+      "queueItemId": "972b7470-6bad-48b4-ac0d-d87f5a92782f",
+      "demarreeA": "2026-12-20T23:12:57.801Z"
+    },
+    {
+      "songId": 90207,
+      "titre": "WHERE IS MY HUSBAND!",
+      "artiste": "RAYE",
+      "chanteur": "Lauren",
+      "queueItemId": "6df2ae5a-25aa-43dc-9c93-5f1e18b9fcab",
+      "demarreeA": "2026-12-20T23:16:59.787Z"
+    },
+    {
+      "songId": 8164,
+      "titre": "Les démons de minuit",
+      "artiste": "Images",
+      "chanteur": "Michel",
+      "queueItemId": "d48b1d71-32ae-47f2-a7d0-fea648df5a5f",
+      "demarreeA": "2026-12-20T23:20:16.047Z"
+    },
+    {
+      "songId": 55748,
+      "titre": "Still D.R.E.",
+      "artiste": "Dr. Dre & Snoop Dogg",
+      "chanteur": "Eoxkie",
+      "queueItemId": "6aca60eb-bd4e-4d9f-a910-e826a1106c9c",
+      "demarreeA": "2026-12-20T23:23:44.380Z"
+    },
+    {
+      "songId": 7302,
+      "titre": "Mamma Mia",
+      "artiste": "ABBA",
+      "chanteur": null,
+      "queueItemId": "e1fbb035-c470-4589-869b-c8572aca1f5d",
+      "demarreeA": "2026-12-20T23:24:18.566Z"
+    },
+    {
+      "songId": 54110,
+      "titre": "1987",
+      "artiste": "Calogero",
+      "chanteur": "Michel",
+      "queueItemId": "1565ff09-dc8e-4ceb-bb20-c81963d52ff4",
+      "demarreeA": "2026-12-20T23:27:51.174Z"
+    },
+    {
+      "songId": 21688,
+      "titre": "Les yeux d'un animal",
+      "artiste": "Michel Sardou",
+      "chanteur": "Michel",
+      "queueItemId": "99342c89-10c7-4bfb-b7c4-5975cbd40e69",
+      "demarreeA": "2026-12-20T23:31:36.313Z"
+    },
+    {
+      "songId": 13609,
+      "titre": "Rasputin",
+      "artiste": "Boney M.",
+      "chanteur": null,
+      "queueItemId": "87bed6a1-c018-4cf9-8dcf-15e218e8dac1",
+      "demarreeA": "2026-12-20T23:34:59.376Z"
+    },
+    {
+      "songId": 21457,
+      "titre": "Partenaire Particulier",
+      "artiste": "Partenaire Particulier",
+      "chanteur": null,
+      "queueItemId": "774ba3be-8510-468d-bba2-5b758882020e",
+      "demarreeA": "2026-12-20T23:39:01.050Z"
+    },
+    {
+      "songId": 37671,
+      "titre": "Elle me dit",
+      "artiste": "Mika",
+      "chanteur": "Morvi",
+      "queueItemId": "6a34b8c4-142c-46cd-8280-8a4686d36363",
+      "demarreeA": "2026-12-20T23:42:28.244Z"
+    },
+    {
+      "songId": 6213,
+      "titre": "Bring Me to Life",
+      "artiste": "Evanescence & Paul McCoy",
+      "chanteur": "Suz",
+      "queueItemId": "b63e6be9-0c4d-4553-a2b1-a1567d0588cf",
+      "demarreeA": "2026-12-20T23:46:00.461Z"
+    },
+    {
+      "songId": 6020,
+      "titre": "Manhattan-Kaboul",
+      "artiste": "Renaud & Axelle Red",
+      "chanteur": "Suz",
+      "queueItemId": "fc5afd4d-d631-4781-8f64-bc4a3c425eb2",
+      "demarreeA": "2026-12-20T23:49:46.969Z"
+    },
+    {
+      "songId": 5099,
+      "titre": "Alexandrie Alexandra",
+      "artiste": "Claude François",
+      "chanteur": "Michel",
+      "queueItemId": "48df7f65-31eb-470b-a19c-7a36eea82bcb",
+      "demarreeA": "2026-12-20T23:53:44.116Z"
+    },
+    {
+      "songId": 47078,
+      "titre": "Color Gitano",
+      "artiste": "Kendji Girac",
+      "chanteur": "alice",
+      "queueItemId": "7da595c2-bbc3-421e-a83d-b10ab9ca1feb",
+      "demarreeA": "2026-12-20T23:58:06.293Z"
+    },
+    {
+      "songId": 82952,
+      "titre": "Elle a mal",
+      "artiste": "Ninho & Niska",
+      "chanteur": "Suz",
+      "queueItemId": "0ff016c1-0528-4f31-a0a5-0fa557bd5211",
+      "demarreeA": "2026-12-21T00:01:38.489Z"
+    },
+    {
+      "songId": 72358,
+      "titre": "Kalash",
+      "artiste": "Booba & Kaaris",
+      "chanteur": "Morvi",
+      "queueItemId": "0a45cc5c-85f6-417d-9ebc-bda07cc61dd9",
+      "demarreeA": "2026-12-21T00:04:27.325Z"
+    },
+    {
+      "songId": 12257,
+      "titre": "Don't Stop Me Now",
+      "artiste": "Queen",
+      "chanteur": "Lev",
+      "queueItemId": "d9b07f86-9fd8-46e1-b2bc-29dc95b63830",
+      "demarreeA": "2026-12-21T00:08:12.896Z"
+    },
+    {
+      "songId": 18431,
+      "titre": "Aerials",
+      "artiste": "System of a Down",
+      "chanteur": "Noam",
+      "queueItemId": "5fa10be1-f8c9-48e1-97d4-070f134f80df",
+      "demarreeA": "2026-12-21T00:11:53.054Z"
+    },
+    {
+      "songId": 25701,
+      "titre": "Bad Romance",
+      "artiste": "Lady Gaga",
+      "chanteur": "Suz",
+      "queueItemId": "28887512-7e24-4ca2-8528-602350c3a0da",
+      "demarreeA": "2026-12-21T00:15:31.542Z"
+    },
+    {
+      "songId": 14472,
+      "titre": "Mourir sur scène",
+      "artiste": "Dalida",
+      "chanteur": "Michel",
+      "queueItemId": "8a448e3a-c967-42fd-b8b1-b3ff71393df8",
+      "demarreeA": "2026-12-21T00:19:54.671Z"
+    },
+    {
+      "songId": 43945,
+      "titre": "Bella",
+      "artiste": "GIMS",
+      "chanteur": "Suz",
+      "queueItemId": "a36b4241-4476-4639-8207-f330bb819586",
+      "demarreeA": "2026-12-21T00:23:20.798Z"
+    },
+    {
+      "songId": 12205,
+      "titre": "L'aventurier",
+      "artiste": "Indochine",
+      "chanteur": "nasdas",
+      "queueItemId": "e6aabf61-5e82-4439-a937-f369eeca8d0a",
+      "demarreeA": "2026-12-21T00:27:08.011Z"
+    },
+    {
+      "songId": 10690,
+      "titre": "Moi... Lolita",
+      "artiste": "Alizée",
+      "chanteur": "Suz",
+      "queueItemId": "87560f36-e5ba-4c24-b51f-43a7663e184d",
+      "demarreeA": "2026-12-21T00:30:33.276Z"
+    },
+    {
+      "songId": 89350,
+      "titre": "Dolce Camara",
+      "artiste": "Booba & SDM",
+      "chanteur": "nasdas",
+      "queueItemId": "c73bfdb7-bc4f-446c-bb98-aa102ecc73ee",
+      "demarreeA": "2026-12-21T00:34:59.587Z"
+    },
+    {
+      "songId": 13063,
+      "titre": "Voulez-Vous",
+      "artiste": "ABBA",
+      "chanteur": "Michel",
+      "queueItemId": "a274efda-34c4-4a36-bb46-73b29cbb8bf9",
+      "demarreeA": "2026-12-21T00:37:47.396Z"
+    },
+    {
+      "songId": 72136,
+      "titre": "Hexagone",
+      "artiste": "Renaud",
+      "chanteur": "Nico",
+      "queueItemId": "03ff3b46-3569-4f6c-9020-7b5aa040322e",
+      "demarreeA": "2026-12-21T00:42:12.584Z"
+    },
+    {
+      "songId": 30443,
+      "titre": "California Gurls",
+      "artiste": "Katy Perry & Snoop Dogg",
+      "chanteur": "Okalex",
+      "queueItemId": "32e0bbd3-00f4-4c16-9c57-5a5be645f1f8",
+      "demarreeA": "2026-12-21T00:47:46.889Z"
+    },
+    {
+      "songId": 5921,
+      "titre": "I Will Survive",
+      "artiste": "Gloria Gaynor",
+      "chanteur": "Lev",
+      "queueItemId": "b587a491-956f-4724-9855-2ef576cdea0c",
+      "demarreeA": "2026-12-21T00:51:43.138Z"
+    },
+    {
+      "songId": 27935,
+      "titre": "Baby",
+      "artiste": "Justin Bieber & Ludacris",
+      "chanteur": null,
+      "queueItemId": "e6cbf9f2-55a1-4b89-898e-7de088988a0a",
+      "demarreeA": "2026-12-21T00:55:18.331Z"
+    },
+    {
+      "songId": 77939,
+      "titre": "Ma jolie",
+      "artiste": "Jul",
+      "chanteur": "Oxyde",
+      "queueItemId": "819f1598-0562-4663-8c3d-087d8ee00023",
+      "demarreeA": "2026-12-21T00:58:54.512Z"
+    },
+    {
+      "songId": 12073,
+      "titre": "Pour un flirt",
+      "artiste": "Michel Delpech",
+      "chanteur": "Michel",
+      "queueItemId": "4e48ed74-db33-4e00-958a-4201de5894ee",
+      "demarreeA": "2026-12-21T01:01:26.712Z"
+    },
+    {
+      "songId": 52474,
+      "titre": "Despacito",
+      "artiste": "Luis Fonsi & Daddy Yankee",
+      "chanteur": "nasdas",
+      "queueItemId": "cd51a49c-7ead-4193-9a90-cb0f165c048a",
+      "demarreeA": "2026-12-21T01:04:59.955Z"
+    },
+    {
+      "songId": 49333,
+      "titre": "Prince Ali (version française)",
+      "artiste": "Aladdin (film, 1992)",
+      "chanteur": "Jon & Pao",
+      "queueItemId": "5b206662-a649-4ace-aefd-c931cf1ab308",
+      "demarreeA": "2026-12-21T01:08:50.168Z"
+    },
+    {
+      "songId": 112807,
+      "titre": "Maladie",
+      "artiste": "Mauvais Djo",
+      "chanteur": "Rhorho",
+      "queueItemId": "52e2985b-e87f-46be-a833-ad825a69c29c",
+      "demarreeA": "2026-12-21T01:11:43.397Z"
+    },
+    {
+      "songId": 12258,
+      "titre": "Billie Jean",
+      "artiste": "Michael Jackson",
+      "chanteur": "nasdas",
+      "queueItemId": "cdfb3904-3fc7-401c-9102-2cd0af843db9",
+      "demarreeA": "2026-12-21T01:14:58.661Z"
+    },
+    {
+      "songId": 12515,
+      "titre": "La lettre",
+      "artiste": "Renan Luce",
+      "chanteur": null,
+      "queueItemId": "5c01beb2-fac2-4d79-839c-ed9f986099c1",
+      "demarreeA": "2026-12-21T01:19:49.922Z"
+    },
+    {
+      "songId": 23307,
+      "titre": "L'assasymphonie",
+      "artiste": "Mozart l'opéra rock",
+      "chanteur": "Suz",
+      "queueItemId": "f6921af0-d013-483b-92fa-1f6984ededcc",
+      "demarreeA": "2026-12-21T01:23:07.088Z"
+    },
+    {
+      "songId": 12543,
+      "titre": "Creep",
+      "artiste": "Radiohead",
+      "chanteur": "nasdas",
+      "queueItemId": "f0b59d58-bedf-40d1-8488-d4501e0cc2bd",
+      "demarreeA": "2026-12-21T01:26:54.302Z"
+    },
+    {
+      "songId": 8174,
+      "titre": "La java de Broadway",
+      "artiste": "Michel Sardou",
+      "chanteur": "Baptiste",
+      "queueItemId": "a764ad72-7e7c-421b-b396-9363810b3a3c",
+      "demarreeA": "2026-12-21T01:30:53.679Z"
+    },
+    {
+      "songId": 12293,
+      "titre": "Le chanteur",
+      "artiste": "Daniel Balavoine",
+      "chanteur": null,
+      "queueItemId": "bd750474-a4b9-4f85-89b7-d76f291b8d1e",
+      "demarreeA": "2026-12-21T01:35:12.632Z"
+    },
+    {
+      "songId": 71878,
+      "titre": "Zipette",
+      "artiste": "Ninho",
+      "chanteur": "Oxyde",
+      "queueItemId": "d3799ed7-9daf-4364-b862-929c8a5c2093",
+      "demarreeA": "2026-12-21T01:39:08.851Z"
+    },
+    {
+      "songId": 83383,
+      "titre": "Les oies sauvages",
+      "artiste": "Yann Muller",
+      "chanteur": null,
+      "queueItemId": "5578b665-3f37-4e5e-825d-ab6b561a9eab",
+      "demarreeA": "2026-12-21T01:42:10.347Z"
+    },
+    {
+      "songId": 28433,
+      "titre": "Alors on danse",
+      "artiste": "Stromae",
+      "chanteur": null,
+      "queueItemId": "2973c41c-2dd8-495d-9ede-4a6ddaed8432",
+      "demarreeA": "2026-12-21T01:44:41.596Z"
+    },
+    {
+      "songId": 21475,
+      "titre": "Poker Face",
+      "artiste": "Lady Gaga",
+      "chanteur": "Baptiste",
+      "queueItemId": "a063dd9d-95e4-481c-8fac-22a2e1fbfeea",
+      "demarreeA": "2026-12-21T01:48:05.154Z"
+    },
+    {
+      "songId": 35327,
+      "titre": "S&M",
+      "artiste": "Rihanna",
+      "chanteur": null,
+      "queueItemId": "35075887-db2b-45a5-ae03-502f2d5aded5",
+      "demarreeA": "2026-12-21T01:52:03.440Z"
+    },
+    {
+      "songId": 11902,
+      "titre": "Confessions nocturnes",
+      "artiste": "Diam's & Vitaa",
+      "chanteur": "Rhorho",
+      "queueItemId": "ec464f8c-006d-443f-a7b0-1aac8f56fcce",
+      "demarreeA": "2026-12-21T01:56:08.735Z"
+    },
+    {
+      "songId": 30111,
+      "titre": "Freed from Desire",
+      "artiste": "Gala",
+      "chanteur": null,
+      "queueItemId": "bb0ce34f-3f5f-4d97-8263-b53ac8e63d50",
+      "demarreeA": "2026-12-21T02:01:30.948Z"
+    },
+    {
+      "songId": 15115,
+      "titre": "Pump It",
+      "artiste": "Black Eyed Peas",
+      "chanteur": "Bastos",
+      "queueItemId": "d3dd4b47-71cb-4f95-9959-4ad6c4446832",
+      "demarreeA": "2026-12-21T02:04:59.587Z"
+    },
+    {
+      "songId": 12374,
+      "titre": "You're the One That I Want",
+      "artiste": "Grease (film)",
+      "chanteur": "Suz",
+      "queueItemId": "71e3e385-a1ce-44bc-9ba2-d0132b5bd2d9",
+      "demarreeA": "2026-12-21T02:08:34.688Z"
+    },
+    {
+      "songId": 13343,
+      "titre": "Laisse béton",
+      "artiste": "Renaud",
+      "chanteur": "Suz",
+      "queueItemId": "6cd59bd8-3002-4d59-89c5-a2ab55a16d57",
+      "demarreeA": "2026-12-21T02:11:39.990Z"
+    },
+    {
+      "songId": 21944,
+      "titre": "Last Night A DJ Saved My Life",
+      "artiste": "Indeep",
+      "chanteur": null,
+      "queueItemId": "f890ab6c-7605-4ee8-847f-348eaf3a3fb1",
+      "demarreeA": "2026-12-21T02:14:07.167Z"
+    },
+    {
+      "songId": 99602,
+      "titre": "Copine",
+      "artiste": "PLK",
+      "chanteur": "nasdas",
+      "queueItemId": "fc139b4c-851b-4cf1-ab6f-addc0674a2c9",
+      "demarreeA": "2026-12-21T02:17:41.761Z"
+    },
+    {
+      "songId": 70623,
+      "titre": "Macarena",
+      "artiste": "Damso",
+      "chanteur": "nasdas",
+      "queueItemId": "c611d2cc-2c95-44ba-a2a4-45f6cc903084",
+      "demarreeA": "2026-12-21T02:18:12.702Z"
+    },
+    {
+      "songId": 43192,
+      "titre": "I'm Picky",
+      "artiste": "Shaka Ponk",
+      "chanteur": null,
+      "queueItemId": "ba956261-5bb6-49cd-87d5-dfe0c56f197e",
+      "demarreeA": "2026-12-21T02:21:36.241Z"
+    },
+    {
+      "songId": 77053,
+      "titre": "Chasse à l'homme",
+      "artiste": "Niska",
+      "chanteur": "Soko",
+      "queueItemId": "86e9cf1f-c95b-43cd-8742-8ec19a1daa7d",
+      "demarreeA": "2026-12-21T02:25:30.386Z"
+    },
+    {
+      "songId": 55731,
+      "titre": "À nos souvenirs",
+      "artiste": "Trois Cafés Gourmands",
+      "chanteur": null,
+      "queueItemId": "96006cdc-e9fc-4ddb-b4bd-ab077d2ccb75",
+      "demarreeA": "2026-12-21T02:28:00.712Z"
+    },
+    {
+      "songId": 11658,
+      "titre": "L'envie",
+      "artiste": "Johnny Hallyday",
+      "chanteur": "Cami",
+      "queueItemId": "9d99c72f-f510-4ed3-8c45-1f0428b0f873",
+      "demarreeA": "2026-12-21T02:31:15.863Z"
+    },
+    {
+      "songId": 21147,
+      "titre": "Ex-Factor",
+      "artiste": "Lauryn Hill",
+      "chanteur": "Soko",
+      "queueItemId": "98ba83d3-9b3b-4432-8026-a11437a26862",
+      "demarreeA": "2026-12-21T02:35:11.223Z"
+    },
+    {
+      "songId": 24209,
+      "titre": "Hotel Room Service",
+      "artiste": "Pitbull & Nicole Scherzinger",
+      "chanteur": "SasaleS",
+      "queueItemId": "00f6f27a-0815-469a-b152-abe48b6f2375",
+      "demarreeA": "2026-12-21T02:40:38.467Z"
+    },
+    {
+      "songId": 12425,
+      "titre": "I'm Outta Love",
+      "artiste": "Anastacia",
+      "chanteur": "Soko",
+      "queueItemId": "a58e211c-4ee8-4f46-aa2f-96c76bc17d32",
+      "demarreeA": "2026-12-21T02:44:25.045Z"
+    },
+    {
+      "songId": 56311,
+      "titre": "Djadja",
+      "artiste": "Aya Nakamura",
+      "chanteur": "Soko",
+      "queueItemId": "d852981f-ff1f-4d93-b8e6-83869502a035",
+      "demarreeA": "2026-12-21T02:48:31.227Z"
+    },
+    {
+      "songId": 6799,
+      "titre": "Ain't No Mountain High Enough",
+      "artiste": "Marvin Gaye & Tammi Terrell",
+      "chanteur": "Soko",
+      "queueItemId": "d708710a-5f43-44b5-9253-89a7912e4fdc",
+      "demarreeA": "2026-12-21T02:51:20.537Z"
+    },
+    {
+      "songId": 37652,
+      "titre": "French Cancan (Monsieur Sainte Nitouche)",
+      "artiste": "Inna Modja",
+      "chanteur": null,
+      "queueItemId": "f5b0bacf-d9a9-4fc8-b101-be63b27051c5",
+      "demarreeA": "2026-12-21T02:53:49.771Z"
+    },
+    {
+      "songId": 47078,
+      "titre": "Color Gitano",
+      "artiste": "Kendji Girac",
+      "chanteur": "alice",
+      "queueItemId": "010fafaa-3bef-469e-b630-a0ffae1b4d5b",
+      "demarreeA": "2026-12-21T02:57:19.967Z"
+    },
+    {
+      "songId": 23770,
+      "titre": "Méditerranéenne",
+      "artiste": "Hervé Vilard",
+      "chanteur": "Loixxx",
+      "queueItemId": "ddf29293-9fc5-4696-9bce-0922d6d2350d",
+      "demarreeA": "2026-12-21T03:00:48.285Z"
+    },
+    {
+      "songId": 7869,
+      "titre": "Belle",
+      "artiste": "Notre-Dame de Paris",
+      "chanteur": null,
+      "queueItemId": "713d674c-f9f1-4b7e-9ef8-a729a8e41cf1",
+      "demarreeA": "2026-12-21T03:05:05.429Z"
+    },
+    {
+      "songId": 16134,
+      "titre": "Hip to Be Square",
+      "artiste": "Huey Lewis & The News",
+      "chanteur": null,
+      "queueItemId": "b7fc9c8e-157b-416c-9ed8-a9c085d027ec",
+      "demarreeA": "2026-12-21T03:09:42.619Z"
+    },
+    {
+      "songId": 49333,
+      "titre": "Prince Ali (version française)",
+      "artiste": "Aladdin (film, 1992)",
+      "chanteur": "Jon",
+      "queueItemId": "a63ae43d-e5ed-4a3b-8b25-4c5b68119d5f",
+      "demarreeA": "2026-12-21T03:13:23.776Z"
+    },
+    {
+      "songId": 85513,
+      "titre": "Gas Gas Gas",
+      "artiste": "Initial D (Manuel)",
+      "chanteur": "Jon",
+      "queueItemId": "2c952fc4-259d-4caa-947a-01b6027dbbb1",
+      "demarreeA": "2026-12-21T03:16:16.912Z"
+    },
+    {
+      "songId": 5796,
+      "titre": "Toxic",
+      "artiste": "Britney Spears",
+      "chanteur": "Jon",
+      "queueItemId": "12049c9d-c6b3-48f9-a004-8e3adfda2b1e",
+      "demarreeA": "2026-12-21T03:20:50.142Z"
+    },
+    {
+      "songId": 70192,
+      "titre": "Partyman",
+      "artiste": "Prince",
+      "chanteur": "Jon",
+      "queueItemId": "558cef8d-c649-46dd-8a67-8023c9b7401d",
+      "demarreeA": "2026-12-21T03:23:24.070Z"
+    },
+    {
+      "songId": 87724,
+      "titre": "Love Me Not",
+      "artiste": "Ravyn Lenae",
+      "chanteur": "Jon",
+      "queueItemId": "ac17d38c-fde0-49c3-b261-e15a3d6b3f70",
+      "demarreeA": "2026-12-21T03:26:28.203Z"
+    },
+    {
+      "songId": 70192,
+      "titre": "Partyman",
+      "artiste": "Prince",
+      "chanteur": "Jon",
+      "queueItemId": "a04d9f37-3505-45b6-90d0-21f8801fb482",
+      "demarreeA": "2026-12-21T03:29:59.303Z"
+    }
+  ],
+  "enCours": null,
+  "fileActuelle": [],
+  "evenementsFile": [
+    {
+      "a": "2026-12-20T22:31:13.083Z",
+      "ajouts": [
+        {
+          "itemId": "d17ffad4-9e23-402c-b911-afe129876591",
+          "songId": 12617,
+          "titre": "Bohemian Rhapsody",
+          "artiste": "Queen",
+          "chanteur": "The hills"
+        },
+        {
+          "itemId": "87ebe1c3-2d4f-4956-b312-ba64d87e2e3f",
+          "songId": 12968,
+          "titre": "Magnolias For Ever",
+          "artiste": "Claude François",
+          "chanteur": "Michel"
+        },
+        {
+          "itemId": "dda3065f-40de-4f60-9301-bb0b36207dfa",
+          "songId": 35574,
+          "titre": "California Love",
+          "artiste": "2Pac & Dr. Dre & Roger Troutman",
+          "chanteur": "Lauren"
+        },
+        {
+          "itemId": "90ceb740-9475-48aa-8318-6894cbef2918",
+          "songId": 51878,
+          "titre": "Starboy",
+          "artiste": "The Weeknd & Daft Punk",
+          "chanteur": "The hills"
+        },
+        {
+          "itemId": "958b4117-c870-4841-bbe4-179bd826b16b",
+          "songId": 11335,
+          "titre": "Wonderwall",
+          "artiste": "Oasis",
+          "chanteur": "The hills"
+        },
+        {
+          "itemId": "5edf589c-1226-4af7-ade8-3294a2539b09",
+          "songId": 14228,
+          "titre": "Careless Whisper",
+          "artiste": "George Michael (Wham!)",
+          "chanteur": "The hills"
+        },
+        {
+          "itemId": "68c261ed-128f-478d-beff-7dd420e46d6a",
+          "songId": 5999,
+          "titre": "Salut les amoureux (On s'est aimé comme on se quitte)",
+          "artiste": "Joe Dassin",
+          "chanteur": "Big Sur"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T22:33:12.738Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "d17ffad4-9e23-402c-b911-afe129876591",
+          "songId": 12617,
+          "titre": "Bohemian Rhapsody",
+          "artiste": "Queen",
+          "chanteur": "The hills"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T22:37:26.989Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "87ebe1c3-2d4f-4956-b312-ba64d87e2e3f",
+          "songId": 12968,
+          "titre": "Magnolias For Ever",
+          "artiste": "Claude François",
+          "chanteur": "Michel"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T22:42:14.915Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "dda3065f-40de-4f60-9301-bb0b36207dfa",
+          "songId": 35574,
+          "titre": "California Love",
+          "artiste": "2Pac & Dr. Dre & Roger Troutman",
+          "chanteur": "Lauren"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T22:46:31.128Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "958b4117-c870-4841-bbe4-179bd826b16b",
+          "songId": 11335,
+          "titre": "Wonderwall",
+          "artiste": "Oasis",
+          "chanteur": "The hills"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T22:50:19.304Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "90ceb740-9475-48aa-8318-6894cbef2918",
+          "songId": 51878,
+          "titre": "Starboy",
+          "artiste": "The Weeknd & Daft Punk",
+          "chanteur": "The hills"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T22:50:35.770Z",
+      "ajouts": [
+        {
+          "itemId": "7a536875-1963-401a-aab0-8b3d90107874",
+          "songId": 5459,
+          "titre": "Money, Money, Money",
+          "artiste": "ABBA",
+          "chanteur": "Michel"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T22:51:52.220Z",
+      "ajouts": [
+        {
+          "itemId": "280f068c-e0bc-406b-aa06-772e1de0a54a",
+          "songId": 113306,
+          "titre": "Stop the Wedding!",
+          "artiste": "Ashe",
+          "chanteur": "Lauren"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T22:54:44.806Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "5edf589c-1226-4af7-ade8-3294a2539b09",
+          "songId": 14228,
+          "titre": "Careless Whisper",
+          "artiste": "George Michael (Wham!)",
+          "chanteur": "The hills"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T22:55:18.502Z",
+      "ajouts": [
+        {
+          "itemId": "fbf1ae4a-1e2c-44aa-ac7f-9ae136d81a76",
+          "songId": 38595,
+          "titre": "It's Beginning to Look a Lot Like Christmas",
+          "artiste": "Michael Bublé",
+          "chanteur": "The hills"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T22:55:52.955Z",
+      "ajouts": [
+        {
+          "itemId": "97d36641-df6f-4b75-be64-ee878b7e3342",
+          "songId": 5483,
+          "titre": "The Winner Takes It All",
+          "artiste": "ABBA",
+          "chanteur": "The hills"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T22:57:22.066Z",
+      "ajouts": [
+        {
+          "itemId": "972b7470-6bad-48b4-ac0d-d87f5a92782f",
+          "songId": 92139,
+          "titre": "ARE WE STILL FRIENDS?",
+          "artiste": "Tyler, The Creator",
+          "chanteur": "The hills"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T22:57:51.963Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "7a536875-1963-401a-aab0-8b3d90107874",
+          "songId": 5459,
+          "titre": "Money, Money, Money",
+          "artiste": "ABBA",
+          "chanteur": "Michel"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:01:11.189Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "280f068c-e0bc-406b-aa06-772e1de0a54a",
+          "songId": 113306,
+          "titre": "Stop the Wedding!",
+          "artiste": "Ashe",
+          "chanteur": "Lauren"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:04:38.448Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "fbf1ae4a-1e2c-44aa-ac7f-9ae136d81a76",
+          "songId": 38595,
+          "titre": "It's Beginning to Look a Lot Like Christmas",
+          "artiste": "Michael Bublé",
+          "chanteur": "The hills"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:05:04.279Z",
+      "ajouts": [
+        {
+          "itemId": "880452e9-d420-43e6-abfd-eef7cbb9cf31",
+          "songId": 69124,
+          "titre": "Sweet Dreams (Are Made of This)",
+          "artiste": "Eurythmics",
+          "chanteur": "Vasco"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:06:19.541Z",
+      "ajouts": [
+        {
+          "itemId": "6df2ae5a-25aa-43dc-9c93-5f1e18b9fcab",
+          "songId": 90207,
+          "titre": "WHERE IS MY HUSBAND!",
+          "artiste": "RAYE",
+          "chanteur": "Lauren"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:09:23.121Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "97d36641-df6f-4b75-be64-ee878b7e3342",
+          "songId": 5483,
+          "titre": "The Winner Takes It All",
+          "artiste": "ABBA",
+          "chanteur": "The hills"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:10:04.579Z",
+      "ajouts": [
+        {
+          "itemId": "d48b1d71-32ae-47f2-a7d0-fea648df5a5f",
+          "songId": 8164,
+          "titre": "Les démons de minuit",
+          "artiste": "Images",
+          "chanteur": "Michel"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:10:54.423Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "68c261ed-128f-478d-beff-7dd420e46d6a",
+          "songId": 5999,
+          "titre": "Salut les amoureux (On s'est aimé comme on se quitte)",
+          "artiste": "Joe Dassin",
+          "chanteur": "Big Sur"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:12:57.805Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "880452e9-d420-43e6-abfd-eef7cbb9cf31",
+          "songId": 69124,
+          "titre": "Sweet Dreams (Are Made of This)",
+          "artiste": "Eurythmics",
+          "chanteur": "Vasco"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:14:19.296Z",
+      "ajouts": [
+        {
+          "itemId": "6aca60eb-bd4e-4d9f-a910-e826a1106c9c",
+          "songId": 55748,
+          "titre": "Still D.R.E.",
+          "artiste": "Dr. Dre & Snoop Dogg",
+          "chanteur": "Eoxkie"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:16:59.792Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "972b7470-6bad-48b4-ac0d-d87f5a92782f",
+          "songId": 92139,
+          "titre": "ARE WE STILL FRIENDS?",
+          "artiste": "Tyler, The Creator",
+          "chanteur": "The hills"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:20:09.619Z",
+      "ajouts": [
+        {
+          "itemId": "99342c89-10c7-4bfb-b7c4-5975cbd40e69",
+          "songId": 21688,
+          "titre": "Les yeux d'un animal",
+          "artiste": "Michel Sardou",
+          "chanteur": "Michel"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:20:16.050Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "6df2ae5a-25aa-43dc-9c93-5f1e18b9fcab",
+          "songId": 90207,
+          "titre": "WHERE IS MY HUSBAND!",
+          "artiste": "RAYE",
+          "chanteur": "Lauren"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:23:44.388Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "d48b1d71-32ae-47f2-a7d0-fea648df5a5f",
+          "songId": 8164,
+          "titre": "Les démons de minuit",
+          "artiste": "Images",
+          "chanteur": "Michel"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:24:09.452Z",
+      "ajouts": [
+        {
+          "itemId": "8a01d531-b2b7-41e6-8cd8-0644f8093a21",
+          "songId": 20788,
+          "titre": "Hot n Cold",
+          "artiste": "Katy Perry (American Pie)",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:24:14.302Z",
+      "ajouts": [
+        {
+          "itemId": "e1fbb035-c470-4589-869b-c8572aca1f5d",
+          "songId": 7302,
+          "titre": "Mamma Mia",
+          "artiste": "ABBA",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:24:18.572Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "6aca60eb-bd4e-4d9f-a910-e826a1106c9c",
+          "songId": 55748,
+          "titre": "Still D.R.E.",
+          "artiste": "Dr. Dre & Snoop Dogg",
+          "chanteur": "Eoxkie"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:25:48.493Z",
+      "ajouts": [
+        {
+          "itemId": "1565ff09-dc8e-4ceb-bb20-c81963d52ff4",
+          "songId": 54110,
+          "titre": "1987",
+          "artiste": "Calogero",
+          "chanteur": "Michel"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:26:21.465Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "8a01d531-b2b7-41e6-8cd8-0644f8093a21",
+          "songId": 20788,
+          "titre": "Hot n Cold",
+          "artiste": "Katy Perry (American Pie)",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:27:51.178Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "e1fbb035-c470-4589-869b-c8572aca1f5d",
+          "songId": 7302,
+          "titre": "Mamma Mia",
+          "artiste": "ABBA",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:31:36.316Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "1565ff09-dc8e-4ceb-bb20-c81963d52ff4",
+          "songId": 54110,
+          "titre": "1987",
+          "artiste": "Calogero",
+          "chanteur": "Michel"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:32:28.074Z",
+      "ajouts": [
+        {
+          "itemId": "87bed6a1-c018-4cf9-8dcf-15e218e8dac1",
+          "songId": 13609,
+          "titre": "Rasputin",
+          "artiste": "Boney M.",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:32:30.419Z",
+      "ajouts": [
+        {
+          "itemId": "605f220c-41fb-420c-b6d2-da805f964df1",
+          "songId": 12689,
+          "titre": "Beat It",
+          "artiste": "Michael Jackson",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:32:35.547Z",
+      "ajouts": [
+        {
+          "itemId": "774ba3be-8510-468d-bba2-5b758882020e",
+          "songId": 21457,
+          "titre": "Partenaire Particulier",
+          "artiste": "Partenaire Particulier",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:32:44.293Z",
+      "ajouts": [
+        {
+          "itemId": "7da595c2-bbc3-421e-a83d-b10ab9ca1feb",
+          "songId": 47078,
+          "titre": "Color Gitano",
+          "artiste": "Kendji Girac",
+          "chanteur": "alice"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:34:03.916Z",
+      "ajouts": [
+        {
+          "itemId": "6a34b8c4-142c-46cd-8280-8a4686d36363",
+          "songId": 37671,
+          "titre": "Elle me dit",
+          "artiste": "Mika",
+          "chanteur": "Morvi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:34:59.380Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "99342c89-10c7-4bfb-b7c4-5975cbd40e69",
+          "songId": 21688,
+          "titre": "Les yeux d'un animal",
+          "artiste": "Michel Sardou",
+          "chanteur": "Michel"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:36:44.911Z",
+      "ajouts": [
+        {
+          "itemId": "b63e6be9-0c4d-4553-a2b1-a1567d0588cf",
+          "songId": 6213,
+          "titre": "Bring Me to Life",
+          "artiste": "Evanescence & Paul McCoy",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:37:47.626Z",
+      "ajouts": [
+        {
+          "itemId": "fc5afd4d-d631-4781-8f64-bc4a3c425eb2",
+          "songId": 6020,
+          "titre": "Manhattan-Kaboul",
+          "artiste": "Renaud & Axelle Red",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:39:01.054Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "87bed6a1-c018-4cf9-8dcf-15e218e8dac1",
+          "songId": 13609,
+          "titre": "Rasputin",
+          "artiste": "Boney M.",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:40:16.035Z",
+      "ajouts": [
+        {
+          "itemId": "48df7f65-31eb-470b-a19c-7a36eea82bcb",
+          "songId": 5099,
+          "titre": "Alexandrie Alexandra",
+          "artiste": "Claude François",
+          "chanteur": "Michel"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:42:28.251Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "774ba3be-8510-468d-bba2-5b758882020e",
+          "songId": 21457,
+          "titre": "Partenaire Particulier",
+          "artiste": "Partenaire Particulier",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:42:32.324Z",
+      "ajouts": [
+        {
+          "itemId": "0ff016c1-0528-4f31-a0a5-0fa557bd5211",
+          "songId": 82952,
+          "titre": "Elle a mal",
+          "artiste": "Ninho & Niska",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:46:00.468Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "6a34b8c4-142c-46cd-8280-8a4686d36363",
+          "songId": 37671,
+          "titre": "Elle me dit",
+          "artiste": "Mika",
+          "chanteur": "Morvi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:47:41.738Z",
+      "ajouts": [
+        {
+          "itemId": "0a45cc5c-85f6-417d-9ebc-bda07cc61dd9",
+          "songId": 72358,
+          "titre": "Kalash",
+          "artiste": "Booba & Kaaris",
+          "chanteur": "Morvi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:47:45.747Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "605f220c-41fb-420c-b6d2-da805f964df1",
+          "songId": 12689,
+          "titre": "Beat It",
+          "artiste": "Michael Jackson",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:49:46.976Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "b63e6be9-0c4d-4553-a2b1-a1567d0588cf",
+          "songId": 6213,
+          "titre": "Bring Me to Life",
+          "artiste": "Evanescence & Paul McCoy",
+          "chanteur": "Suz"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:50:33.263Z",
+      "ajouts": [
+        {
+          "itemId": "d9b07f86-9fd8-46e1-b2bc-29dc95b63830",
+          "songId": 12257,
+          "titre": "Don't Stop Me Now",
+          "artiste": "Queen",
+          "chanteur": "Lev"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:53:44.121Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "fc5afd4d-d631-4781-8f64-bc4a3c425eb2",
+          "songId": 6020,
+          "titre": "Manhattan-Kaboul",
+          "artiste": "Renaud & Axelle Red",
+          "chanteur": "Suz"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-20T23:53:52.315Z",
+      "ajouts": [
+        {
+          "itemId": "f81922d9-085b-403f-bcdd-69caab7ac2fe",
+          "songId": 79829,
+          "titre": "RR 9.1",
+          "artiste": "Koba LaD & Niska",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:55:24.703Z",
+      "ajouts": [
+        {
+          "itemId": "5fa10be1-f8c9-48e1-97d4-070f134f80df",
+          "songId": 18431,
+          "titre": "Aerials",
+          "artiste": "System of a Down",
+          "chanteur": "Noam"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:56:38.802Z",
+      "ajouts": [
+        {
+          "itemId": "28887512-7e24-4ca2-8528-602350c3a0da",
+          "songId": 25701,
+          "titre": "Bad Romance",
+          "artiste": "Lady Gaga",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-20T23:58:06.303Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "48df7f65-31eb-470b-a19c-7a36eea82bcb",
+          "songId": 5099,
+          "titre": "Alexandrie Alexandra",
+          "artiste": "Claude François",
+          "chanteur": "Michel"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:00:37.491Z",
+      "ajouts": [
+        {
+          "itemId": "c5e0c17e-7e57-422e-a167-1ae8a38b459a",
+          "songId": 47574,
+          "titre": "Elle m'a aimé",
+          "artiste": "Kendji Girac",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:00:43.887Z",
+      "ajouts": [
+        {
+          "itemId": "d6c02d7f-0a73-47ac-913d-571ca972048b",
+          "songId": 79829,
+          "titre": "RR 9.1",
+          "artiste": "Koba LaD & Niska",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:01:30.957Z",
+      "ajouts": [
+        {
+          "itemId": "8a448e3a-c967-42fd-b8b1-b3ff71393df8",
+          "songId": 14472,
+          "titre": "Mourir sur scène",
+          "artiste": "Dalida",
+          "chanteur": "Michel"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:01:38.496Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "7da595c2-bbc3-421e-a83d-b10ab9ca1feb",
+          "songId": 47078,
+          "titre": "Color Gitano",
+          "artiste": "Kendji Girac",
+          "chanteur": "alice"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:02:26.030Z",
+      "ajouts": [
+        {
+          "itemId": "c73bfdb7-bc4f-446c-bb98-aa102ecc73ee",
+          "songId": 89350,
+          "titre": "Dolce Camara",
+          "artiste": "Booba & SDM",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:03:20.245Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "d6c02d7f-0a73-47ac-913d-571ca972048b",
+          "songId": 79829,
+          "titre": "RR 9.1",
+          "artiste": "Koba LaD & Niska",
+          "chanteur": "Suz"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:04:27.329Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "0ff016c1-0528-4f31-a0a5-0fa557bd5211",
+          "songId": 82952,
+          "titre": "Elle a mal",
+          "artiste": "Ninho & Niska",
+          "chanteur": "Suz"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:07:00.535Z",
+      "ajouts": [
+        {
+          "itemId": "71e3e385-a1ce-44bc-9ba2-d0132b5bd2d9",
+          "songId": 12374,
+          "titre": "You're the One That I Want",
+          "artiste": "Grease (film)",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:07:02.923Z",
+      "ajouts": [
+        {
+          "itemId": "044721e2-0aa1-4bb4-869e-a762f367af3b",
+          "songId": 14059,
+          "titre": "Hopelessly Devoted to You",
+          "artiste": "Grease (film)",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:08:12.905Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "0a45cc5c-85f6-417d-9ebc-bda07cc61dd9",
+          "songId": 72358,
+          "titre": "Kalash",
+          "artiste": "Booba & Kaaris",
+          "chanteur": "Morvi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:08:15.235Z",
+      "ajouts": [
+        {
+          "itemId": "ff815582-5128-4142-b91c-618f939b0175",
+          "songId": 77053,
+          "titre": "Chasse à l'homme",
+          "artiste": "Niska",
+          "chanteur": "Morvi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:09:57.386Z",
+      "ajouts": [
+        {
+          "itemId": "e6aabf61-5e82-4439-a937-f369eeca8d0a",
+          "songId": 12205,
+          "titre": "L'aventurier",
+          "artiste": "Indochine",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:11:53.060Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "d9b07f86-9fd8-46e1-b2bc-29dc95b63830",
+          "songId": 12257,
+          "titre": "Don't Stop Me Now",
+          "artiste": "Queen",
+          "chanteur": "Lev"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:12:20.843Z",
+      "ajouts": [
+        {
+          "itemId": "a36b4241-4476-4639-8207-f330bb819586",
+          "songId": 43945,
+          "titre": "Bella",
+          "artiste": "GIMS",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:12:38.550Z",
+      "ajouts": [
+        {
+          "itemId": "81b9019e-4c63-4533-83bc-09b2c36e10d9",
+          "songId": 73093,
+          "titre": "Faith",
+          "artiste": "Limp Bizkit",
+          "chanteur": "Lev"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:12:39.562Z",
+      "ajouts": [
+        {
+          "itemId": "87560f36-e5ba-4c24-b51f-43a7663e184d",
+          "songId": 10690,
+          "titre": "Moi... Lolita",
+          "artiste": "Alizée",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:12:49.878Z",
+      "ajouts": [
+        {
+          "itemId": "3d01da24-53b4-4415-b059-7e4b1658ab9d",
+          "songId": 27257,
+          "titre": "Nookie",
+          "artiste": "Limp Bizkit",
+          "chanteur": "Lev"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:13:17.059Z",
+      "ajouts": [
+        {
+          "itemId": "d07c9166-c356-46a2-884a-8063e6edc213",
+          "songId": 49924,
+          "titre": "Lush Life",
+          "artiste": "Zara Larsson",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:13:22.133Z",
+      "ajouts": [
+        {
+          "itemId": "725b9811-ff40-4be2-bf2b-642b68e370ae",
+          "songId": 12416,
+          "titre": "Highway to Hell",
+          "artiste": "AC / DC",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:13:51.389Z",
+      "ajouts": [
+        {
+          "itemId": "778c71fe-b7b3-41b8-9096-6a7b15c2a6a4",
+          "songId": 19192,
+          "titre": "99 Luftballons",
+          "artiste": "Nena",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:15:31.548Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "5fa10be1-f8c9-48e1-97d4-070f134f80df",
+          "songId": 18431,
+          "titre": "Aerials",
+          "artiste": "System of a Down",
+          "chanteur": "Noam"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:16:15.897Z",
+      "ajouts": [
+        {
+          "itemId": "03ff3b46-3569-4f6c-9020-7b5aa040322e",
+          "songId": 72136,
+          "titre": "Hexagone",
+          "artiste": "Renaud",
+          "chanteur": "Nico"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:16:16.843Z",
+      "ajouts": [
+        {
+          "itemId": "a274efda-34c4-4a36-bb46-73b29cbb8bf9",
+          "songId": 13063,
+          "titre": "Voulez-Vous",
+          "artiste": "ABBA",
+          "chanteur": "Michel"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:19:51.324Z",
+      "ajouts": [
+        {
+          "itemId": "6fa3be00-930e-4e78-804d-100461eb7a2e",
+          "songId": 30170,
+          "titre": "Vois sur ton chemin",
+          "artiste": "Les Choristes",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:19:54.677Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "28887512-7e24-4ca2-8528-602350c3a0da",
+          "songId": 25701,
+          "titre": "Bad Romance",
+          "artiste": "Lady Gaga",
+          "chanteur": "Suz"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:22:50.886Z",
+      "ajouts": [
+        {
+          "itemId": "41204265-b11c-4c22-be88-ab65b034a4e0",
+          "songId": 34287,
+          "titre": "La banane",
+          "artiste": "Philippe Katerine",
+          "chanteur": "Lev"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:23:00.129Z",
+      "ajouts": [
+        {
+          "itemId": "b587a491-956f-4724-9855-2ef576cdea0c",
+          "songId": 5921,
+          "titre": "I Will Survive",
+          "artiste": "Gloria Gaynor",
+          "chanteur": "Lev"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:23:08.775Z",
+      "ajouts": [
+        {
+          "itemId": "52d4c3ec-216b-4522-8049-099fcb71035d",
+          "songId": 54110,
+          "titre": "1987",
+          "artiste": "Calogero",
+          "chanteur": "Morvi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:23:20.805Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "8a448e3a-c967-42fd-b8b1-b3ff71393df8",
+          "songId": 14472,
+          "titre": "Mourir sur scène",
+          "artiste": "Dalida",
+          "chanteur": "Michel"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:26:33.390Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "52d4c3ec-216b-4522-8049-099fcb71035d",
+          "songId": 54110,
+          "titre": "1987",
+          "artiste": "Calogero",
+          "chanteur": "Morvi"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:27:08.016Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "a36b4241-4476-4639-8207-f330bb819586",
+          "songId": 43945,
+          "titre": "Bella",
+          "artiste": "GIMS",
+          "chanteur": "Suz"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:30:33.283Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "e6aabf61-5e82-4439-a937-f369eeca8d0a",
+          "songId": 12205,
+          "titre": "L'aventurier",
+          "artiste": "Indochine",
+          "chanteur": "nasdas"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:31:06.144Z",
+      "ajouts": [
+        {
+          "itemId": "392d1d85-82ba-4628-9f67-539da420f8a3",
+          "songId": 79829,
+          "titre": "RR 9.1",
+          "artiste": "Koba LaD & Niska",
+          "chanteur": "Oxyde"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:32:57.197Z",
+      "ajouts": [
+        {
+          "itemId": "f0b59d58-bedf-40d1-8488-d4501e0cc2bd",
+          "songId": 12543,
+          "titre": "Creep",
+          "artiste": "Radiohead",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:33:09.316Z",
+      "ajouts": [
+        {
+          "itemId": "25454feb-c9c0-4d0c-9d78-bdd1c3ab39cd",
+          "songId": 11998,
+          "titre": "Back to Black",
+          "artiste": "Amy Winehouse",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:34:04.411Z",
+      "ajouts": [
+        {
+          "itemId": "e55174d8-dac3-40e1-ab45-1b97388926df",
+          "songId": 34922,
+          "titre": "Scotty Doesn't Know",
+          "artiste": "Lustra (EuroTrip)",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:34:59.594Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "87560f36-e5ba-4c24-b51f-43a7663e184d",
+          "songId": 10690,
+          "titre": "Moi... Lolita",
+          "artiste": "Alizée",
+          "chanteur": "Suz"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:36:03.601Z",
+      "ajouts": [
+        {
+          "itemId": "e39a7a54-12a1-4b2c-81c3-18f1cfeabdfc",
+          "songId": 12576,
+          "titre": "Dès que le vent soufflera",
+          "artiste": "Renaud",
+          "chanteur": "Michel"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:36:18.669Z",
+      "ajouts": [
+        {
+          "itemId": "5b206662-a649-4ace-aefd-c931cf1ab308",
+          "songId": 49333,
+          "titre": "Prince Ali (version française)",
+          "artiste": "Aladdin (film, 1992)",
+          "chanteur": "Jon & Pao"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:36:37.342Z",
+      "ajouts": [
+        {
+          "itemId": "743d6bf2-b327-435e-8316-9aca93327e1c",
+          "songId": 16134,
+          "titre": "Hip to Be Square",
+          "artiste": "Huey Lewis & The News",
+          "chanteur": "Jon"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:37:19.043Z",
+      "ajouts": [
+        {
+          "itemId": "819f1598-0562-4663-8c3d-087d8ee00023",
+          "songId": 77939,
+          "titre": "Ma jolie",
+          "artiste": "Jul",
+          "chanteur": "Oxyde"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:37:32.953Z",
+      "ajouts": [
+        {
+          "itemId": "b855d223-114c-4227-b47c-faba6e7f45c7",
+          "songId": 54110,
+          "titre": "1987",
+          "artiste": "Calogero",
+          "chanteur": "Morvi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:37:47.401Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "c73bfdb7-bc4f-446c-bb98-aa102ecc73ee",
+          "songId": 89350,
+          "titre": "Dolce Camara",
+          "artiste": "Booba & SDM",
+          "chanteur": "nasdas"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:38:07.851Z",
+      "ajouts": [
+        {
+          "itemId": "32e0bbd3-00f4-4c16-9c57-5a5be645f1f8",
+          "songId": 30443,
+          "titre": "California Gurls",
+          "artiste": "Katy Perry & Snoop Dogg",
+          "chanteur": "Okalex"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:42:12.591Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "a274efda-34c4-4a36-bb46-73b29cbb8bf9",
+          "songId": 13063,
+          "titre": "Voulez-Vous",
+          "artiste": "ABBA",
+          "chanteur": "Michel"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:42:50.992Z",
+      "ajouts": [
+        {
+          "itemId": "cdfb3904-3fc7-401c-9102-2cd0af843db9",
+          "songId": 12258,
+          "titre": "Billie Jean",
+          "artiste": "Michael Jackson",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:43:02.023Z",
+      "ajouts": [
+        {
+          "itemId": "cd51a49c-7ead-4193-9a90-cb0f165c048a",
+          "songId": 52474,
+          "titre": "Despacito",
+          "artiste": "Luis Fonsi & Daddy Yankee",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:45:06.254Z",
+      "ajouts": [
+        {
+          "itemId": "a764ad72-7e7c-421b-b396-9363810b3a3c",
+          "songId": 8174,
+          "titre": "La java de Broadway",
+          "artiste": "Michel Sardou",
+          "chanteur": "Baptiste"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:46:09.528Z",
+      "ajouts": [
+        {
+          "itemId": "9d99c72f-f510-4ed3-8c45-1f0428b0f873",
+          "songId": 11658,
+          "titre": "L'envie",
+          "artiste": "Johnny Hallyday",
+          "chanteur": "Cami"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:46:40.228Z",
+      "ajouts": [
+        {
+          "itemId": "6cd59bd8-3002-4d59-89c5-a2ab55a16d57",
+          "songId": 13343,
+          "titre": "Laisse béton",
+          "artiste": "Renaud",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:47:26.937Z",
+      "ajouts": [
+        {
+          "itemId": "55043700-f8df-4fd0-8d07-ad283f872c7c",
+          "songId": 71878,
+          "titre": "Zipette",
+          "artiste": "Ninho",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:47:46.898Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "03ff3b46-3569-4f6c-9020-7b5aa040322e",
+          "songId": 72136,
+          "titre": "Hexagone",
+          "artiste": "Renaud",
+          "chanteur": "Nico"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:49:56.077Z",
+      "ajouts": [
+        {
+          "itemId": "4e48ed74-db33-4e00-958a-4201de5894ee",
+          "songId": 12073,
+          "titre": "Pour un flirt",
+          "artiste": "Michel Delpech",
+          "chanteur": "Michel"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:51:43.150Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "32e0bbd3-00f4-4c16-9c57-5a5be645f1f8",
+          "songId": 30443,
+          "titre": "California Gurls",
+          "artiste": "Katy Perry & Snoop Dogg",
+          "chanteur": "Okalex"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:52:07.171Z",
+      "ajouts": [
+        {
+          "itemId": "f6921af0-d013-483b-92fa-1f6984ededcc",
+          "songId": 23307,
+          "titre": "L'assasymphonie",
+          "artiste": "Mozart l'opéra rock",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:52:41.509Z",
+      "ajouts": [
+        {
+          "itemId": "e6cbf9f2-55a1-4b89-898e-7de088988a0a",
+          "songId": 27935,
+          "titre": "Baby",
+          "artiste": "Justin Bieber & Ludacris",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:55:18.337Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "b587a491-956f-4724-9855-2ef576cdea0c",
+          "songId": 5921,
+          "titre": "I Will Survive",
+          "artiste": "Gloria Gaynor",
+          "chanteur": "Lev"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T00:56:50.569Z",
+      "ajouts": [
+        {
+          "itemId": "c489e07f-eb53-4739-9be6-23f356ad9cb9",
+          "songId": 10690,
+          "titre": "Moi... Lolita",
+          "artiste": "Alizée",
+          "chanteur": "Baptiste"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T00:58:54.517Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "e6cbf9f2-55a1-4b89-898e-7de088988a0a",
+          "songId": 27935,
+          "titre": "Baby",
+          "artiste": "Justin Bieber & Ludacris",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:01:15.835Z",
+      "ajouts": [
+        {
+          "itemId": "5c9223f3-e157-4fe2-aeb8-2205989b0911",
+          "songId": 11902,
+          "titre": "Confessions nocturnes",
+          "artiste": "Diam's & Vitaa",
+          "chanteur": "Rhorho"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:01:26.721Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "819f1598-0562-4663-8c3d-087d8ee00023",
+          "songId": 77939,
+          "titre": "Ma jolie",
+          "artiste": "Jul",
+          "chanteur": "Oxyde"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:01:29.096Z",
+      "ajouts": [
+        {
+          "itemId": "52e2985b-e87f-46be-a833-ad825a69c29c",
+          "songId": 112807,
+          "titre": "Maladie",
+          "artiste": "Mauvais Djo",
+          "chanteur": "Rhorho"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:04:59.962Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "4e48ed74-db33-4e00-958a-4201de5894ee",
+          "songId": 12073,
+          "titre": "Pour un flirt",
+          "artiste": "Michel Delpech",
+          "chanteur": "Michel"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:06:59.947Z",
+      "ajouts": [
+        {
+          "itemId": "41feaa51-36ae-4ec5-a559-e656dbee2f74",
+          "songId": 12536,
+          "titre": "Être une femme",
+          "artiste": "Michel Sardou",
+          "chanteur": "Michel"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:08:21.827Z",
+      "ajouts": [
+        {
+          "itemId": "5f5bcb8d-b92b-4dac-805f-9d754b660128",
+          "songId": 46986,
+          "titre": "Bailando",
+          "artiste": "Enrique Iglesias & Gente de Zona & Descemer Bueno",
+          "chanteur": "Rhorho"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:08:50.176Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "cd51a49c-7ead-4193-9a90-cb0f165c048a",
+          "songId": 52474,
+          "titre": "Despacito",
+          "artiste": "Luis Fonsi & Daddy Yankee",
+          "chanteur": "nasdas"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:11:26.388Z",
+      "ajouts": [
+        {
+          "itemId": "047dd4c5-1720-436f-bfb6-8cb25c1e924b",
+          "songId": 7304,
+          "titre": "Waterloo",
+          "artiste": "ABBA",
+          "chanteur": "Michel"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:11:30.177Z",
+      "ajouts": [
+        {
+          "itemId": "8bf6e436-6516-4fca-a3a5-8aeb15c3cf3a",
+          "songId": 71878,
+          "titre": "Zipette",
+          "artiste": "Ninho",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:11:43.403Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "5b206662-a649-4ace-aefd-c931cf1ab308",
+          "songId": 49333,
+          "titre": "Prince Ali (version française)",
+          "artiste": "Aladdin (film, 1992)",
+          "chanteur": "Jon & Pao"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:11:46.230Z",
+      "ajouts": [
+        {
+          "itemId": "49214b33-0939-429a-a78e-3e0e4ea88b6c",
+          "songId": 54829,
+          "titre": "Hakuna Matata (Version française)",
+          "artiste": "Le Roi lion (film 1994)",
+          "chanteur": "Rhorho"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:12:04.539Z",
+      "ajouts": [
+        {
+          "itemId": "87bbaa4c-07f1-4b7a-8d57-ce374e515a68",
+          "songId": 9455,
+          "titre": "I Love Rock 'n' Roll",
+          "artiste": "Joan Jett",
+          "chanteur": "Morvi"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:14:58.668Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "52e2985b-e87f-46be-a833-ad825a69c29c",
+          "songId": 112807,
+          "titre": "Maladie",
+          "artiste": "Mauvais Djo",
+          "chanteur": "Rhorho"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:19:08.952Z",
+      "ajouts": [
+        {
+          "itemId": "5c01beb2-fac2-4d79-839c-ed9f986099c1",
+          "songId": 12515,
+          "titre": "La lettre",
+          "artiste": "Renan Luce",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:19:49.930Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "cdfb3904-3fc7-401c-9102-2cd0af843db9",
+          "songId": 12258,
+          "titre": "Billie Jean",
+          "artiste": "Michael Jackson",
+          "chanteur": "nasdas"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:23:07.095Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "5c01beb2-fac2-4d79-839c-ed9f986099c1",
+          "songId": 12515,
+          "titre": "La lettre",
+          "artiste": "Renan Luce",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:26:54.313Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "f6921af0-d013-483b-92fa-1f6984ededcc",
+          "songId": 23307,
+          "titre": "L'assasymphonie",
+          "artiste": "Mozart l'opéra rock",
+          "chanteur": "Suz"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:27:35.864Z",
+      "ajouts": [
+        {
+          "itemId": "bd750474-a4b9-4f85-89b7-d76f291b8d1e",
+          "songId": 12293,
+          "titre": "Le chanteur",
+          "artiste": "Daniel Balavoine",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:30:51.454Z",
+      "ajouts": [
+        {
+          "itemId": "f6e1b576-9d04-4c07-a565-68fc64fe7a3a",
+          "songId": 9810,
+          "titre": "Hotel California",
+          "artiste": "Eagles",
+          "chanteur": "Rouph"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:30:53.687Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "f0b59d58-bedf-40d1-8488-d4501e0cc2bd",
+          "songId": 12543,
+          "titre": "Creep",
+          "artiste": "Radiohead",
+          "chanteur": "nasdas"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:34:19.766Z",
+      "ajouts": [
+        {
+          "itemId": "d3799ed7-9daf-4364-b862-929c8a5c2093",
+          "songId": 71878,
+          "titre": "Zipette",
+          "artiste": "Ninho",
+          "chanteur": "Oxyde"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:35:12.638Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "a764ad72-7e7c-421b-b396-9363810b3a3c",
+          "songId": 8174,
+          "titre": "La java de Broadway",
+          "artiste": "Michel Sardou",
+          "chanteur": "Baptiste"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:36:53.992Z",
+      "ajouts": [
+        {
+          "itemId": "20382a02-b3d1-49c6-9eab-b6306a0a1c0f",
+          "songId": 71878,
+          "titre": "Zipette",
+          "artiste": "Ninho",
+          "chanteur": "Rhorho"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:37:24.419Z",
+      "ajouts": [
+        {
+          "itemId": "0897fdf1-4a2c-4f65-bebd-cc280c3e501e",
+          "songId": 79972,
+          "titre": "La league",
+          "artiste": "Werenoi",
+          "chanteur": "Rhorho"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:37:48.508Z",
+      "ajouts": [
+        {
+          "itemId": "c4c52a2b-e20c-4ffb-ab73-f7a2c5821a0b",
+          "songId": 23661,
+          "titre": "Docteur Renaud, Mister Renard",
+          "artiste": "Renaud",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:38:48.290Z",
+      "ajouts": [
+        {
+          "itemId": "a063dd9d-95e4-481c-8fac-22a2e1fbfeea",
+          "songId": 21475,
+          "titre": "Poker Face",
+          "artiste": "Lady Gaga",
+          "chanteur": "Baptiste"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:39:08.857Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "bd750474-a4b9-4f85-89b7-d76f291b8d1e",
+          "songId": 12293,
+          "titre": "Le chanteur",
+          "artiste": "Daniel Balavoine",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:39:29.392Z",
+      "ajouts": [
+        {
+          "itemId": "3549b1b5-3032-4e93-8042-3cf0d5d11a8e",
+          "songId": 56277,
+          "titre": "Où est la vraie vie ?",
+          "artiste": "Raiponce",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:39:37.980Z",
+      "ajouts": [
+        {
+          "itemId": "68fa2a0f-4cd0-4891-91bd-068cf4356965",
+          "songId": 45871,
+          "titre": "Libérée, délivrée",
+          "artiste": "La Reine des neiges (film, 2013) (Anaïs Delva)",
+          "chanteur": "Suz"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:41:42.160Z",
+      "ajouts": [
+        {
+          "itemId": "5578b665-3f37-4e5e-825d-ab6b561a9eab",
+          "songId": 83383,
+          "titre": "Les oies sauvages",
+          "artiste": "Yann Muller",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:42:10.356Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "d3799ed7-9daf-4364-b862-929c8a5c2093",
+          "songId": 71878,
+          "titre": "Zipette",
+          "artiste": "Ninho",
+          "chanteur": "Oxyde"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:43:08.414Z",
+      "ajouts": [
+        {
+          "itemId": "97e99632-5c0f-44ce-a26e-0ea04187c4fd",
+          "songId": 7303,
+          "titre": "Take a Chance on Me",
+          "artiste": "ABBA",
+          "chanteur": "Michel"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:43:57.890Z",
+      "ajouts": [
+        {
+          "itemId": "2973c41c-2dd8-495d-9ede-4a6ddaed8432",
+          "songId": 28433,
+          "titre": "Alors on danse",
+          "artiste": "Stromae",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:44:00.462Z",
+      "ajouts": [
+        {
+          "itemId": "fa8defc0-b8a7-423e-8220-5ac2698ec91a",
+          "songId": 102466,
+          "titre": "Pilé",
+          "artiste": "Mauvais Djo",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:44:41.605Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "5578b665-3f37-4e5e-825d-ab6b561a9eab",
+          "songId": 83383,
+          "titre": "Les oies sauvages",
+          "artiste": "Yann Muller",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:45:09.280Z",
+      "ajouts": [
+        {
+          "itemId": "ec464f8c-006d-443f-a7b0-1aac8f56fcce",
+          "songId": 11902,
+          "titre": "Confessions nocturnes",
+          "artiste": "Diam's & Vitaa",
+          "chanteur": "Rhorho"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:46:40.552Z",
+      "ajouts": [
+        {
+          "itemId": "bb0ce34f-3f5f-4d97-8263-b53ac8e63d50",
+          "songId": 30111,
+          "titre": "Freed from Desire",
+          "artiste": "Gala",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:46:48.805Z",
+      "ajouts": [
+        {
+          "itemId": "35075887-db2b-45a5-ae03-502f2d5aded5",
+          "songId": 35327,
+          "titre": "S&M",
+          "artiste": "Rihanna",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T01:48:05.162Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "2973c41c-2dd8-495d-9ede-4a6ddaed8432",
+          "songId": 28433,
+          "titre": "Alors on danse",
+          "artiste": "Stromae",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:52:03.447Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "a063dd9d-95e4-481c-8fac-22a2e1fbfeea",
+          "songId": 21475,
+          "titre": "Poker Face",
+          "artiste": "Lady Gaga",
+          "chanteur": "Baptiste"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:56:08.743Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "35075887-db2b-45a5-ae03-502f2d5aded5",
+          "songId": 35327,
+          "titre": "S&M",
+          "artiste": "Rihanna",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T01:56:20.062Z",
+      "ajouts": [
+        {
+          "itemId": "4f237703-21c9-4687-a482-9f80714c3ba6",
+          "songId": 6859,
+          "titre": "Complicated",
+          "artiste": "Avril Lavigne",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:01:30.954Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "ec464f8c-006d-443f-a7b0-1aac8f56fcce",
+          "songId": 11902,
+          "titre": "Confessions nocturnes",
+          "artiste": "Diam's & Vitaa",
+          "chanteur": "Rhorho"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:02:52.268Z",
+      "ajouts": [
+        {
+          "itemId": "d3dd4b47-71cb-4f95-9959-4ad6c4446832",
+          "songId": 15115,
+          "titre": "Pump It",
+          "artiste": "Black Eyed Peas",
+          "chanteur": "Bastos"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:04:59.596Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "bb0ce34f-3f5f-4d97-8263-b53ac8e63d50",
+          "songId": 30111,
+          "titre": "Freed from Desire",
+          "artiste": "Gala",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:05:06.585Z",
+      "ajouts": [
+        {
+          "itemId": "f890ab6c-7605-4ee8-847f-348eaf3a3fb1",
+          "songId": 21944,
+          "titre": "Last Night A DJ Saved My Life",
+          "artiste": "Indeep",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:08:34.696Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "d3dd4b47-71cb-4f95-9959-4ad6c4446832",
+          "songId": 15115,
+          "titre": "Pump It",
+          "artiste": "Black Eyed Peas",
+          "chanteur": "Bastos"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:11:39.997Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "71e3e385-a1ce-44bc-9ba2-d0132b5bd2d9",
+          "songId": 12374,
+          "titre": "You're the One That I Want",
+          "artiste": "Grease (film)",
+          "chanteur": "Suz"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:14:07.179Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "6cd59bd8-3002-4d59-89c5-a2ab55a16d57",
+          "songId": 13343,
+          "titre": "Laisse béton",
+          "artiste": "Renaud",
+          "chanteur": "Suz"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:14:53.282Z",
+      "ajouts": [
+        {
+          "itemId": "38dfc22d-3e44-42de-b6cd-6949c3b6012f",
+          "songId": 70622,
+          "titre": "Réseaux",
+          "artiste": "Niska",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:14:57.050Z",
+      "ajouts": [
+        {
+          "itemId": "5ed80df2-9da4-4138-8696-2a4a7dcf5938",
+          "songId": 79264,
+          "titre": "Matuidi charo (PSG)",
+          "artiste": "Niska & Brigistone, Rako, Madrane & Trafiquinté",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:15:00.386Z",
+      "ajouts": [
+        {
+          "itemId": "37666454-e438-41da-9545-ae9501806ee3",
+          "songId": 92600,
+          "titre": "Γ. Mosaïque solitaire",
+          "artiste": "Damso",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:15:04.074Z",
+      "ajouts": [
+        {
+          "itemId": "c611d2cc-2c95-44ba-a2a4-45f6cc903084",
+          "songId": 70623,
+          "titre": "Macarena",
+          "artiste": "Damso",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:15:17.408Z",
+      "ajouts": [
+        {
+          "itemId": "fc139b4c-851b-4cf1-ab6f-addc0674a2c9",
+          "songId": 99602,
+          "titre": "Copine",
+          "artiste": "PLK",
+          "chanteur": "nasdas"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:17:41.769Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "f890ab6c-7605-4ee8-847f-348eaf3a3fb1",
+          "songId": 21944,
+          "titre": "Last Night A DJ Saved My Life",
+          "artiste": "Indeep",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:17:54.477Z",
+      "ajouts": [
+        {
+          "itemId": "a58e211c-4ee8-4f46-aa2f-96c76bc17d32",
+          "songId": 12425,
+          "titre": "I'm Outta Love",
+          "artiste": "Anastacia",
+          "chanteur": "Soko"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:18:12.709Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "fc139b4c-851b-4cf1-ab6f-addc0674a2c9",
+          "songId": 99602,
+          "titre": "Copine",
+          "artiste": "PLK",
+          "chanteur": "nasdas"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:18:29.753Z",
+      "ajouts": [
+        {
+          "itemId": "00f6f27a-0815-469a-b152-abe48b6f2375",
+          "songId": 24209,
+          "titre": "Hotel Room Service",
+          "artiste": "Pitbull & Nicole Scherzinger",
+          "chanteur": "SasaleS"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:18:35.984Z",
+      "ajouts": [
+        {
+          "itemId": "ba956261-5bb6-49cd-87d5-dfe0c56f197e",
+          "songId": 43192,
+          "titre": "I'm Picky",
+          "artiste": "Shaka Ponk",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:21:36.249Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "c611d2cc-2c95-44ba-a2a4-45f6cc903084",
+          "songId": 70623,
+          "titre": "Macarena",
+          "artiste": "Damso",
+          "chanteur": "nasdas"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:22:10.445Z",
+      "ajouts": [
+        {
+          "itemId": "86e9cf1f-c95b-43cd-8742-8ec19a1daa7d",
+          "songId": 77053,
+          "titre": "Chasse à l'homme",
+          "artiste": "Niska",
+          "chanteur": "Soko"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:25:30.394Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "ba956261-5bb6-49cd-87d5-dfe0c56f197e",
+          "songId": 43192,
+          "titre": "I'm Picky",
+          "artiste": "Shaka Ponk",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:26:58.863Z",
+      "ajouts": [
+        {
+          "itemId": "96006cdc-e9fc-4ddb-b4bd-ab077d2ccb75",
+          "songId": 55731,
+          "titre": "À nos souvenirs",
+          "artiste": "Trois Cafés Gourmands",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:28:00.724Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "86e9cf1f-c95b-43cd-8742-8ec19a1daa7d",
+          "songId": 77053,
+          "titre": "Chasse à l'homme",
+          "artiste": "Niska",
+          "chanteur": "Soko"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:30:48.235Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "fa8defc0-b8a7-423e-8220-5ac2698ec91a",
+          "songId": 102466,
+          "titre": "Pilé",
+          "artiste": "Mauvais Djo",
+          "chanteur": null
+        },
+        {
+          "itemId": "6fa3be00-930e-4e78-804d-100461eb7a2e",
+          "songId": 30170,
+          "titre": "Vois sur ton chemin",
+          "artiste": "Les Choristes",
+          "chanteur": "Suz"
+        },
+        {
+          "itemId": "e39a7a54-12a1-4b2c-81c3-18f1cfeabdfc",
+          "songId": 12576,
+          "titre": "Dès que le vent soufflera",
+          "artiste": "Renaud",
+          "chanteur": "Michel"
+        },
+        {
+          "itemId": "725b9811-ff40-4be2-bf2b-642b68e370ae",
+          "songId": 12416,
+          "titre": "Highway to Hell",
+          "artiste": "AC / DC",
+          "chanteur": "Suz"
+        },
+        {
+          "itemId": "c5e0c17e-7e57-422e-a167-1ae8a38b459a",
+          "songId": 47574,
+          "titre": "Elle m'a aimé",
+          "artiste": "Kendji Girac",
+          "chanteur": "Suz"
+        },
+        {
+          "itemId": "044721e2-0aa1-4bb4-869e-a762f367af3b",
+          "songId": 14059,
+          "titre": "Hopelessly Devoted to You",
+          "artiste": "Grease (film)",
+          "chanteur": "Suz"
+        },
+        {
+          "itemId": "f81922d9-085b-403f-bcdd-69caab7ac2fe",
+          "songId": 79829,
+          "titre": "RR 9.1",
+          "artiste": "Koba LaD & Niska",
+          "chanteur": "Suz"
+        },
+        {
+          "itemId": "81b9019e-4c63-4533-83bc-09b2c36e10d9",
+          "songId": 73093,
+          "titre": "Faith",
+          "artiste": "Limp Bizkit",
+          "chanteur": "Lev"
+        },
+        {
+          "itemId": "ff815582-5128-4142-b91c-618f939b0175",
+          "songId": 77053,
+          "titre": "Chasse à l'homme",
+          "artiste": "Niska",
+          "chanteur": "Morvi"
+        },
+        {
+          "itemId": "3d01da24-53b4-4415-b059-7e4b1658ab9d",
+          "songId": 27257,
+          "titre": "Nookie",
+          "artiste": "Limp Bizkit",
+          "chanteur": "Lev"
+        },
+        {
+          "itemId": "d07c9166-c356-46a2-884a-8063e6edc213",
+          "songId": 49924,
+          "titre": "Lush Life",
+          "artiste": "Zara Larsson",
+          "chanteur": "Suz"
+        },
+        {
+          "itemId": "778c71fe-b7b3-41b8-9096-6a7b15c2a6a4",
+          "songId": 19192,
+          "titre": "99 Luftballons",
+          "artiste": "Nena",
+          "chanteur": "Suz"
+        },
+        {
+          "itemId": "41204265-b11c-4c22-be88-ab65b034a4e0",
+          "songId": 34287,
+          "titre": "La banane",
+          "artiste": "Philippe Katerine",
+          "chanteur": "Lev"
+        },
+        {
+          "itemId": "392d1d85-82ba-4628-9f67-539da420f8a3",
+          "songId": 79829,
+          "titre": "RR 9.1",
+          "artiste": "Koba LaD & Niska",
+          "chanteur": "Oxyde"
+        },
+        {
+          "itemId": "25454feb-c9c0-4d0c-9d78-bdd1c3ab39cd",
+          "songId": 11998,
+          "titre": "Back to Black",
+          "artiste": "Amy Winehouse",
+          "chanteur": "nasdas"
+        },
+        {
+          "itemId": "e55174d8-dac3-40e1-ab45-1b97388926df",
+          "songId": 34922,
+          "titre": "Scotty Doesn't Know",
+          "artiste": "Lustra (EuroTrip)",
+          "chanteur": "nasdas"
+        },
+        {
+          "itemId": "743d6bf2-b327-435e-8316-9aca93327e1c",
+          "songId": 16134,
+          "titre": "Hip to Be Square",
+          "artiste": "Huey Lewis & The News",
+          "chanteur": "Jon"
+        },
+        {
+          "itemId": "b855d223-114c-4227-b47c-faba6e7f45c7",
+          "songId": 54110,
+          "titre": "1987",
+          "artiste": "Calogero",
+          "chanteur": "Morvi"
+        },
+        {
+          "itemId": "55043700-f8df-4fd0-8d07-ad283f872c7c",
+          "songId": 71878,
+          "titre": "Zipette",
+          "artiste": "Ninho",
+          "chanteur": "Suz"
+        },
+        {
+          "itemId": "c489e07f-eb53-4739-9be6-23f356ad9cb9",
+          "songId": 10690,
+          "titre": "Moi... Lolita",
+          "artiste": "Alizée",
+          "chanteur": "Baptiste"
+        },
+        {
+          "itemId": "5c9223f3-e157-4fe2-aeb8-2205989b0911",
+          "songId": 11902,
+          "titre": "Confessions nocturnes",
+          "artiste": "Diam's & Vitaa",
+          "chanteur": "Rhorho"
+        },
+        {
+          "itemId": "41feaa51-36ae-4ec5-a559-e656dbee2f74",
+          "songId": 12536,
+          "titre": "Être une femme",
+          "artiste": "Michel Sardou",
+          "chanteur": "Michel"
+        },
+        {
+          "itemId": "5f5bcb8d-b92b-4dac-805f-9d754b660128",
+          "songId": 46986,
+          "titre": "Bailando",
+          "artiste": "Enrique Iglesias & Gente de Zona & Descemer Bueno",
+          "chanteur": "Rhorho"
+        },
+        {
+          "itemId": "047dd4c5-1720-436f-bfb6-8cb25c1e924b",
+          "songId": 7304,
+          "titre": "Waterloo",
+          "artiste": "ABBA",
+          "chanteur": "Michel"
+        },
+        {
+          "itemId": "8bf6e436-6516-4fca-a3a5-8aeb15c3cf3a",
+          "songId": 71878,
+          "titre": "Zipette",
+          "artiste": "Ninho",
+          "chanteur": "nasdas"
+        },
+        {
+          "itemId": "49214b33-0939-429a-a78e-3e0e4ea88b6c",
+          "songId": 54829,
+          "titre": "Hakuna Matata (Version française)",
+          "artiste": "Le Roi lion (film 1994)",
+          "chanteur": "Rhorho"
+        },
+        {
+          "itemId": "87bbaa4c-07f1-4b7a-8d57-ce374e515a68",
+          "songId": 9455,
+          "titre": "I Love Rock 'n' Roll",
+          "artiste": "Joan Jett",
+          "chanteur": "Morvi"
+        },
+        {
+          "itemId": "f6e1b576-9d04-4c07-a565-68fc64fe7a3a",
+          "songId": 9810,
+          "titre": "Hotel California",
+          "artiste": "Eagles",
+          "chanteur": "Rouph"
+        },
+        {
+          "itemId": "20382a02-b3d1-49c6-9eab-b6306a0a1c0f",
+          "songId": 71878,
+          "titre": "Zipette",
+          "artiste": "Ninho",
+          "chanteur": "Rhorho"
+        },
+        {
+          "itemId": "0897fdf1-4a2c-4f65-bebd-cc280c3e501e",
+          "songId": 79972,
+          "titre": "La league",
+          "artiste": "Werenoi",
+          "chanteur": "Rhorho"
+        },
+        {
+          "itemId": "c4c52a2b-e20c-4ffb-ab73-f7a2c5821a0b",
+          "songId": 23661,
+          "titre": "Docteur Renaud, Mister Renard",
+          "artiste": "Renaud",
+          "chanteur": "Suz"
+        },
+        {
+          "itemId": "3549b1b5-3032-4e93-8042-3cf0d5d11a8e",
+          "songId": 56277,
+          "titre": "Où est la vraie vie ?",
+          "artiste": "Raiponce",
+          "chanteur": "Suz"
+        },
+        {
+          "itemId": "68fa2a0f-4cd0-4891-91bd-068cf4356965",
+          "songId": 45871,
+          "titre": "Libérée, délivrée",
+          "artiste": "La Reine des neiges (film, 2013) (Anaïs Delva)",
+          "chanteur": "Suz"
+        },
+        {
+          "itemId": "97e99632-5c0f-44ce-a26e-0ea04187c4fd",
+          "songId": 7303,
+          "titre": "Take a Chance on Me",
+          "artiste": "ABBA",
+          "chanteur": "Michel"
+        },
+        {
+          "itemId": "4f237703-21c9-4687-a482-9f80714c3ba6",
+          "songId": 6859,
+          "titre": "Complicated",
+          "artiste": "Avril Lavigne",
+          "chanteur": "nasdas"
+        },
+        {
+          "itemId": "38dfc22d-3e44-42de-b6cd-6949c3b6012f",
+          "songId": 70622,
+          "titre": "Réseaux",
+          "artiste": "Niska",
+          "chanteur": "nasdas"
+        },
+        {
+          "itemId": "5ed80df2-9da4-4138-8696-2a4a7dcf5938",
+          "songId": 79264,
+          "titre": "Matuidi charo (PSG)",
+          "artiste": "Niska & Brigistone, Rako, Madrane & Trafiquinté",
+          "chanteur": "nasdas"
+        },
+        {
+          "itemId": "37666454-e438-41da-9545-ae9501806ee3",
+          "songId": 92600,
+          "titre": "Γ. Mosaïque solitaire",
+          "artiste": "Damso",
+          "chanteur": "nasdas"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:30:55.194Z",
+      "ajouts": [
+        {
+          "itemId": "98ba83d3-9b3b-4432-8026-a11437a26862",
+          "songId": 21147,
+          "titre": "Ex-Factor",
+          "artiste": "Lauryn Hill",
+          "chanteur": "Soko"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:31:15.870Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "96006cdc-e9fc-4ddb-b4bd-ab077d2ccb75",
+          "songId": 55731,
+          "titre": "À nos souvenirs",
+          "artiste": "Trois Cafés Gourmands",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:35:11.232Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "9d99c72f-f510-4ed3-8c45-1f0428b0f873",
+          "songId": 11658,
+          "titre": "L'envie",
+          "artiste": "Johnny Hallyday",
+          "chanteur": "Cami"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:40:31.275Z",
+      "ajouts": [
+        {
+          "itemId": "d708710a-5f43-44b5-9253-89a7912e4fdc",
+          "songId": 6799,
+          "titre": "Ain't No Mountain High Enough",
+          "artiste": "Marvin Gaye & Tammi Terrell",
+          "chanteur": "Soko"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:40:38.475Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "98ba83d3-9b3b-4432-8026-a11437a26862",
+          "songId": 21147,
+          "titre": "Ex-Factor",
+          "artiste": "Lauryn Hill",
+          "chanteur": "Soko"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:44:23.497Z",
+      "ajouts": [
+        {
+          "itemId": "d852981f-ff1f-4d93-b8e6-83869502a035",
+          "songId": 56311,
+          "titre": "Djadja",
+          "artiste": "Aya Nakamura",
+          "chanteur": "Soko"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:44:25.053Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "00f6f27a-0815-469a-b152-abe48b6f2375",
+          "songId": 24209,
+          "titre": "Hotel Room Service",
+          "artiste": "Pitbull & Nicole Scherzinger",
+          "chanteur": "SasaleS"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:48:31.233Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "a58e211c-4ee8-4f46-aa2f-96c76bc17d32",
+          "songId": 12425,
+          "titre": "I'm Outta Love",
+          "artiste": "Anastacia",
+          "chanteur": "Soko"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:51:20.546Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "d852981f-ff1f-4d93-b8e6-83869502a035",
+          "songId": 56311,
+          "titre": "Djadja",
+          "artiste": "Aya Nakamura",
+          "chanteur": "Soko"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:52:00.074Z",
+      "ajouts": [
+        {
+          "itemId": "f5b0bacf-d9a9-4fc8-b101-be63b27051c5",
+          "songId": 37652,
+          "titre": "French Cancan (Monsieur Sainte Nitouche)",
+          "artiste": "Inna Modja",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:52:12.937Z",
+      "ajouts": [
+        {
+          "itemId": "010fafaa-3bef-469e-b630-a0ffae1b4d5b",
+          "songId": 47078,
+          "titre": "Color Gitano",
+          "artiste": "Kendji Girac",
+          "chanteur": "alice"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T02:53:49.776Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "d708710a-5f43-44b5-9253-89a7912e4fdc",
+          "songId": 6799,
+          "titre": "Ain't No Mountain High Enough",
+          "artiste": "Marvin Gaye & Tammi Terrell",
+          "chanteur": "Soko"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:57:19.975Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "f5b0bacf-d9a9-4fc8-b101-be63b27051c5",
+          "songId": 37652,
+          "titre": "French Cancan (Monsieur Sainte Nitouche)",
+          "artiste": "Inna Modja",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T02:57:54.530Z",
+      "ajouts": [
+        {
+          "itemId": "ddf29293-9fc5-4696-9bce-0922d6d2350d",
+          "songId": 23770,
+          "titre": "Méditerranéenne",
+          "artiste": "Hervé Vilard",
+          "chanteur": "Loixxx"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T03:00:48.294Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "010fafaa-3bef-469e-b630-a0ffae1b4d5b",
+          "songId": 47078,
+          "titre": "Color Gitano",
+          "artiste": "Kendji Girac",
+          "chanteur": "alice"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T03:04:39.843Z",
+      "ajouts": [
+        {
+          "itemId": "713d674c-f9f1-4b7e-9ef8-a729a8e41cf1",
+          "songId": 7869,
+          "titre": "Belle",
+          "artiste": "Notre-Dame de Paris",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T03:05:05.439Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "ddf29293-9fc5-4696-9bce-0922d6d2350d",
+          "songId": 23770,
+          "titre": "Méditerranéenne",
+          "artiste": "Hervé Vilard",
+          "chanteur": "Loixxx"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T03:07:57.756Z",
+      "ajouts": [
+        {
+          "itemId": "b7fc9c8e-157b-416c-9ed8-a9c085d027ec",
+          "songId": 16134,
+          "titre": "Hip to Be Square",
+          "artiste": "Huey Lewis & The News",
+          "chanteur": null
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T03:09:20.891Z",
+      "ajouts": [
+        {
+          "itemId": "a63ae43d-e5ed-4a3b-8b25-4c5b68119d5f",
+          "songId": 49333,
+          "titre": "Prince Ali (version française)",
+          "artiste": "Aladdin (film, 1992)",
+          "chanteur": "Jon"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T03:09:37.761Z",
+      "ajouts": [
+        {
+          "itemId": "2c952fc4-259d-4caa-947a-01b6027dbbb1",
+          "songId": 85513,
+          "titre": "Gas Gas Gas",
+          "artiste": "Initial D (Manuel)",
+          "chanteur": "Jon"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T03:09:42.628Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "713d674c-f9f1-4b7e-9ef8-a729a8e41cf1",
+          "songId": 7869,
+          "titre": "Belle",
+          "artiste": "Notre-Dame de Paris",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T03:11:40.286Z",
+      "ajouts": [
+        {
+          "itemId": "12049c9d-c6b3-48f9-a004-8e3adfda2b1e",
+          "songId": 5796,
+          "titre": "Toxic",
+          "artiste": "Britney Spears",
+          "chanteur": "Jon"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T03:12:23.806Z",
+      "ajouts": [
+        {
+          "itemId": "558cef8d-c649-46dd-8a67-8023c9b7401d",
+          "songId": 70192,
+          "titre": "Partyman",
+          "artiste": "Prince",
+          "chanteur": "Jon"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T03:13:23.785Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "b7fc9c8e-157b-416c-9ed8-a9c085d027ec",
+          "songId": 16134,
+          "titre": "Hip to Be Square",
+          "artiste": "Huey Lewis & The News",
+          "chanteur": null
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T03:16:16.920Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "a63ae43d-e5ed-4a3b-8b25-4c5b68119d5f",
+          "songId": 49333,
+          "titre": "Prince Ali (version française)",
+          "artiste": "Aladdin (film, 1992)",
+          "chanteur": "Jon"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T03:20:50.151Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "2c952fc4-259d-4caa-947a-01b6027dbbb1",
+          "songId": 85513,
+          "titre": "Gas Gas Gas",
+          "artiste": "Initial D (Manuel)",
+          "chanteur": "Jon"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T03:21:34.893Z",
+      "ajouts": [
+        {
+          "itemId": "ac17d38c-fde0-49c3-b261-e15a3d6b3f70",
+          "songId": 87724,
+          "titre": "Love Me Not",
+          "artiste": "Ravyn Lenae",
+          "chanteur": "Jon"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T03:22:17.564Z",
+      "ajouts": [
+        {
+          "itemId": "e8b0675d-84e2-4af4-a603-c5dc2e167d43",
+          "songId": 5980,
+          "titre": "Dernière danse",
+          "artiste": "Kyo",
+          "chanteur": "Jon"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T03:23:24.079Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "12049c9d-c6b3-48f9-a004-8e3adfda2b1e",
+          "songId": 5796,
+          "titre": "Toxic",
+          "artiste": "Britney Spears",
+          "chanteur": "Jon"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T03:26:28.212Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "558cef8d-c649-46dd-8a67-8023c9b7401d",
+          "songId": 70192,
+          "titre": "Partyman",
+          "artiste": "Prince",
+          "chanteur": "Jon"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T03:29:16.402Z",
+      "ajouts": [
+        {
+          "itemId": "a04d9f37-3505-45b6-90d0-21f8801fb482",
+          "songId": 70192,
+          "titre": "Partyman",
+          "artiste": "Prince",
+          "chanteur": "Jon"
+        }
+      ],
+      "retraits": []
+    },
+    {
+      "a": "2026-12-21T03:29:45.828Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "e8b0675d-84e2-4af4-a603-c5dc2e167d43",
+          "songId": 5980,
+          "titre": "Dernière danse",
+          "artiste": "Kyo",
+          "chanteur": "Jon"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T03:29:59.311Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "ac17d38c-fde0-49c3-b261-e15a3d6b3f70",
+          "songId": 87724,
+          "titre": "Love Me Not",
+          "artiste": "Ravyn Lenae",
+          "chanteur": "Jon"
+        }
+      ]
+    },
+    {
+      "a": "2026-12-21T03:33:12.417Z",
+      "ajouts": [],
+      "retraits": [
+        {
+          "itemId": "a04d9f37-3505-45b6-90d0-21f8801fb482",
+          "songId": 70192,
+          "titre": "Partyman",
+          "artiste": "Prince",
+          "chanteur": "Jon"
+        }
+      ]
+    }
+  ]
+}

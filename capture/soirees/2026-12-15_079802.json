@@ -1,0 +1,3210 @@
+{
+    "session": "079802",
+    "date": "2026-12-15",
+    "debut": "2026-12-15T12:21:27.207Z",
+    "majLe": "2026-12-16T02:24:30.693Z",
+    "chantees": [
+        {
+            "songId": 66324,
+            "titre": "Bande organisée",
+            "artiste": "Jul & SCH, Kofs, Naps, Soso Maness, Elams, Houari & Solda",
+            "chanteur": "Dams",
+            "queueItemId": "c532847b-03dc-4ad2-84c3-27771c195136",
+            "demarreeA": "2026-12-15T21:39:31.141Z"
+        },
+        {
+            "songId": 47481,
+            "titre": "Shake It Off",
+            "artiste": "Taylor Swift",
+            "chanteur": "Diane ",
+            "queueItemId": "103eb3fe-28ef-4a68-af8a-f463c95d63f0",
+            "demarreeA": "2026-12-15T21:44:23.676Z"
+        },
+        {
+            "songId": 20977,
+            "titre": "Love Story",
+            "artiste": "Taylor Swift",
+            "chanteur": "Diane ",
+            "queueItemId": "6fb146ac-6878-49c0-bd7a-63ceb36604bd",
+            "demarreeA": "2026-12-15T21:48:00.851Z"
+        },
+        {
+            "songId": 6946,
+            "titre": "Sk8er Boi",
+            "artiste": "Avril Lavigne",
+            "chanteur": "Les fous du bus",
+            "queueItemId": "b23963e6-ffe0-4f2b-a7e1-4d7f7c2da888",
+            "demarreeA": "2026-12-15T21:51:54.498Z"
+        },
+        {
+            "songId": 90405,
+            "titre": "The Fate of Ophelia",
+            "artiste": "Taylor Swift",
+            "chanteur": "Dams",
+            "queueItemId": "6c4f45dc-2d84-4e99-9d2a-076501aef545",
+            "demarreeA": "2026-12-15T21:55:18.653Z"
+        },
+        {
+            "songId": 5919,
+            "titre": "...Baby One More Time",
+            "artiste": "Britney Spears",
+            "chanteur": "Diane ",
+            "queueItemId": "7107a6aa-55d1-4576-9926-fe6926c41758",
+            "demarreeA": "2026-12-15T21:59:06.882Z"
+        },
+        {
+            "songId": 5920,
+            "titre": "Oops!... I Did It Again",
+            "artiste": "Britney Spears",
+            "chanteur": "Diane ",
+            "queueItemId": "63dc84b4-d20f-4a42-8762-0e980b4e3eb5",
+            "demarreeA": "2026-12-15T22:02:38.131Z"
+        },
+        {
+            "songId": 113526,
+            "titre": "Été avec toi",
+            "artiste": "Adèle Castillon",
+            "chanteur": "Dams",
+            "queueItemId": "cf987e84-f7f0-416b-9d07-2d03a210d03a",
+            "demarreeA": "2026-12-15T22:06:10.237Z"
+        },
+        {
+            "songId": 14472,
+            "titre": "Mourir sur scène",
+            "artiste": "Dalida",
+            "chanteur": "Diane ",
+            "queueItemId": "63bc24ee-4097-49e9-9854-622ebf26688c",
+            "demarreeA": "2026-12-15T22:09:19.417Z"
+        },
+        {
+            "songId": 35287,
+            "titre": "Rolling in the Deep",
+            "artiste": "Adele",
+            "chanteur": "Astrid  ",
+            "queueItemId": "aac3972a-4734-43d2-a3ab-37df4e5386f5",
+            "demarreeA": "2026-12-15T22:12:45.579Z"
+        },
+        {
+            "songId": 12936,
+            "titre": "Paroles, paroles",
+            "artiste": "Dalida & Alain Delon",
+            "chanteur": "Diane ",
+            "queueItemId": "82af17f9-7eba-4029-82ae-5694217301e8",
+            "demarreeA": "2026-12-15T22:16:34.702Z"
+        },
+        {
+            "songId": 13063,
+            "titre": "Voulez-Vous",
+            "artiste": "ABBA",
+            "chanteur": "Les fous du bus",
+            "queueItemId": "58639265-0e54-42d0-84bb-628704607d0f",
+            "demarreeA": "2026-12-15T22:20:28.003Z"
+        },
+        {
+            "songId": 52474,
+            "titre": "Despacito",
+            "artiste": "Luis Fonsi & Daddy Yankee",
+            "chanteur": "Dams",
+            "queueItemId": "252fdf22-09d2-44c6-bbf3-ca2695ae31ca",
+            "demarreeA": "2026-12-15T22:24:38.573Z"
+        },
+        {
+            "songId": 25701,
+            "titre": "Bad Romance",
+            "artiste": "Lady Gaga",
+            "chanteur": "Jenniii",
+            "queueItemId": "218406de-0f9b-4b8e-9f5a-373bc19d6e64",
+            "demarreeA": "2026-12-15T22:28:28.763Z"
+        },
+        {
+            "songId": 37486,
+            "titre": "ChatRoulette",
+            "artiste": "Max Boublil & Sophie Favier",
+            "chanteur": "Dams",
+            "queueItemId": "a2c0f631-5c7a-40b0-a4d6-e59da8c13789",
+            "demarreeA": "2026-12-15T22:32:51.883Z"
+        },
+        {
+            "songId": 7302,
+            "titre": "Mamma Mia",
+            "artiste": "ABBA",
+            "chanteur": "Dams",
+            "queueItemId": "0bd01fbf-3c3b-4515-8ef9-4896b8625f99",
+            "demarreeA": "2026-12-15T22:35:53.041Z"
+        },
+        {
+            "songId": 82770,
+            "titre": "Selfless",
+            "artiste": "The Strokes",
+            "chanteur": "Late",
+            "queueItemId": "df396043-bc8c-4308-955d-afd69a2451c7",
+            "demarreeA": "2026-12-15T22:39:30.709Z"
+        },
+        {
+            "songId": 12205,
+            "titre": "L'aventurier",
+            "artiste": "Indochine",
+            "chanteur": "Dams",
+            "queueItemId": "c2cf7df0-1517-4b82-b9df-efd235c36f48",
+            "demarreeA": "2026-12-15T22:42:29.147Z"
+        },
+        {
+            "songId": 18179,
+            "titre": "Sarà perché ti amo",
+            "artiste": "Ricchi e Poveri",
+            "chanteur": "Dams",
+            "queueItemId": "07456a5c-fc6e-4eb0-8932-ba1a4f17b73c",
+            "demarreeA": "2026-12-15T22:46:00.338Z"
+        },
+        {
+            "songId": 70260,
+            "titre": "You Oughta Know (live MTV Unplugged)",
+            "artiste": "Alanis Morissette",
+            "chanteur": "Alana morrison",
+            "queueItemId": "e5f869d5-1483-4702-8303-af1d910f1932",
+            "demarreeA": "2026-12-15T22:49:00.502Z"
+        },
+        {
+            "songId": 41659,
+            "titre": "Beauty and a Beat",
+            "artiste": "Justin Bieber & Nicki Minaj",
+            "chanteur": "sixseven",
+            "queueItemId": "e444e89a-c4a4-43a8-a8e0-1c6e26b2dbea",
+            "demarreeA": "2026-12-15T22:53:11.221Z"
+        },
+        {
+            "songId": 90669,
+            "titre": "melodrama",
+            "artiste": "Disiz & Theodora",
+            "chanteur": "Dams",
+            "queueItemId": "71c26d2a-a716-401a-b25b-20f5f9033bb6",
+            "demarreeA": "2026-12-15T22:56:46.265Z"
+        },
+        {
+            "songId": 44068,
+            "titre": "Instant Crush",
+            "artiste": "Daft Punk & Julian Casablancas",
+            "chanteur": "Late",
+            "queueItemId": "517b2514-ae61-4de4-a71e-0e7bfa8ad28a",
+            "demarreeA": "2026-12-15T22:59:45.395Z"
+        },
+        {
+            "songId": 43192,
+            "titre": "I'm Picky",
+            "artiste": "Shaka Ponk",
+            "chanteur": null,
+            "queueItemId": "3a009acf-a471-4705-864b-3802fb271485",
+            "demarreeA": "2026-12-15T23:01:43.474Z"
+        },
+        {
+            "songId": 47078,
+            "titre": "Color Gitano",
+            "artiste": "Kendji Girac",
+            "chanteur": "Dams",
+            "queueItemId": "0d20a926-7759-4da3-8e00-4c923d4c9c1f",
+            "demarreeA": "2026-12-15T23:05:37.624Z"
+        },
+        {
+            "songId": 12258,
+            "titre": "Billie Jean",
+            "artiste": "Michael Jackson",
+            "chanteur": "Blehhh",
+            "queueItemId": "51f48602-9af6-4748-989d-02cfecb9aef1",
+            "demarreeA": "2026-12-15T23:09:07.244Z"
+        },
+        {
+            "songId": 11775,
+            "titre": "Smells Like Teen Spirit",
+            "artiste": "Nirvana",
+            "chanteur": "Mets moi avant",
+            "queueItemId": "2571b444-3649-4169-bad2-e40845a784fe",
+            "demarreeA": "2026-12-15T23:13:42.462Z"
+        },
+        {
+            "songId": 24472,
+            "titre": "Uprising",
+            "artiste": "Muse",
+            "chanteur": null,
+            "queueItemId": "810c2fb5-1404-4b9b-bf13-4233cc922925",
+            "demarreeA": "2026-12-15T23:18:38.938Z"
+        },
+        {
+            "songId": 56442,
+            "titre": "Shallow",
+            "artiste": "A Star is Born (film, 2018) (Lady Gaga & Bradley Cooper)",
+            "chanteur": "Blehhh",
+            "queueItemId": "8cc258f9-31e1-4727-9c59-ffd2e906e701",
+            "demarreeA": "2026-12-15T23:23:19.784Z"
+        },
+        {
+            "songId": 40221,
+            "titre": "Wati by Night",
+            "artiste": "Sexion d'Assaut & Dry",
+            "chanteur": "Dams",
+            "queueItemId": "341c0765-b957-4c45-9b6a-f9c3af5f8c92",
+            "demarreeA": "2026-12-15T23:26:54.979Z"
+        },
+        {
+            "songId": 16180,
+            "titre": "Still Loving You",
+            "artiste": "Scorpions",
+            "chanteur": "Mimi",
+            "queueItemId": "5c63dfeb-edde-4b29-9b7d-219637683ab7",
+            "demarreeA": "2026-12-15T23:30:50.438Z"
+        },
+        {
+            "songId": 9025,
+            "titre": "Iris",
+            "artiste": "Goo Goo Dolls (La Cité des anges)",
+            "chanteur": "Mimi",
+            "queueItemId": "3f1554c6-e7d4-42aa-89d9-2bf6129e96d0",
+            "demarreeA": "2026-12-15T23:37:10.701Z"
+        },
+        {
+            "songId": 8858,
+            "titre": "All the Small Things",
+            "artiste": "Blink-182",
+            "chanteur": "Mimi",
+            "queueItemId": "f87c2927-4173-46d9-b08b-c51b97ce0b8e",
+            "demarreeA": "2026-12-15T23:41:54.027Z"
+        },
+        {
+            "songId": 11950,
+            "titre": "Lola",
+            "artiste": "Superbus",
+            "chanteur": "Blehhh",
+            "queueItemId": "25d890b5-f108-467f-b0f7-5c6ba58ce04a",
+            "demarreeA": "2026-12-15T23:44:42.224Z"
+        },
+        {
+            "songId": 6213,
+            "titre": "Bring Me to Life",
+            "artiste": "Evanescence & Paul McCoy",
+            "chanteur": "Blehhh",
+            "queueItemId": "64205e4a-8e89-419a-aba5-6837d211ba1f",
+            "demarreeA": "2026-12-15T23:47:39.633Z"
+        },
+        {
+            "songId": 5616,
+            "titre": "Somewhere Only We Know",
+            "artiste": "Keane",
+            "chanteur": "Blehhh",
+            "queueItemId": "e738b2c4-f48f-4dfc-b73d-f130af8d31fd",
+            "demarreeA": "2026-12-15T23:51:41.832Z"
+        },
+        {
+            "songId": 5740,
+            "titre": "Here Without You",
+            "artiste": "3 Doors Down",
+            "chanteur": "Mimi",
+            "queueItemId": "64286765-eb9b-4216-864d-274d184ed995",
+            "demarreeA": "2026-12-15T23:55:34.993Z"
+        },
+        {
+            "songId": 30380,
+            "titre": "Breaking the Habit",
+            "artiste": "Linkin Park",
+            "chanteur": "Mimi",
+            "queueItemId": "75b2565f-415d-41d2-ba52-144c20013682",
+            "demarreeA": "2026-12-15T23:59:30.309Z"
+        },
+        {
+            "songId": 21683,
+            "titre": "Knights of Cydonia",
+            "artiste": "Muse",
+            "chanteur": null,
+            "queueItemId": "d0c6d01e-bd5a-459f-97f1-f963ee4fc028",
+            "demarreeA": "2026-12-16T00:02:47.521Z"
+        },
+        {
+            "songId": 44563,
+            "titre": "I Hate Everything About You",
+            "artiste": "Three Days Grace",
+            "chanteur": "Mimi",
+            "queueItemId": "e5ca1b50-626c-47e1-a8cc-6ed5109b67bd",
+            "demarreeA": "2026-12-16T00:08:54.811Z"
+        },
+        {
+            "songId": 11229,
+            "titre": "Hey Jude",
+            "artiste": "The Beatles",
+            "chanteur": "Mimi",
+            "queueItemId": "55a8fc35-4b3f-4f7b-97de-38fa64320bc0",
+            "demarreeA": "2026-12-16T00:12:45.976Z"
+        },
+        {
+            "songId": 75183,
+            "titre": "Like a Villain",
+            "artiste": "Bad Omens",
+            "chanteur": "Mimi",
+            "queueItemId": "8d798351-c61b-4a79-b2d7-600aeb90d858",
+            "demarreeA": "2026-12-16T00:16:31.837Z"
+        },
+        {
+            "songId": 39463,
+            "titre": "Snuff",
+            "artiste": "Slipknot",
+            "chanteur": "Mimi",
+            "queueItemId": "5bc5c91f-acb9-4caf-981a-fa1e6f421db1",
+            "demarreeA": "2026-12-16T00:20:01.049Z"
+        },
+        {
+            "songId": 68659,
+            "titre": "Animal I Have Become",
+            "artiste": "Three Days Grace",
+            "chanteur": "Mimi",
+            "queueItemId": "8f838976-0fd9-438c-a959-fa21fb1c14ef",
+            "demarreeA": "2026-12-16T00:24:30.188Z"
+        },
+        {
+            "songId": 15221,
+            "titre": "The Diary of Jane",
+            "artiste": "Breaking Benjamin",
+            "chanteur": "Mimi",
+            "queueItemId": "7b083e07-f578-41f8-aef7-c67e85c88185",
+            "demarreeA": "2026-12-16T00:28:21.421Z"
+        },
+        {
+            "songId": 49228,
+            "titre": "Est-ce que tu m'aimes ?",
+            "artiste": "GIMS",
+            "chanteur": "aurelie",
+            "queueItemId": "e7023b25-7362-42fc-9737-ec56578fe291",
+            "demarreeA": "2026-12-16T00:31:44.551Z"
+        },
+        {
+            "songId": 13490,
+            "titre": "Un autre monde",
+            "artiste": "Téléphone",
+            "chanteur": "Blehhh",
+            "queueItemId": "587ef36e-d4ac-401e-86d5-6d318fd04491",
+            "demarreeA": "2026-12-16T00:35:40.784Z"
+        },
+        {
+            "songId": 21457,
+            "titre": "Partenaire Particulier",
+            "artiste": "Partenaire Particulier",
+            "chanteur": "aurelie",
+            "queueItemId": "72a612d4-d3d2-45a1-a9a0-0348db4d69d3",
+            "demarreeA": "2026-12-16T00:40:15.940Z"
+        },
+        {
+            "songId": 91325,
+            "titre": "Specter",
+            "artiste": "Bad Omens",
+            "chanteur": "Mimi",
+            "queueItemId": "ce28d65a-378e-48df-a397-397d01904938",
+            "demarreeA": "2026-12-16T00:43:43.105Z"
+        },
+        {
+            "songId": 8171,
+            "titre": "J't'emmène au vent",
+            "artiste": "Louise Attaque",
+            "chanteur": "aurelie",
+            "queueItemId": "266ff684-1549-4ba4-8090-9280aae90cac",
+            "demarreeA": "2026-12-16T00:48:17.364Z"
+        },
+        {
+            "songId": 73193,
+            "titre": "Foufoune",
+            "artiste": "Mara & Sleazy Stereo",
+            "chanteur": "Caca",
+            "queueItemId": "d06d1c76-341b-4220-9696-df7fdde4261b",
+            "demarreeA": "2026-12-16T00:51:21.024Z"
+        },
+        {
+            "songId": 73617,
+            "titre": "Just Pretend",
+            "artiste": "Bad Omens",
+            "chanteur": "Mimi",
+            "queueItemId": "e5e5d59b-0e3a-4ae3-8732-ff2dd9feeed3",
+            "demarreeA": "2026-12-16T00:53:50.276Z"
+        },
+        {
+            "songId": 12205,
+            "titre": "L'aventurier",
+            "artiste": "Indochine",
+            "chanteur": "aurelie",
+            "queueItemId": "dc35ed48-f4c2-4e46-93ac-85b09945e6ec",
+            "demarreeA": "2026-12-16T00:55:36.808Z"
+        },
+        {
+            "songId": 13275,
+            "titre": "One More Time",
+            "artiste": "Daft Punk",
+            "chanteur": "aurelie",
+            "queueItemId": "f36cc776-6262-4b3a-be6d-54f9d56b915c",
+            "demarreeA": "2026-12-16T00:59:08.969Z"
+        },
+        {
+            "songId": 27729,
+            "titre": "Memories",
+            "artiste": "David Guetta & Kid Cudi",
+            "chanteur": "aurelie",
+            "queueItemId": "6f7744df-5ccf-4789-8e34-ae83615677f8",
+            "demarreeA": "2026-12-16T01:04:32.195Z"
+        },
+        {
+            "songId": 88267,
+            "titre": "Static",
+            "artiste": "Sleep Theory",
+            "chanteur": "Mimi",
+            "queueItemId": "9437a5bb-8dd6-425f-a9d1-e205ee1defb8",
+            "demarreeA": "2026-12-16T01:08:03.408Z"
+        },
+        {
+            "songId": 47760,
+            "titre": "La légende black",
+            "artiste": "Black M & Dr Beriz",
+            "chanteur": "aurelie le prout ",
+            "queueItemId": "0014f9cf-e956-4a67-b3c0-29280e0a4478",
+            "demarreeA": "2026-12-16T01:11:31.603Z"
+        },
+        {
+            "songId": 12689,
+            "titre": "Beat It",
+            "artiste": "Michael Jackson",
+            "chanteur": "aurelie",
+            "queueItemId": "973643ee-a162-455c-a891-5997ae3265a4",
+            "demarreeA": "2026-12-16T01:15:19.799Z"
+        },
+        {
+            "songId": 42534,
+            "titre": "Music Sounds Better with You",
+            "artiste": "Stardust (band)",
+            "chanteur": "aurelie",
+            "queueItemId": "4157789b-e560-43aa-a05a-797a038db345",
+            "demarreeA": "2026-12-16T01:19:38.065Z"
+        },
+        {
+            "songId": 45947,
+            "titre": "Zombie",
+            "artiste": "GIMS",
+            "chanteur": "aurelie",
+            "queueItemId": "f6e1f81b-6d5c-4d01-b6e8-638cc8273a19",
+            "demarreeA": "2026-12-16T01:23:39.634Z"
+        },
+        {
+            "songId": 19896,
+            "titre": "Suavemente (Merengue)",
+            "artiste": "Elvis Crespo",
+            "chanteur": ".",
+            "queueItemId": "c6e9cc7a-9423-4e4c-93b1-d46c9de3351f",
+            "demarreeA": "2026-12-16T01:27:38.484Z"
+        },
+        {
+            "songId": 9159,
+            "titre": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+            "artiste": "ABBA",
+            "chanteur": "aurelie",
+            "queueItemId": "76e037c8-6518-430a-93c2-134091868187",
+            "demarreeA": "2026-12-16T01:32:04.719Z"
+        },
+        {
+            "songId": 31062,
+            "titre": "Désolé",
+            "artiste": "Sexion d'Assaut",
+            "chanteur": "aurelie",
+            "queueItemId": "606870cb-6b2d-4b15-b1cf-84a155d0f311",
+            "demarreeA": "2026-12-16T01:36:17.132Z"
+        },
+        {
+            "songId": 89659,
+            "titre": "4K",
+            "artiste": "El Alfa & Darell & Noriel",
+            "chanteur": null,
+            "queueItemId": "f1234cf2-81a2-4574-8330-9b9cdb344013",
+            "demarreeA": "2026-12-16T01:39:44.953Z"
+        },
+        {
+            "songId": 28433,
+            "titre": "Alors on danse",
+            "artiste": "Stromae",
+            "chanteur": null,
+            "queueItemId": "6b512950-198b-4f15-9814-7a39d83e6ec1",
+            "demarreeA": "2026-12-16T01:43:07.233Z"
+        },
+        {
+            "songId": 23770,
+            "titre": "Méditerranéenne",
+            "artiste": "Hervé Vilard",
+            "chanteur": "Loixxx",
+            "queueItemId": "9a980022-6f6e-4b2b-b821-b04731b1a65e",
+            "demarreeA": "2026-12-16T01:46:22.989Z"
+        },
+        {
+            "songId": 40551,
+            "titre": "Şımarık (Kiss Kiss)",
+            "artiste": "Tarkan",
+            "chanteur": null,
+            "queueItemId": "242b2fa6-0c3b-4297-a7cb-c87fe9a3b53f",
+            "demarreeA": "2026-12-16T01:50:26.539Z"
+        },
+        {
+            "songId": 17639,
+            "titre": "Clic clic pan pan",
+            "artiste": "Yanns",
+            "chanteur": null,
+            "queueItemId": "0866653b-4cf0-4632-9acb-e800462e461e",
+            "demarreeA": "2026-12-16T01:52:35.288Z"
+        },
+        {
+            "songId": 20458,
+            "titre": "Dans mon H.L.M",
+            "artiste": "Renaud",
+            "chanteur": null,
+            "queueItemId": "09c0fa24-4c01-4567-a631-09ebb8caf585",
+            "demarreeA": "2026-12-16T01:55:19.523Z"
+        },
+        {
+            "songId": 21591,
+            "titre": "Tatoue-moi",
+            "artiste": "Mozart l'opéra rock",
+            "chanteur": "PL",
+            "queueItemId": "0a177d36-6251-4f88-96e4-cd9453002423",
+            "demarreeA": "2026-12-16T01:59:59.093Z"
+        },
+        {
+            "songId": 11674,
+            "titre": "Quand on arrive en ville",
+            "artiste": "Starmania",
+            "chanteur": "PL",
+            "queueItemId": "a8d600f4-b767-4728-af48-4638acc561a0",
+            "demarreeA": "2026-12-16T02:03:18.342Z"
+        },
+        {
+            "songId": 11027,
+            "titre": "Les rois du monde",
+            "artiste": "Roméo et Juliette, de la haine à l'amour",
+            "chanteur": "PL",
+            "queueItemId": "d1396e9f-45f1-462c-b394-17845f288c75",
+            "demarreeA": "2026-12-16T02:06:54.518Z"
+        },
+        {
+            "songId": 12936,
+            "titre": "Paroles, paroles",
+            "artiste": "Dalida & Alain Delon",
+            "chanteur": "PL",
+            "queueItemId": "c638f887-b818-4e8a-b703-f283425f427e",
+            "demarreeA": "2026-12-16T02:10:19.702Z"
+        },
+        {
+            "songId": 5952,
+            "titre": "Sous le vent",
+            "artiste": "Garou & Céline Dion",
+            "chanteur": "Chorneb",
+            "queueItemId": "749849aa-3020-4b0d-8063-00a0c9d9f745",
+            "demarreeA": "2026-12-16T02:14:28.923Z"
+        },
+        {
+            "songId": 14472,
+            "titre": "Mourir sur scène",
+            "artiste": "Dalida",
+            "chanteur": "Chorneb",
+            "queueItemId": "15c2cdbe-b41a-427e-9ccb-d4453e874e07",
+            "demarreeA": "2026-12-16T02:17:57.379Z"
+        },
+        {
+            "songId": 5459,
+            "titre": "Money, Money, Money",
+            "artiste": "ABBA",
+            "chanteur": null,
+            "queueItemId": "46e896dd-217b-4bae-995c-1a0d9c483ebd",
+            "demarreeA": "2026-12-16T02:21:23.520Z"
+        },
+        {
+            "songId": 11646,
+            "titre": "J'irai où tu iras",
+            "artiste": "Céline Dion & Jean-Jacques Goldman",
+            "chanteur": "Chorneb",
+            "queueItemId": "387d376e-1687-45e6-8a03-b7f2acf44c43",
+            "demarreeA": "2026-12-16T02:24:30.686Z"
+        }
+    ],
+    "enCours": {
+        "songId": 11646,
+        "titre": "J'irai où tu iras",
+        "artiste": "Céline Dion & Jean-Jacques Goldman",
+        "chanteur": "Chorneb",
+        "queueItemId": "387d376e-1687-45e6-8a03-b7f2acf44c43",
+        "demarreeA": "2026-12-16T02:24:30.686Z"
+    },
+    "fileActuelle": [
+        {
+            "itemId": "387d376e-1687-45e6-8a03-b7f2acf44c43",
+            "songId": 11646,
+            "titre": "J'irai où tu iras",
+            "artiste": "Céline Dion & Jean-Jacques Goldman",
+            "chanteur": "Chorneb"
+        },
+        {
+            "itemId": "66aa44b6-06a7-432e-93f5-c1d688d9a75a",
+            "songId": 5972,
+            "titre": "Macumba",
+            "artiste": "Jean-Pierre Mader",
+            "chanteur": null
+        }
+    ],
+    "evenementsFile": [
+        {
+            "a": "2026-12-15T21:39:31.144Z",
+            "ajouts": [
+                {
+                    "itemId": "c532847b-03dc-4ad2-84c3-27771c195136",
+                    "songId": 66324,
+                    "titre": "Bande organisée",
+                    "artiste": "Jul & SCH, Kofs, Naps, Soso Maness, Elams, Houari & Solda",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "103eb3fe-28ef-4a68-af8a-f463c95d63f0",
+                    "songId": 47481,
+                    "titre": "Shake It Off",
+                    "artiste": "Taylor Swift",
+                    "chanteur": "Diane "
+                },
+                {
+                    "itemId": "6fb146ac-6878-49c0-bd7a-63ceb36604bd",
+                    "songId": 20977,
+                    "titre": "Love Story",
+                    "artiste": "Taylor Swift",
+                    "chanteur": "Diane "
+                },
+                {
+                    "itemId": "6c4f45dc-2d84-4e99-9d2a-076501aef545",
+                    "songId": 90405,
+                    "titre": "The Fate of Ophelia",
+                    "artiste": "Taylor Swift",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "7107a6aa-55d1-4576-9926-fe6926c41758",
+                    "songId": 5919,
+                    "titre": "...Baby One More Time",
+                    "artiste": "Britney Spears",
+                    "chanteur": "Diane "
+                },
+                {
+                    "itemId": "63dc84b4-d20f-4a42-8762-0e980b4e3eb5",
+                    "songId": 5920,
+                    "titre": "Oops!... I Did It Again",
+                    "artiste": "Britney Spears",
+                    "chanteur": "Diane "
+                },
+                {
+                    "itemId": "cf987e84-f7f0-416b-9d07-2d03a210d03a",
+                    "songId": 113526,
+                    "titre": "Été avec toi",
+                    "artiste": "Adèle Castillon",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "63bc24ee-4097-49e9-9854-622ebf26688c",
+                    "songId": 14472,
+                    "titre": "Mourir sur scène",
+                    "artiste": "Dalida",
+                    "chanteur": "Diane "
+                },
+                {
+                    "itemId": "82af17f9-7eba-4029-82ae-5694217301e8",
+                    "songId": 12936,
+                    "titre": "Paroles, paroles",
+                    "artiste": "Dalida & Alain Delon",
+                    "chanteur": "Diane "
+                },
+                {
+                    "itemId": "f7d7007d-f20d-4fde-9aeb-454067e83f74",
+                    "songId": 68578,
+                    "titre": "Laissez-moi danser (Monday, Tuesday)",
+                    "artiste": "Dalida",
+                    "chanteur": "Diane "
+                },
+                {
+                    "itemId": "a2def35c-c7a8-4beb-9868-f4f9fe7e6be9",
+                    "songId": 44259,
+                    "titre": "One Shot",
+                    "artiste": "GIMS & Dry",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "66c65617-5689-4c52-ade8-42bfb7af09c6",
+                    "songId": 43945,
+                    "titre": "Bella",
+                    "artiste": "GIMS",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "bcceb61c-bb51-44c0-81e4-00790d98bc1b",
+                    "songId": 21629,
+                    "titre": "Les Corons",
+                    "artiste": "Pierre Bachelet",
+                    "chanteur": "Diane "
+                },
+                {
+                    "itemId": "571538fc-afbb-408b-bc26-9be28dc61411",
+                    "songId": 23778,
+                    "titre": "Vingt ans",
+                    "artiste": "Pierre Bachelet",
+                    "chanteur": "Diane "
+                },
+                {
+                    "itemId": "11f8f5db-2f20-401f-8adc-1f12fa42c86d",
+                    "songId": 12936,
+                    "titre": "Paroles, paroles",
+                    "artiste": "Dalida & Alain Delon",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "aac3972a-4734-43d2-a3ab-37df4e5386f5",
+                    "songId": 35287,
+                    "titre": "Rolling in the Deep",
+                    "artiste": "Adele",
+                    "chanteur": "Astrid  "
+                },
+                {
+                    "itemId": "0232e9bc-24cc-4178-a892-7be7dac0a8b3",
+                    "songId": 38104,
+                    "titre": "What Makes You Beautiful",
+                    "artiste": "One Direction",
+                    "chanteur": "Astrid  "
+                },
+                {
+                    "itemId": "3fb70518-22b0-422d-9ea9-58fc4ecb3dae",
+                    "songId": 83864,
+                    "titre": "Nightcall (Paris 2024)",
+                    "artiste": "Angèle & Kavinsky & Phoenix",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "c2cc57a1-2a29-476e-a5e8-1b7f4be476fb",
+                    "songId": 12257,
+                    "titre": "Don't Stop Me Now",
+                    "artiste": "Queen",
+                    "chanteur": "Astrid  "
+                },
+                {
+                    "itemId": "852cc96a-5f69-49e9-af47-2aae3757d92d",
+                    "songId": 5460,
+                    "titre": "I Want to Break Free",
+                    "artiste": "Queen",
+                    "chanteur": "Astrid  "
+                },
+                {
+                    "itemId": "d62b5c3b-ca88-47aa-9a91-e64ad1aad94b",
+                    "songId": 11091,
+                    "titre": "We Are The Champions",
+                    "artiste": "Queen",
+                    "chanteur": "Astrid  "
+                },
+                {
+                    "itemId": "44952262-e86b-46d5-b08d-b44fee067ab6",
+                    "songId": 79947,
+                    "titre": "The Sound of Silence (Cyril remix)",
+                    "artiste": "Disturbed (Cyril Riley)",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "0d20a926-7759-4da3-8e00-4c923d4c9c1f",
+                    "songId": 47078,
+                    "titre": "Color Gitano",
+                    "artiste": "Kendji Girac",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "38fb76e7-87d9-4e20-96b6-ec10d2b2de44",
+                    "songId": 41180,
+                    "titre": "Parler à mon père",
+                    "artiste": "Céline Dion",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "de901aa1-e016-40f6-b849-aa4c5f0aadc5",
+                    "songId": 7300,
+                    "titre": "Dancing Queen",
+                    "artiste": "ABBA",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "902a66b5-0f5e-4e6a-b6ed-1cd5298d4bb1",
+                    "songId": 86082,
+                    "titre": "Ciel",
+                    "artiste": "GIMS",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "a9a0901e-b56a-40a8-957d-bffcc445e093",
+                    "songId": 8110,
+                    "titre": "On va s'aimer",
+                    "artiste": "Gilbert Montagné",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "58639265-0e54-42d0-84bb-628704607d0f",
+                    "songId": 13063,
+                    "titre": "Voulez-Vous",
+                    "artiste": "ABBA",
+                    "chanteur": "Les fous du bus"
+                },
+                {
+                    "itemId": "b23963e6-ffe0-4f2b-a7e1-4d7f7c2da888",
+                    "songId": 6946,
+                    "titre": "Sk8er Boi",
+                    "artiste": "Avril Lavigne",
+                    "chanteur": "Les fous du bus"
+                },
+                {
+                    "itemId": "c0b8df26-0976-4491-911c-cbce780af7cd",
+                    "songId": 41659,
+                    "titre": "Beauty and a Beat",
+                    "artiste": "Justin Bieber & Nicki Minaj",
+                    "chanteur": "Judith"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:40:03.040Z",
+            "ajouts": [
+                {
+                    "itemId": "a2c0f631-5c7a-40b0-a4d6-e59da8c13789",
+                    "songId": 37486,
+                    "titre": "ChatRoulette",
+                    "artiste": "Max Boublil & Sophie Favier",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:40:53.045Z",
+            "ajouts": [
+                {
+                    "itemId": "7252760d-4764-46fd-b07d-ee177ede2670",
+                    "songId": 48523,
+                    "titre": "Shut Up and Dance",
+                    "artiste": "Walk The Moon",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:41:23.692Z",
+            "ajouts": [
+                {
+                    "itemId": "bf855b71-6b9f-4663-b195-40532a58a2ea",
+                    "songId": 90099,
+                    "titre": "AIR FORCE BLANCHE",
+                    "artiste": "GIMS & Jul",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:42:53.140Z",
+            "ajouts": [
+                {
+                    "itemId": "ae3fcbab-4439-4a9a-96de-3d6188b98c5e",
+                    "songId": 55236,
+                    "titre": "Un été Francais",
+                    "artiste": "Indochine",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "c2cf7df0-1517-4b82-b9df-efd235c36f48",
+                    "songId": 12205,
+                    "titre": "L'aventurier",
+                    "artiste": "Indochine",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:43:09.824Z",
+            "ajouts": [
+                {
+                    "itemId": "4b824bbc-4b57-4d3e-a636-ef0fbfb9e283",
+                    "songId": 17639,
+                    "titre": "Clic clic pan pan",
+                    "artiste": "Yanns",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:44:23.683Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "c532847b-03dc-4ad2-84c3-27771c195136",
+                    "songId": 66324,
+                    "titre": "Bande organisée",
+                    "artiste": "Jul & SCH, Kofs, Naps, Soso Maness, Elams, Houari & Solda",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T21:48:00.859Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "103eb3fe-28ef-4a68-af8a-f463c95d63f0",
+                    "songId": 47481,
+                    "titre": "Shake It Off",
+                    "artiste": "Taylor Swift",
+                    "chanteur": "Diane "
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T21:48:13.498Z",
+            "ajouts": [
+                {
+                    "itemId": "6eaf7bcd-8a96-470b-b610-093d177d2347",
+                    "songId": 11027,
+                    "titre": "Les rois du monde",
+                    "artiste": "Roméo et Juliette, de la haine à l'amour",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:48:45.500Z",
+            "ajouts": [
+                {
+                    "itemId": "6dbc7378-e572-499a-ae57-9d2cbe624f6f",
+                    "songId": 43220,
+                    "titre": "Lost On You",
+                    "artiste": "LP",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:49:30.907Z",
+            "ajouts": [
+                {
+                    "itemId": "d813ba43-24b3-41ce-9f8d-a45882805fac",
+                    "songId": 12936,
+                    "titre": "Paroles, paroles",
+                    "artiste": "Dalida & Alain Delon",
+                    "chanteur": "Nath"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:49:37.272Z",
+            "ajouts": [
+                {
+                    "itemId": "b06d5ea2-ebfa-477a-aac4-0b6950b8f061",
+                    "songId": 11758,
+                    "titre": "Je te promets",
+                    "artiste": "Johnny Hallyday",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:50:09.138Z",
+            "ajouts": [
+                {
+                    "itemId": "58f395c1-240d-4c0e-8c94-fd087dd6210a",
+                    "songId": 37671,
+                    "titre": "Elle me dit",
+                    "artiste": "Mika",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:50:18.201Z",
+            "ajouts": [
+                {
+                    "itemId": "341c0765-b957-4c45-9b6a-f9c3af5f8c92",
+                    "songId": 40221,
+                    "titre": "Wati by Night",
+                    "artiste": "Sexion d'Assaut & Dry",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:50:24.496Z",
+            "ajouts": [
+                {
+                    "itemId": "9b365889-7bba-443a-8bfd-4820817f2821",
+                    "songId": 50164,
+                    "titre": "Sapés comme jamais",
+                    "artiste": "GIMS & Niska",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:51:54.507Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "6fb146ac-6878-49c0-bd7a-63ceb36604bd",
+                    "songId": 20977,
+                    "titre": "Love Story",
+                    "artiste": "Taylor Swift",
+                    "chanteur": "Diane "
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T21:55:18.660Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "b23963e6-ffe0-4f2b-a7e1-4d7f7c2da888",
+                    "songId": 6946,
+                    "titre": "Sk8er Boi",
+                    "artiste": "Avril Lavigne",
+                    "chanteur": "Les fous du bus"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T21:58:36.457Z",
+            "ajouts": [
+                {
+                    "itemId": "71c26d2a-a716-401a-b25b-20f5f9033bb6",
+                    "songId": 90669,
+                    "titre": "melodrama",
+                    "artiste": "Disiz & Theodora",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:58:41.140Z",
+            "ajouts": [
+                {
+                    "itemId": "a63cd8ea-2fc8-435a-aca7-abbfd88a38d5",
+                    "songId": 12073,
+                    "titre": "Pour un flirt",
+                    "artiste": "Michel Delpech",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:58:45.060Z",
+            "ajouts": [
+                {
+                    "itemId": "c4746913-1110-488a-abd6-3ebd69267ca6",
+                    "songId": 11524,
+                    "titre": "Last Christmas",
+                    "artiste": "Wham! (George Michael)",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:58:51.028Z",
+            "ajouts": [
+                {
+                    "itemId": "447d819d-db7b-4e38-9b81-9627c9a23ecd",
+                    "songId": 25701,
+                    "titre": "Bad Romance",
+                    "artiste": "Lady Gaga",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:58:58.371Z",
+            "ajouts": [
+                {
+                    "itemId": "08d61be3-ffaf-46d4-885a-1515e680551e",
+                    "songId": 12825,
+                    "titre": "Ça fait rire les oiseaux",
+                    "artiste": "La Compagnie Créole",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:59:02.047Z",
+            "ajouts": [
+                {
+                    "itemId": "252fdf22-09d2-44c6-bbf3-ca2695ae31ca",
+                    "songId": 52474,
+                    "titre": "Despacito",
+                    "artiste": "Luis Fonsi & Daddy Yankee",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:59:05.287Z",
+            "ajouts": [
+                {
+                    "itemId": "0bd01fbf-3c3b-4515-8ef9-4896b8625f99",
+                    "songId": 7302,
+                    "titre": "Mamma Mia",
+                    "artiste": "ABBA",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T21:59:06.890Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "6c4f45dc-2d84-4e99-9d2a-076501aef545",
+                    "songId": 90405,
+                    "titre": "The Fate of Ophelia",
+                    "artiste": "Taylor Swift",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T21:59:39.487Z",
+            "ajouts": [
+                {
+                    "itemId": "852bd506-0069-4761-a38e-2f53f0348b53",
+                    "songId": 21648,
+                    "titre": "Feliz Navidad",
+                    "artiste": "José Feliciano",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:00:40.147Z",
+            "ajouts": [
+                {
+                    "itemId": "07456a5c-fc6e-4eb0-8932-ba1a4f17b73c",
+                    "songId": 18179,
+                    "titre": "Sarà perché ti amo",
+                    "artiste": "Ricchi e Poveri",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:02:38.145Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "7107a6aa-55d1-4576-9926-fe6926c41758",
+                    "songId": 5919,
+                    "titre": "...Baby One More Time",
+                    "artiste": "Britney Spears",
+                    "chanteur": "Diane "
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:06:10.244Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "63dc84b4-d20f-4a42-8762-0e980b4e3eb5",
+                    "songId": 5920,
+                    "titre": "Oops!... I Did It Again",
+                    "artiste": "Britney Spears",
+                    "chanteur": "Diane "
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:09:19.424Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "cf987e84-f7f0-416b-9d07-2d03a210d03a",
+                    "songId": 113526,
+                    "titre": "Été avec toi",
+                    "artiste": "Adèle Castillon",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:12:39.246Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "11f8f5db-2f20-401f-8adc-1f12fa42c86d",
+                    "songId": 12936,
+                    "titre": "Paroles, paroles",
+                    "artiste": "Dalida & Alain Delon",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:12:45.589Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "63bc24ee-4097-49e9-9854-622ebf26688c",
+                    "songId": 14472,
+                    "titre": "Mourir sur scène",
+                    "artiste": "Dalida",
+                    "chanteur": "Diane "
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:13:09.616Z",
+            "ajouts": [
+                {
+                    "itemId": "218406de-0f9b-4b8e-9f5a-373bc19d6e64",
+                    "songId": 25701,
+                    "titre": "Bad Romance",
+                    "artiste": "Lady Gaga",
+                    "chanteur": "Jenniii"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:13:21.750Z",
+            "ajouts": [
+                {
+                    "itemId": "df396043-bc8c-4308-955d-afd69a2451c7",
+                    "songId": 82770,
+                    "titre": "Selfless",
+                    "artiste": "The Strokes",
+                    "chanteur": "Late"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:13:28.753Z",
+            "ajouts": [
+                {
+                    "itemId": "0596fab2-3d6c-4e55-b1de-de4aae804897",
+                    "songId": 38052,
+                    "titre": "Les sardines",
+                    "artiste": "Patrick Sébastien",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:13:47.673Z",
+            "ajouts": [
+                {
+                    "itemId": "bef0f2af-5e5b-45b3-9133-3440eebc6c1a",
+                    "songId": 75163,
+                    "titre": "La tournée du patron",
+                    "artiste": "Sébastien Patoche",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:13:53.079Z",
+            "ajouts": [
+                {
+                    "itemId": "3a1cf640-feb9-413b-8b72-0f3ec20fcce0",
+                    "songId": 63503,
+                    "titre": "Les lacs du Connemara (live 2018 - à la Seine Musicale)",
+                    "artiste": "Michel Sardou",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:14:01.588Z",
+            "ajouts": [
+                {
+                    "itemId": "e5f869d5-1483-4702-8303-af1d910f1932",
+                    "songId": 70260,
+                    "titre": "You Oughta Know (live MTV Unplugged)",
+                    "artiste": "Alanis Morissette",
+                    "chanteur": "Alana morrison"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:16:34.787Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "aac3972a-4734-43d2-a3ab-37df4e5386f5",
+                    "songId": 35287,
+                    "titre": "Rolling in the Deep",
+                    "artiste": "Adele",
+                    "chanteur": "Astrid  "
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:19:10.594Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "d813ba43-24b3-41ce-9f8d-a45882805fac",
+                    "songId": 12936,
+                    "titre": "Paroles, paroles",
+                    "artiste": "Dalida & Alain Delon",
+                    "chanteur": "Nath"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:20:28.016Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "82af17f9-7eba-4029-82ae-5694217301e8",
+                    "songId": 12936,
+                    "titre": "Paroles, paroles",
+                    "artiste": "Dalida & Alain Delon",
+                    "chanteur": "Diane "
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:22:41.947Z",
+            "ajouts": [
+                {
+                    "itemId": "517b2514-ae61-4de4-a71e-0e7bfa8ad28a",
+                    "songId": 44068,
+                    "titre": "Instant Crush",
+                    "artiste": "Daft Punk & Julian Casablancas",
+                    "chanteur": "Late"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:24:38.580Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "58639265-0e54-42d0-84bb-628704607d0f",
+                    "songId": 13063,
+                    "titre": "Voulez-Vous",
+                    "artiste": "ABBA",
+                    "chanteur": "Les fous du bus"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:28:28.770Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "252fdf22-09d2-44c6-bbf3-ca2695ae31ca",
+                    "songId": 52474,
+                    "titre": "Despacito",
+                    "artiste": "Luis Fonsi & Daddy Yankee",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:32:51.890Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "218406de-0f9b-4b8e-9f5a-373bc19d6e64",
+                    "songId": 25701,
+                    "titre": "Bad Romance",
+                    "artiste": "Lady Gaga",
+                    "chanteur": "Jenniii"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:35:53.048Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "a2c0f631-5c7a-40b0-a4d6-e59da8c13789",
+                    "songId": 37486,
+                    "titre": "ChatRoulette",
+                    "artiste": "Max Boublil & Sophie Favier",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:39:30.713Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "0bd01fbf-3c3b-4515-8ef9-4896b8625f99",
+                    "songId": 7302,
+                    "titre": "Mamma Mia",
+                    "artiste": "ABBA",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:40:49.866Z",
+            "ajouts": [
+                {
+                    "itemId": "8cc258f9-31e1-4727-9c59-ffd2e906e701",
+                    "songId": 56442,
+                    "titre": "Shallow",
+                    "artiste": "A Star is Born (film, 2018) (Lady Gaga & Bradley Cooper)",
+                    "chanteur": "Blehhh"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:40:57.324Z",
+            "ajouts": [
+                {
+                    "itemId": "51f48602-9af6-4748-989d-02cfecb9aef1",
+                    "songId": 12258,
+                    "titre": "Billie Jean",
+                    "artiste": "Michael Jackson",
+                    "chanteur": "Blehhh"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:42:29.156Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "df396043-bc8c-4308-955d-afd69a2451c7",
+                    "songId": 82770,
+                    "titre": "Selfless",
+                    "artiste": "The Strokes",
+                    "chanteur": "Late"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:46:00.351Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "c2cf7df0-1517-4b82-b9df-efd235c36f48",
+                    "songId": 12205,
+                    "titre": "L'aventurier",
+                    "artiste": "Indochine",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:49:00.512Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "07456a5c-fc6e-4eb0-8932-ba1a4f17b73c",
+                    "songId": 18179,
+                    "titre": "Sarà perché ti amo",
+                    "artiste": "Ricchi e Poveri",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:50:36.878Z",
+            "ajouts": [
+                {
+                    "itemId": "e444e89a-c4a4-43a8-a8e0-1c6e26b2dbea",
+                    "songId": 41659,
+                    "titre": "Beauty and a Beat",
+                    "artiste": "Justin Bieber & Nicki Minaj",
+                    "chanteur": "sixseven"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:53:11.229Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "e5f869d5-1483-4702-8303-af1d910f1932",
+                    "songId": 70260,
+                    "titre": "You Oughta Know (live MTV Unplugged)",
+                    "artiste": "Alanis Morissette",
+                    "chanteur": "Alana morrison"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:53:17.428Z",
+            "ajouts": [
+                {
+                    "itemId": "553eb56c-15c7-4381-b2ef-4e86156d754d",
+                    "songId": 90669,
+                    "titre": "melodrama",
+                    "artiste": "Disiz & Theodora",
+                    "chanteur": "Dams"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T22:56:46.275Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "e444e89a-c4a4-43a8-a8e0-1c6e26b2dbea",
+                    "songId": 41659,
+                    "titre": "Beauty and a Beat",
+                    "artiste": "Justin Bieber & Nicki Minaj",
+                    "chanteur": "sixseven"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T22:59:46.161Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "71c26d2a-a716-401a-b25b-20f5f9033bb6",
+                    "songId": 90669,
+                    "titre": "melodrama",
+                    "artiste": "Disiz & Theodora",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:01:15.189Z",
+            "ajouts": [
+                {
+                    "itemId": "3a009acf-a471-4705-864b-3802fb271485",
+                    "songId": 43192,
+                    "titre": "I'm Picky",
+                    "artiste": "Shaka Ponk",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T23:01:43.482Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "517b2514-ae61-4de4-a71e-0e7bfa8ad28a",
+                    "songId": 44068,
+                    "titre": "Instant Crush",
+                    "artiste": "Daft Punk & Julian Casablancas",
+                    "chanteur": "Late"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:05:37.636Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "3a009acf-a471-4705-864b-3802fb271485",
+                    "songId": 43192,
+                    "titre": "I'm Picky",
+                    "artiste": "Shaka Ponk",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:08:48.461Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "bcceb61c-bb51-44c0-81e4-00790d98bc1b",
+                    "songId": 21629,
+                    "titre": "Les Corons",
+                    "artiste": "Pierre Bachelet",
+                    "chanteur": "Diane "
+                },
+                {
+                    "itemId": "66c65617-5689-4c52-ade8-42bfb7af09c6",
+                    "songId": 43945,
+                    "titre": "Bella",
+                    "artiste": "GIMS",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "f7d7007d-f20d-4fde-9aeb-454067e83f74",
+                    "songId": 68578,
+                    "titre": "Laissez-moi danser (Monday, Tuesday)",
+                    "artiste": "Dalida",
+                    "chanteur": "Diane "
+                },
+                {
+                    "itemId": "a2def35c-c7a8-4beb-9868-f4f9fe7e6be9",
+                    "songId": 44259,
+                    "titre": "One Shot",
+                    "artiste": "GIMS & Dry",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "852cc96a-5f69-49e9-af47-2aae3757d92d",
+                    "songId": 5460,
+                    "titre": "I Want to Break Free",
+                    "artiste": "Queen",
+                    "chanteur": "Astrid  "
+                },
+                {
+                    "itemId": "571538fc-afbb-408b-bc26-9be28dc61411",
+                    "songId": 23778,
+                    "titre": "Vingt ans",
+                    "artiste": "Pierre Bachelet",
+                    "chanteur": "Diane "
+                },
+                {
+                    "itemId": "0232e9bc-24cc-4178-a892-7be7dac0a8b3",
+                    "songId": 38104,
+                    "titre": "What Makes You Beautiful",
+                    "artiste": "One Direction",
+                    "chanteur": "Astrid  "
+                },
+                {
+                    "itemId": "3fb70518-22b0-422d-9ea9-58fc4ecb3dae",
+                    "songId": 83864,
+                    "titre": "Nightcall (Paris 2024)",
+                    "artiste": "Angèle & Kavinsky & Phoenix",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "c2cc57a1-2a29-476e-a5e8-1b7f4be476fb",
+                    "songId": 12257,
+                    "titre": "Don't Stop Me Now",
+                    "artiste": "Queen",
+                    "chanteur": "Astrid  "
+                },
+                {
+                    "itemId": "44952262-e86b-46d5-b08d-b44fee067ab6",
+                    "songId": 79947,
+                    "titre": "The Sound of Silence (Cyril remix)",
+                    "artiste": "Disturbed (Cyril Riley)",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "d62b5c3b-ca88-47aa-9a91-e64ad1aad94b",
+                    "songId": 11091,
+                    "titre": "We Are The Champions",
+                    "artiste": "Queen",
+                    "chanteur": "Astrid  "
+                },
+                {
+                    "itemId": "38fb76e7-87d9-4e20-96b6-ec10d2b2de44",
+                    "songId": 41180,
+                    "titre": "Parler à mon père",
+                    "artiste": "Céline Dion",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "de901aa1-e016-40f6-b849-aa4c5f0aadc5",
+                    "songId": 7300,
+                    "titre": "Dancing Queen",
+                    "artiste": "ABBA",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "902a66b5-0f5e-4e6a-b6ed-1cd5298d4bb1",
+                    "songId": 86082,
+                    "titre": "Ciel",
+                    "artiste": "GIMS",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "a9a0901e-b56a-40a8-957d-bffcc445e093",
+                    "songId": 8110,
+                    "titre": "On va s'aimer",
+                    "artiste": "Gilbert Montagné",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "c0b8df26-0976-4491-911c-cbce780af7cd",
+                    "songId": 41659,
+                    "titre": "Beauty and a Beat",
+                    "artiste": "Justin Bieber & Nicki Minaj",
+                    "chanteur": "Judith"
+                },
+                {
+                    "itemId": "7252760d-4764-46fd-b07d-ee177ede2670",
+                    "songId": 48523,
+                    "titre": "Shut Up and Dance",
+                    "artiste": "Walk The Moon",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "bf855b71-6b9f-4663-b195-40532a58a2ea",
+                    "songId": 90099,
+                    "titre": "AIR FORCE BLANCHE",
+                    "artiste": "GIMS & Jul",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "ae3fcbab-4439-4a9a-96de-3d6188b98c5e",
+                    "songId": 55236,
+                    "titre": "Un été Francais",
+                    "artiste": "Indochine",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "4b824bbc-4b57-4d3e-a636-ef0fbfb9e283",
+                    "songId": 17639,
+                    "titre": "Clic clic pan pan",
+                    "artiste": "Yanns",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "6eaf7bcd-8a96-470b-b610-093d177d2347",
+                    "songId": 11027,
+                    "titre": "Les rois du monde",
+                    "artiste": "Roméo et Juliette, de la haine à l'amour",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "6dbc7378-e572-499a-ae57-9d2cbe624f6f",
+                    "songId": 43220,
+                    "titre": "Lost On You",
+                    "artiste": "LP",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "b06d5ea2-ebfa-477a-aac4-0b6950b8f061",
+                    "songId": 11758,
+                    "titre": "Je te promets",
+                    "artiste": "Johnny Hallyday",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "58f395c1-240d-4c0e-8c94-fd087dd6210a",
+                    "songId": 37671,
+                    "titre": "Elle me dit",
+                    "artiste": "Mika",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "9b365889-7bba-443a-8bfd-4820817f2821",
+                    "songId": 50164,
+                    "titre": "Sapés comme jamais",
+                    "artiste": "GIMS & Niska",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "a63cd8ea-2fc8-435a-aca7-abbfd88a38d5",
+                    "songId": 12073,
+                    "titre": "Pour un flirt",
+                    "artiste": "Michel Delpech",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "c4746913-1110-488a-abd6-3ebd69267ca6",
+                    "songId": 11524,
+                    "titre": "Last Christmas",
+                    "artiste": "Wham! (George Michael)",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "447d819d-db7b-4e38-9b81-9627c9a23ecd",
+                    "songId": 25701,
+                    "titre": "Bad Romance",
+                    "artiste": "Lady Gaga",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "08d61be3-ffaf-46d4-885a-1515e680551e",
+                    "songId": 12825,
+                    "titre": "Ça fait rire les oiseaux",
+                    "artiste": "La Compagnie Créole",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "852bd506-0069-4761-a38e-2f53f0348b53",
+                    "songId": 21648,
+                    "titre": "Feliz Navidad",
+                    "artiste": "José Feliciano",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "0596fab2-3d6c-4e55-b1de-de4aae804897",
+                    "songId": 38052,
+                    "titre": "Les sardines",
+                    "artiste": "Patrick Sébastien",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "bef0f2af-5e5b-45b3-9133-3440eebc6c1a",
+                    "songId": 75163,
+                    "titre": "La tournée du patron",
+                    "artiste": "Sébastien Patoche",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "3a1cf640-feb9-413b-8b72-0f3ec20fcce0",
+                    "songId": 63503,
+                    "titre": "Les lacs du Connemara (live 2018 - à la Seine Musicale)",
+                    "artiste": "Michel Sardou",
+                    "chanteur": "Dams"
+                },
+                {
+                    "itemId": "553eb56c-15c7-4381-b2ef-4e86156d754d",
+                    "songId": 90669,
+                    "titre": "melodrama",
+                    "artiste": "Disiz & Theodora",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:09:02.874Z",
+            "ajouts": [
+                {
+                    "itemId": "2571b444-3649-4169-bad2-e40845a784fe",
+                    "songId": 11775,
+                    "titre": "Smells Like Teen Spirit",
+                    "artiste": "Nirvana",
+                    "chanteur": "Mets moi avant"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T23:09:07.249Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "0d20a926-7759-4da3-8e00-4c923d4c9c1f",
+                    "songId": 47078,
+                    "titre": "Color Gitano",
+                    "artiste": "Kendji Girac",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:13:42.467Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "51f48602-9af6-4748-989d-02cfecb9aef1",
+                    "songId": 12258,
+                    "titre": "Billie Jean",
+                    "artiste": "Michael Jackson",
+                    "chanteur": "Blehhh"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:18:37.737Z",
+            "ajouts": [
+                {
+                    "itemId": "810c2fb5-1404-4b9b-bf13-4233cc922925",
+                    "songId": 24472,
+                    "titre": "Uprising",
+                    "artiste": "Muse",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T23:18:38.947Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "2571b444-3649-4169-bad2-e40845a784fe",
+                    "songId": 11775,
+                    "titre": "Smells Like Teen Spirit",
+                    "artiste": "Nirvana",
+                    "chanteur": "Mets moi avant"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:23:19.793Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "810c2fb5-1404-4b9b-bf13-4233cc922925",
+                    "songId": 24472,
+                    "titre": "Uprising",
+                    "artiste": "Muse",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:26:54.994Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "8cc258f9-31e1-4727-9c59-ffd2e906e701",
+                    "songId": 56442,
+                    "titre": "Shallow",
+                    "artiste": "A Star is Born (film, 2018) (Lady Gaga & Bradley Cooper)",
+                    "chanteur": "Blehhh"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:27:21.787Z",
+            "ajouts": [
+                {
+                    "itemId": "5c63dfeb-edde-4b29-9b7d-219637683ab7",
+                    "songId": 16180,
+                    "titre": "Still Loving You",
+                    "artiste": "Scorpions",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T23:28:08.892Z",
+            "ajouts": [
+                {
+                    "itemId": "3f1554c6-e7d4-42aa-89d9-2bf6129e96d0",
+                    "songId": 9025,
+                    "titre": "Iris",
+                    "artiste": "Goo Goo Dolls (La Cité des anges)",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T23:29:05.222Z",
+            "ajouts": [
+                {
+                    "itemId": "f87c2927-4173-46d9-b08b-c51b97ce0b8e",
+                    "songId": 8858,
+                    "titre": "All the Small Things",
+                    "artiste": "Blink-182",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T23:29:55.979Z",
+            "ajouts": [
+                {
+                    "itemId": "25d890b5-f108-467f-b0f7-5c6ba58ce04a",
+                    "songId": 11950,
+                    "titre": "Lola",
+                    "artiste": "Superbus",
+                    "chanteur": "Blehhh"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T23:30:50.446Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "341c0765-b957-4c45-9b6a-f9c3af5f8c92",
+                    "songId": 40221,
+                    "titre": "Wati by Night",
+                    "artiste": "Sexion d'Assaut & Dry",
+                    "chanteur": "Dams"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:31:52.465Z",
+            "ajouts": [
+                {
+                    "itemId": "64205e4a-8e89-419a-aba5-6837d211ba1f",
+                    "songId": 6213,
+                    "titre": "Bring Me to Life",
+                    "artiste": "Evanescence & Paul McCoy",
+                    "chanteur": "Blehhh"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T23:32:37.370Z",
+            "ajouts": [
+                {
+                    "itemId": "e738b2c4-f48f-4dfc-b73d-f130af8d31fd",
+                    "songId": 5616,
+                    "titre": "Somewhere Only We Know",
+                    "artiste": "Keane",
+                    "chanteur": "Blehhh"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T23:37:10.709Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "5c63dfeb-edde-4b29-9b7d-219637683ab7",
+                    "songId": 16180,
+                    "titre": "Still Loving You",
+                    "artiste": "Scorpions",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:41:54.036Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "3f1554c6-e7d4-42aa-89d9-2bf6129e96d0",
+                    "songId": 9025,
+                    "titre": "Iris",
+                    "artiste": "Goo Goo Dolls (La Cité des anges)",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:44:42.229Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "f87c2927-4173-46d9-b08b-c51b97ce0b8e",
+                    "songId": 8858,
+                    "titre": "All the Small Things",
+                    "artiste": "Blink-182",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:47:39.644Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "25d890b5-f108-467f-b0f7-5c6ba58ce04a",
+                    "songId": 11950,
+                    "titre": "Lola",
+                    "artiste": "Superbus",
+                    "chanteur": "Blehhh"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:51:41.837Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "64205e4a-8e89-419a-aba5-6837d211ba1f",
+                    "songId": 6213,
+                    "titre": "Bring Me to Life",
+                    "artiste": "Evanescence & Paul McCoy",
+                    "chanteur": "Blehhh"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:54:37.495Z",
+            "ajouts": [
+                {
+                    "itemId": "64286765-eb9b-4216-864d-274d184ed995",
+                    "songId": 5740,
+                    "titre": "Here Without You",
+                    "artiste": "3 Doors Down",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T23:55:31.622Z",
+            "ajouts": [
+                {
+                    "itemId": "75b2565f-415d-41d2-ba52-144c20013682",
+                    "songId": 30380,
+                    "titre": "Breaking the Habit",
+                    "artiste": "Linkin Park",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T23:55:34.999Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "e738b2c4-f48f-4dfc-b73d-f130af8d31fd",
+                    "songId": 5616,
+                    "titre": "Somewhere Only We Know",
+                    "artiste": "Keane",
+                    "chanteur": "Blehhh"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-15T23:59:12.423Z",
+            "ajouts": [
+                {
+                    "itemId": "e5ca1b50-626c-47e1-a8cc-6ed5109b67bd",
+                    "songId": 44563,
+                    "titre": "I Hate Everything About You",
+                    "artiste": "Three Days Grace",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-15T23:59:30.314Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "64286765-eb9b-4216-864d-274d184ed995",
+                    "songId": 5740,
+                    "titre": "Here Without You",
+                    "artiste": "3 Doors Down",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:00:00.513Z",
+            "ajouts": [
+                {
+                    "itemId": "55a8fc35-4b3f-4f7b-97de-38fa64320bc0",
+                    "songId": 11229,
+                    "titre": "Hey Jude",
+                    "artiste": "The Beatles",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:00:06.529Z",
+            "ajouts": [
+                {
+                    "itemId": "d0c6d01e-bd5a-459f-97f1-f963ee4fc028",
+                    "songId": 21683,
+                    "titre": "Knights of Cydonia",
+                    "artiste": "Muse",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:02:47.534Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "75b2565f-415d-41d2-ba52-144c20013682",
+                    "songId": 30380,
+                    "titre": "Breaking the Habit",
+                    "artiste": "Linkin Park",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:08:54.819Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "d0c6d01e-bd5a-459f-97f1-f963ee4fc028",
+                    "songId": 21683,
+                    "titre": "Knights of Cydonia",
+                    "artiste": "Muse",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:09:45.732Z",
+            "ajouts": [
+                {
+                    "itemId": "8d798351-c61b-4a79-b2d7-600aeb90d858",
+                    "songId": 75183,
+                    "titre": "Like a Villain",
+                    "artiste": "Bad Omens",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:12:44.249Z",
+            "ajouts": [
+                {
+                    "itemId": "5bc5c91f-acb9-4caf-981a-fa1e6f421db1",
+                    "songId": 39463,
+                    "titre": "Snuff",
+                    "artiste": "Slipknot",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:12:45.982Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "e5ca1b50-626c-47e1-a8cc-6ed5109b67bd",
+                    "songId": 44563,
+                    "titre": "I Hate Everything About You",
+                    "artiste": "Three Days Grace",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:14:16.046Z",
+            "ajouts": [
+                {
+                    "itemId": "8f838976-0fd9-438c-a959-fa21fb1c14ef",
+                    "songId": 68659,
+                    "titre": "Animal I Have Become",
+                    "artiste": "Three Days Grace",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:14:51.360Z",
+            "ajouts": [
+                {
+                    "itemId": "7b083e07-f578-41f8-aef7-c67e85c88185",
+                    "songId": 15221,
+                    "titre": "The Diary of Jane",
+                    "artiste": "Breaking Benjamin",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:15:05.542Z",
+            "ajouts": [
+                {
+                    "itemId": "ce28d65a-378e-48df-a397-397d01904938",
+                    "songId": 91325,
+                    "titre": "Specter",
+                    "artiste": "Bad Omens",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:16:31.842Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "55a8fc35-4b3f-4f7b-97de-38fa64320bc0",
+                    "songId": 11229,
+                    "titre": "Hey Jude",
+                    "artiste": "The Beatles",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:18:39.293Z",
+            "ajouts": [
+                {
+                    "itemId": "e5e5d59b-0e3a-4ae3-8732-ff2dd9feeed3",
+                    "songId": 73617,
+                    "titre": "Just Pretend",
+                    "artiste": "Bad Omens",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:18:47.423Z",
+            "ajouts": [
+                {
+                    "itemId": "9437a5bb-8dd6-425f-a9d1-e205ee1defb8",
+                    "songId": 88267,
+                    "titre": "Static",
+                    "artiste": "Sleep Theory",
+                    "chanteur": "Mimi"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:20:01.058Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "8d798351-c61b-4a79-b2d7-600aeb90d858",
+                    "songId": 75183,
+                    "titre": "Like a Villain",
+                    "artiste": "Bad Omens",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:24:30.198Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "5bc5c91f-acb9-4caf-981a-fa1e6f421db1",
+                    "songId": 39463,
+                    "titre": "Snuff",
+                    "artiste": "Slipknot",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:26:04.768Z",
+            "ajouts": [
+                {
+                    "itemId": "e7023b25-7362-42fc-9737-ec56578fe291",
+                    "songId": 49228,
+                    "titre": "Est-ce que tu m'aimes ?",
+                    "artiste": "GIMS",
+                    "chanteur": "aurelie"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:26:58.225Z",
+            "ajouts": [
+                {
+                    "itemId": "dc35ed48-f4c2-4e46-93ac-85b09945e6ec",
+                    "songId": 12205,
+                    "titre": "L'aventurier",
+                    "artiste": "Indochine",
+                    "chanteur": "aurelie"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:27:08.983Z",
+            "ajouts": [
+                {
+                    "itemId": "72a612d4-d3d2-45a1-a9a0-0348db4d69d3",
+                    "songId": 21457,
+                    "titre": "Partenaire Particulier",
+                    "artiste": "Partenaire Particulier",
+                    "chanteur": "aurelie"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:28:21.427Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "8f838976-0fd9-438c-a959-fa21fb1c14ef",
+                    "songId": 68659,
+                    "titre": "Animal I Have Become",
+                    "artiste": "Three Days Grace",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:29:30.723Z",
+            "ajouts": [
+                {
+                    "itemId": "587ef36e-d4ac-401e-86d5-6d318fd04491",
+                    "songId": 13490,
+                    "titre": "Un autre monde",
+                    "artiste": "Téléphone",
+                    "chanteur": "Blehhh"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:29:44.806Z",
+            "ajouts": [
+                {
+                    "itemId": "266ff684-1549-4ba4-8090-9280aae90cac",
+                    "songId": 8171,
+                    "titre": "J't'emmène au vent",
+                    "artiste": "Louise Attaque",
+                    "chanteur": "aurelie"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:29:56.543Z",
+            "ajouts": [
+                {
+                    "itemId": "f36cc776-6262-4b3a-be6d-54f9d56b915c",
+                    "songId": 13275,
+                    "titre": "One More Time",
+                    "artiste": "Daft Punk",
+                    "chanteur": "aurelie"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:31:44.556Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "7b083e07-f578-41f8-aef7-c67e85c88185",
+                    "songId": 15221,
+                    "titre": "The Diary of Jane",
+                    "artiste": "Breaking Benjamin",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:35:40.794Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "e7023b25-7362-42fc-9737-ec56578fe291",
+                    "songId": 49228,
+                    "titre": "Est-ce que tu m'aimes ?",
+                    "artiste": "GIMS",
+                    "chanteur": "aurelie"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:40:15.950Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "587ef36e-d4ac-401e-86d5-6d318fd04491",
+                    "songId": 13490,
+                    "titre": "Un autre monde",
+                    "artiste": "Téléphone",
+                    "chanteur": "Blehhh"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:40:22.634Z",
+            "ajouts": [
+                {
+                    "itemId": "d06d1c76-341b-4220-9696-df7fdde4261b",
+                    "songId": 73193,
+                    "titre": "Foufoune",
+                    "artiste": "Mara & Sleazy Stereo",
+                    "chanteur": "Caca"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:43:43.117Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "72a612d4-d3d2-45a1-a9a0-0348db4d69d3",
+                    "songId": 21457,
+                    "titre": "Partenaire Particulier",
+                    "artiste": "Partenaire Particulier",
+                    "chanteur": "aurelie"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:48:17.373Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "ce28d65a-378e-48df-a397-397d01904938",
+                    "songId": 91325,
+                    "titre": "Specter",
+                    "artiste": "Bad Omens",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:51:21.033Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "266ff684-1549-4ba4-8090-9280aae90cac",
+                    "songId": 8171,
+                    "titre": "J't'emmène au vent",
+                    "artiste": "Louise Attaque",
+                    "chanteur": "aurelie"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:53:50.285Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "d06d1c76-341b-4220-9696-df7fdde4261b",
+                    "songId": 73193,
+                    "titre": "Foufoune",
+                    "artiste": "Mara & Sleazy Stereo",
+                    "chanteur": "Caca"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:55:25.917Z",
+            "ajouts": [
+                {
+                    "itemId": "6f7744df-5ccf-4789-8e34-ae83615677f8",
+                    "songId": 27729,
+                    "titre": "Memories",
+                    "artiste": "David Guetta & Kid Cudi",
+                    "chanteur": "aurelie"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T00:55:36.814Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "e5e5d59b-0e3a-4ae3-8732-ff2dd9feeed3",
+                    "songId": 73617,
+                    "titre": "Just Pretend",
+                    "artiste": "Bad Omens",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T00:59:08.978Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "dc35ed48-f4c2-4e46-93ac-85b09945e6ec",
+                    "songId": 12205,
+                    "titre": "L'aventurier",
+                    "artiste": "Indochine",
+                    "chanteur": "aurelie"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:04:32.200Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "f36cc776-6262-4b3a-be6d-54f9d56b915c",
+                    "songId": 13275,
+                    "titre": "One More Time",
+                    "artiste": "Daft Punk",
+                    "chanteur": "aurelie"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:06:26.330Z",
+            "ajouts": [
+                {
+                    "itemId": "0014f9cf-e956-4a67-b3c0-29280e0a4478",
+                    "songId": 47760,
+                    "titre": "La légende black",
+                    "artiste": "Black M & Dr Beriz",
+                    "chanteur": "aurelie le prout "
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:08:03.413Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "6f7744df-5ccf-4789-8e34-ae83615677f8",
+                    "songId": 27729,
+                    "titre": "Memories",
+                    "artiste": "David Guetta & Kid Cudi",
+                    "chanteur": "aurelie"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:08:47.942Z",
+            "ajouts": [
+                {
+                    "itemId": "973643ee-a162-455c-a891-5997ae3265a4",
+                    "songId": 12689,
+                    "titre": "Beat It",
+                    "artiste": "Michael Jackson",
+                    "chanteur": "aurelie"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:11:31.612Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "9437a5bb-8dd6-425f-a9d1-e205ee1defb8",
+                    "songId": 88267,
+                    "titre": "Static",
+                    "artiste": "Sleep Theory",
+                    "chanteur": "Mimi"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:15:19.828Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "0014f9cf-e956-4a67-b3c0-29280e0a4478",
+                    "songId": 47760,
+                    "titre": "La légende black",
+                    "artiste": "Black M & Dr Beriz",
+                    "chanteur": "aurelie le prout "
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:18:03.889Z",
+            "ajouts": [
+                {
+                    "itemId": "4157789b-e560-43aa-a05a-797a038db345",
+                    "songId": 42534,
+                    "titre": "Music Sounds Better with You",
+                    "artiste": "Stardust (band)",
+                    "chanteur": "aurelie"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:19:38.074Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "973643ee-a162-455c-a891-5997ae3265a4",
+                    "songId": 12689,
+                    "titre": "Beat It",
+                    "artiste": "Michael Jackson",
+                    "chanteur": "aurelie"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:20:09.385Z",
+            "ajouts": [
+                {
+                    "itemId": "c6e9cc7a-9423-4e4c-93b1-d46c9de3351f",
+                    "songId": 19896,
+                    "titre": "Suavemente (Merengue)",
+                    "artiste": "Elvis Crespo",
+                    "chanteur": "."
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:21:02.961Z",
+            "ajouts": [
+                {
+                    "itemId": "f6e1f81b-6d5c-4d01-b6e8-638cc8273a19",
+                    "songId": 45947,
+                    "titre": "Zombie",
+                    "artiste": "GIMS",
+                    "chanteur": "aurelie"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:23:39.642Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "4157789b-e560-43aa-a05a-797a038db345",
+                    "songId": 42534,
+                    "titre": "Music Sounds Better with You",
+                    "artiste": "Stardust (band)",
+                    "chanteur": "aurelie"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:27:38.494Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "f6e1f81b-6d5c-4d01-b6e8-638cc8273a19",
+                    "songId": 45947,
+                    "titre": "Zombie",
+                    "artiste": "GIMS",
+                    "chanteur": "aurelie"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:30:30.711Z",
+            "ajouts": [
+                {
+                    "itemId": "76e037c8-6518-430a-93c2-134091868187",
+                    "songId": 9159,
+                    "titre": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+                    "artiste": "ABBA",
+                    "chanteur": "aurelie"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:32:04.733Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "c6e9cc7a-9423-4e4c-93b1-d46c9de3351f",
+                    "songId": 19896,
+                    "titre": "Suavemente (Merengue)",
+                    "artiste": "Elvis Crespo",
+                    "chanteur": "."
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:33:53.224Z",
+            "ajouts": [
+                {
+                    "itemId": "606870cb-6b2d-4b15-b1cf-84a155d0f311",
+                    "songId": 31062,
+                    "titre": "Désolé",
+                    "artiste": "Sexion d'Assaut",
+                    "chanteur": "aurelie"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:36:17.123Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "76e037c8-6518-430a-93c2-134091868187",
+                    "songId": 9159,
+                    "titre": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+                    "artiste": "ABBA",
+                    "chanteur": "aurelie"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:39:38.364Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "606870cb-6b2d-4b15-b1cf-84a155d0f311",
+                    "songId": 31062,
+                    "titre": "Désolé",
+                    "artiste": "Sexion d'Assaut",
+                    "chanteur": "aurelie"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:39:44.959Z",
+            "ajouts": [
+                {
+                    "itemId": "f1234cf2-81a2-4574-8330-9b9cdb344013",
+                    "songId": 89659,
+                    "titre": "4K",
+                    "artiste": "El Alfa & Darell & Noriel",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:42:59.365Z",
+            "ajouts": [
+                {
+                    "itemId": "6b512950-198b-4f15-9814-7a39d83e6ec1",
+                    "songId": 28433,
+                    "titre": "Alors on danse",
+                    "artiste": "Stromae",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:43:04.450Z",
+            "ajouts": [
+                {
+                    "itemId": "9a980022-6f6e-4b2b-b821-b04731b1a65e",
+                    "songId": 23770,
+                    "titre": "Méditerranéenne",
+                    "artiste": "Hervé Vilard",
+                    "chanteur": "Loixxx"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:43:07.239Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "f1234cf2-81a2-4574-8330-9b9cdb344013",
+                    "songId": 89659,
+                    "titre": "4K",
+                    "artiste": "El Alfa & Darell & Noriel",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:46:22.998Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "6b512950-198b-4f15-9814-7a39d83e6ec1",
+                    "songId": 28433,
+                    "titre": "Alors on danse",
+                    "artiste": "Stromae",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:49:52.119Z",
+            "ajouts": [
+                {
+                    "itemId": "09c0fa24-4c01-4567-a631-09ebb8caf585",
+                    "songId": 20458,
+                    "titre": "Dans mon H.L.M",
+                    "artiste": "Renaud",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:50:17.453Z",
+            "ajouts": [
+                {
+                    "itemId": "242b2fa6-0c3b-4297-a7cb-c87fe9a3b53f",
+                    "songId": 40551,
+                    "titre": "Şımarık (Kiss Kiss)",
+                    "artiste": "Tarkan",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:50:26.549Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "9a980022-6f6e-4b2b-b821-b04731b1a65e",
+                    "songId": 23770,
+                    "titre": "Méditerranéenne",
+                    "artiste": "Hervé Vilard",
+                    "chanteur": "Loixxx"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:52:32.746Z",
+            "ajouts": [
+                {
+                    "itemId": "0866653b-4cf0-4632-9acb-e800462e461e",
+                    "songId": 17639,
+                    "titre": "Clic clic pan pan",
+                    "artiste": "Yanns",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:52:35.298Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "242b2fa6-0c3b-4297-a7cb-c87fe9a3b53f",
+                    "songId": 40551,
+                    "titre": "Şımarık (Kiss Kiss)",
+                    "artiste": "Tarkan",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:53:36.815Z",
+            "ajouts": [
+                {
+                    "itemId": "0a177d36-6251-4f88-96e4-cd9453002423",
+                    "songId": 21591,
+                    "titre": "Tatoue-moi",
+                    "artiste": "Mozart l'opéra rock",
+                    "chanteur": "PL"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:53:52.339Z",
+            "ajouts": [
+                {
+                    "itemId": "a8d600f4-b767-4728-af48-4638acc561a0",
+                    "songId": 11674,
+                    "titre": "Quand on arrive en ville",
+                    "artiste": "Starmania",
+                    "chanteur": "PL"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:54:07.996Z",
+            "ajouts": [
+                {
+                    "itemId": "d1396e9f-45f1-462c-b394-17845f288c75",
+                    "songId": 11027,
+                    "titre": "Les rois du monde",
+                    "artiste": "Roméo et Juliette, de la haine à l'amour",
+                    "chanteur": "PL"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:54:31.519Z",
+            "ajouts": [
+                {
+                    "itemId": "c638f887-b818-4e8a-b703-f283425f427e",
+                    "songId": 12936,
+                    "titre": "Paroles, paroles",
+                    "artiste": "Dalida & Alain Delon",
+                    "chanteur": "PL"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T01:55:19.529Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "0866653b-4cf0-4632-9acb-e800462e461e",
+                    "songId": 17639,
+                    "titre": "Clic clic pan pan",
+                    "artiste": "Yanns",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T01:59:59.102Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "09c0fa24-4c01-4567-a631-09ebb8caf585",
+                    "songId": 20458,
+                    "titre": "Dans mon H.L.M",
+                    "artiste": "Renaud",
+                    "chanteur": null
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T02:03:18.352Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "0a177d36-6251-4f88-96e4-cd9453002423",
+                    "songId": 21591,
+                    "titre": "Tatoue-moi",
+                    "artiste": "Mozart l'opéra rock",
+                    "chanteur": "PL"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T02:05:52.318Z",
+            "ajouts": [
+                {
+                    "itemId": "749849aa-3020-4b0d-8063-00a0c9d9f745",
+                    "songId": 5952,
+                    "titre": "Sous le vent",
+                    "artiste": "Garou & Céline Dion",
+                    "chanteur": "Chorneb"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T02:06:41.139Z",
+            "ajouts": [
+                {
+                    "itemId": "387d376e-1687-45e6-8a03-b7f2acf44c43",
+                    "songId": 11646,
+                    "titre": "J'irai où tu iras",
+                    "artiste": "Céline Dion & Jean-Jacques Goldman",
+                    "chanteur": "Chorneb"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T02:06:54.527Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "a8d600f4-b767-4728-af48-4638acc561a0",
+                    "songId": 11674,
+                    "titre": "Quand on arrive en ville",
+                    "artiste": "Starmania",
+                    "chanteur": "PL"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T02:07:05.686Z",
+            "ajouts": [
+                {
+                    "itemId": "15c2cdbe-b41a-427e-9ccb-d4453e874e07",
+                    "songId": 14472,
+                    "titre": "Mourir sur scène",
+                    "artiste": "Dalida",
+                    "chanteur": "Chorneb"
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T02:10:19.709Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "d1396e9f-45f1-462c-b394-17845f288c75",
+                    "songId": 11027,
+                    "titre": "Les rois du monde",
+                    "artiste": "Roméo et Juliette, de la haine à l'amour",
+                    "chanteur": "PL"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T02:14:28.934Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "c638f887-b818-4e8a-b703-f283425f427e",
+                    "songId": 12936,
+                    "titre": "Paroles, paroles",
+                    "artiste": "Dalida & Alain Delon",
+                    "chanteur": "PL"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T02:17:57.390Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "749849aa-3020-4b0d-8063-00a0c9d9f745",
+                    "songId": 5952,
+                    "titre": "Sous le vent",
+                    "artiste": "Garou & Céline Dion",
+                    "chanteur": "Chorneb"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T02:18:13.921Z",
+            "ajouts": [
+                {
+                    "itemId": "46e896dd-217b-4bae-995c-1a0d9c483ebd",
+                    "songId": 5459,
+                    "titre": "Money, Money, Money",
+                    "artiste": "ABBA",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T02:21:23.536Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "15c2cdbe-b41a-427e-9ccb-d4453e874e07",
+                    "songId": 14472,
+                    "titre": "Mourir sur scène",
+                    "artiste": "Dalida",
+                    "chanteur": "Chorneb"
+                }
+            ]
+        },
+        {
+            "a": "2026-12-16T02:22:39.291Z",
+            "ajouts": [
+                {
+                    "itemId": "66aa44b6-06a7-432e-93f5-c1d688d9a75a",
+                    "songId": 5972,
+                    "titre": "Macumba",
+                    "artiste": "Jean-Pierre Mader",
+                    "chanteur": null
+                }
+            ],
+            "retraits": []
+        },
+        {
+            "a": "2026-12-16T02:24:30.693Z",
+            "ajouts": [],
+            "retraits": [
+                {
+                    "itemId": "46e896dd-217b-4bae-995c-1a0d9c483ebd",
+                    "songId": 5459,
+                    "titre": "Money, Money, Money",
+                    "artiste": "ABBA",
+                    "chanteur": null
+                }
+            ]
+        }
+    ]
+}
