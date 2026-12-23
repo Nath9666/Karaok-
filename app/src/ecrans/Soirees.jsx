@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import { dateCourte, dateLongue, heure, nomPlaylistSoiree, passagesDe, pluriel, nomValide, profilMood } from "../donnees.js";
-import { BoutonSpotify, Carte, LigneChanson, Stat, Vide } from "../ui/composants.jsx";
+import { Carte, LigneChanson, Stat, Vide } from "../ui/composants.jsx";
+import { ExportSpotify } from "../ui/ExportSpotify.jsx";
 
 // Historique des soirées : liste à gauche, détail à droite (#/soirees/<id>).
 export default function Soirees({ base, param }) {
@@ -57,7 +58,7 @@ function DetailSoiree({ base, s }) {
             <p className="surtitre">{dateLongue(s.date + "T12:00:00")} · session {s.session}</p>
             <h2 className="grand">{nomPlaylistSoiree(s)}</h2>
           </div>
-          <BoutonSpotify nom={nomPlaylistSoiree(s)} />
+          <ExportSpotify cle={`soiree:${s.id}`} nom={nomPlaylistSoiree(s)} description={`Les chansons chantées pendant la soirée karaoké du ${s.date.split("-").reverse().join("/")}.`} chansons={[...new Map(passages.map((p) => [p.c.id, p.c])).values()]} />
         </div>
         <div className="stats">
           <Stat valeur={s.nbChantees} label="chansons chantées" />
