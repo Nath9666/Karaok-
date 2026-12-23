@@ -9,6 +9,9 @@
     "scripts": {
         "installer": "npm --prefix app install",
         "dev": "node dev.js",
+        "capture": "cd capture && node --disable-warning=ExperimentalWarning probe.js 079802 22:30",
+        "shutdown": "node scripts/shutdown.js",
+        "shutdown:cancel": "shutdown /a",
         "serveur": "node --disable-warning=ExperimentalWarning serveur/serveur.js",
         "importer": "node --disable-warning=ExperimentalWarning serveur/cli.js importer",
         "enrichir": "node --disable-warning=ExperimentalWarning serveur/cli.js enrichir",
