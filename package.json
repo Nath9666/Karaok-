@@ -9,7 +9,7 @@
     "scripts": {
         "installer": "npm --prefix app install",
         "dev": "node dev.js",
-        "capture": "cd capture && node --disable-warning=ExperimentalWarning probe.js 079802 22:30 && cd .. && npm run enrichir && shutdown /s /f /t 60",
+        "capture": "cd capture && node --disable-warning=ExperimentalWarning probe.js 079802 22:00 && cd .. && npm run enrichir && shutdown /s /f /t 60",
         "shutdown": "node scripts/shutdown.js",
         "shutdown:cancel": "shutdown /a",
         "serveur": "node --disable-warning=ExperimentalWarning serveur/serveur.js",

@@ -34,9 +34,8 @@ const heureDepart = (process.argv[3] || "now").toLowerCase();
 
 const BASE = `https://www.karafun.fr/${channel}/`;
 const HEADERS = {
-    "User-Agent":
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36",
-    Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "User-Agent": "Mozilla/5.0",
+    Accept: "text/html,application/xhtml+xml",
     "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8",
 };
 const PROTOCOL = "kcpj~v3+emuping"; // sous-protocole WebSocket attendu par le serveur KaraFun
@@ -87,6 +86,8 @@ function attendreHeureDepart() {
         console.error(`Heure invalide "${heureDepart}", attendu HH:MM ou now.`);
         process.exit(1);
     }
+    // Relance en pleine nuit (avant 8h) avec une heure du soir : la soirée est déjà en cours.
+    if (new Date().getHours() < 8 && +m[1] >= 12) return Promise.resolve();
     const cible = new Date();
     cible.setHours(+m[1], +m[2], 0, 0);
     if (cible <= new Date()) return Promise.resolve(); // l'heure est déjà passée aujourd'hui : on démarre
@@ -102,6 +103,16 @@ function attendreHeureDepart() {
 
 let lastCurrentId = soiree.chantees.at(-1)?.queueItemId ?? null;
 let fileCourante = (soiree.fileActuelle ?? []).filter((i) => i.itemId); // itemId connus au redémarrage
+
+// Activité = la file change (ajout, retrait, ordre) ou la chanson en cours change.
+// KaraFun renvoie le même état à chaque reconnexion : on compare, sinon ça compterait.
+let derniereActivite = null;
+const dernierEtat = {};
+function noterActivite(quoi, etat) {
+    if (dernierEtat[quoi] === etat) return;
+    dernierEtat[quoi] = etat;
+    derniereActivite = Date.now();
+}
 
 function handle(msg, ws) {
     switch (msg.type) {
@@ -123,6 +134,7 @@ function handle(msg, ws) {
             break;
         case "remote.QueueEvent": {
             const nouvelle = (msg.payload?.queue?.items ?? []).map(toItem);
+            noterActivite("file", nouvelle.map((i) => i.itemId).join());
             const avant = new Set(fileCourante.map((i) => i.itemId));
             const apres = new Set(nouvelle.map((i) => i.itemId));
             const ajouts = nouvelle.filter((i) => !avant.has(i.itemId));
@@ -150,6 +162,7 @@ function handle(msg, ws) {
         }
         case "remote.StatusEvent": {
             const cur = msg.payload?.status?.current;
+            noterActivite("chanson", cur?.id ?? null);
             if (!cur) {
                 // plus rien en lecture (entre deux chansons, ou fin de soirée)
                 if (soiree.enCours) {
@@ -184,9 +197,17 @@ function handle(msg, ws) {
 }
 
 // ---------- Connexion ----------
+const PAUSE_MS = 5000; // entre deux essais
+const TIMEOUT_MS = 15000; // une requête sans réponse ne doit pas bloquer la capture
+
 async function getSocketUrl() {
-    const res = await fetch(BASE, { headers: HEADERS });
+    const res = await fetch(BASE, {
+        headers: HEADERS,
+        signal: AbortSignal.timeout(TIMEOUT_MS),
+    });
     const html = await res.text();
+    // Page de vérification anti-robot du site, fréquente aux premiers essais : on attend et on redemande.
+    if (html.includes("<title>Client Challenge</title>")) return null;
     // La page contient Settings = {..., "hash":"<32 hex>"} (guillemets parfois échappés en \")
     const hash = html.match(/\\?"hash\\?"\s*:\s*\\?"([a-f0-9]{32})/)?.[1];
     if (!hash) {
@@ -197,32 +218,76 @@ async function getSocketUrl() {
     }
     const info = await fetch(`${BASE}?type=session_info&hash=${hash}`, {
         headers: HEADERS,
+        signal: AbortSignal.timeout(TIMEOUT_MS),
     }).then((r) => r.json());
     if (!info.kcs_url)
         throw new Error("Pas d'URL de connexion renvoyée par KaraFun");
     return info.kcs_url;
 }
 
-const ABANDON_MS = 20 * 60 * 1000;
+// Le script doit toujours finir par s'arrêter : `npm run capture` enchaîne ensuite sur
+// l'enrichissement et l'extinction du PC.
+const ABANDON_MS = 20 * 60 * 1000; // connexion perdue depuis 20 min : soirée terminée
+const INACTIVITE_MS = 60 * 60 * 1000; // rien ne bouge depuis 1 h : soirée terminée
+const SILENCE_MS = 60 * 1000; // KaraFun envoie un ping par seconde : 1 min de silence = connexion morte
+let debutEssais = null;
 let derniereConnexion = null; // null tant qu'on ne s'est jamais connecté
 
-async function connect() {
-    if (derniereConnexion && Date.now() - derniereConnexion > ABANDON_MS) {
+function verifierAbandon() {
+    const maintenant = Date.now();
+    // Tant qu'aucune chanson n'est passée, on attend au moins minuit : le bar peut ouvrir tard.
+    const tropTot = !soiree.chantees.length && new Date().getHours() >= 12;
+    const inactif =
+        !tropTot &&
+        maintenant - (derniereActivite ?? debutEssais) > INACTIVITE_MS;
+
+    if (derniereConnexion && maintenant - derniereConnexion > ABANDON_MS)
         console.log("20 min sans connexion : soirée terminée.");
-        save();
-        process.exit(0);
-    }
+    else if (inactif)
+        console.log(
+            derniereConnexion
+                ? "1 h sans aucun mouvement (file et chansons) : soirée terminée."
+                : "Aucune connexion possible depuis 1 h : abandon.",
+        );
+    else return;
+
+    if (derniereConnexion) save();
+    process.exit(0);
+}
+
+async function connect() {
     let url;
     try {
         url = await getSocketUrl();
     } catch (e) {
-        console.error("Erreur :", e.message, "- nouvel essai dans 15 s");
-        return setTimeout(connect, 15000);
+        console.error("Erreur :", e.message, "- nouvel essai dans 5 s");
+        return setTimeout(connect, PAUSE_MS);
+    }
+    if (!url) {
+        console.log("KaraFun vérifie la connexion, nouvel essai dans 5 s…");
+        return setTimeout(connect, PAUSE_MS);
     }
 
     console.log("Connexion…");
     const ws = new WebSocket(url, PROTOCOL);
+    let termine = false;
+    const reconnecter = (raison) => {
+        if (termine) return;
+        termine = true;
+        clearInterval(surveillance);
+        console.log(`Connexion fermée (${raison}). Reconnexion dans 5 s…`);
+        setTimeout(connect, PAUSE_MS);
+    };
+    // Coupure réseau ou mise en veille : le "close" peut ne jamais arriver.
+    let dernierMessage = Date.now();
+    const surveillance = setInterval(() => {
+        if (Date.now() - dernierMessage <= SILENCE_MS) return;
+        reconnecter("plus de réponse");
+        ws.close();
+    }, 5000);
     ws.addEventListener("message", (ev) => {
+        if (termine) return;
+        dernierMessage = Date.now();
         if (typeof ev.data !== "string") return;
         try {
             handle(JSON.parse(ev.data), ws);
@@ -230,12 +295,9 @@ async function connect() {
             console.error("Message illisible :", e.message);
         }
     });
-    ws.addEventListener("close", (ev) => {
-        console.log(
-            `Connexion fermée (${ev.code} ${ev.reason || ""}). Reconnexion dans 5 s…`,
-        );
-        setTimeout(connect, 5000);
-    });
+    ws.addEventListener("close", (ev) =>
+        reconnecter(`${ev.code} ${ev.reason || ""}`.trim()),
+    );
     ws.addEventListener("error", () => {}); // le "close" qui suit gère la reconnexion
 }
 
@@ -246,6 +308,8 @@ process.on("SIGINT", () => {
 });
 
 await attendreHeureDepart();
+debutEssais = Date.now();
+setInterval(verifierAbandon, 10000);
 connect();
 
 // Titres similaires : simple GET JSON (servira pour les suggestions).

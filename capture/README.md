@@ -9,6 +9,8 @@ node probe.js 079802 now      # démarre tout de suite
 node probe.js 079802 21:00    # démarre à 21:00
 ```
 Laisse la fenêtre ouverte pendant la soirée. Ctrl+C pour arrêter et sauvegarder.
+La capture s'arrête aussi toute seule : après 1 h sans mouvement (ni file, ni chanson), mais pas
+avant minuit si aucune chanson n'est passée, ou après 20 min de connexion perdue.
 Chaque soirée est enregistrée dans `soirees/<date>_<code>.json`. La date est celle du **début
 de la soirée** : le bar ferme à 5h, donc tout ce qui arrive avant midi compte pour la veille
 (heure de Paris, modifiable avec la variable `KARAOKE_FUSEAU`). Relancer la capture à 1h du matin
