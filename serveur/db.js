@@ -99,6 +99,29 @@ CREATE TABLE IF NOT EXISTS enrichissements (
   erreur TEXT,
   enrichi_le TEXT
 );
+-- Spotify (voir spotify.js). Jamais vidées par un import, comme enrichissements.
+CREATE TABLE IF NOT EXISTS spotify_reglages (
+  cle TEXT PRIMARY KEY,          -- client_id | jetons | utilisateur
+  valeur TEXT                    -- JSON
+);
+CREATE TABLE IF NOT EXISTS spotify_titres (
+  chanson TEXT PRIMARY KEY,      -- id de la chanson
+  statut TEXT NOT NULL,          -- ok | introuvable | erreur
+  uri TEXT,                      -- spotify:track:…
+  titre_trouve TEXT,
+  artiste_trouve TEXT,
+  pochette TEXT,                 -- URL de la pochette de l'album
+  erreur TEXT,
+  cherche_le TEXT
+);
+CREATE TABLE IF NOT EXISTS spotify_playlists (
+  cle TEXT PRIMARY KEY,          -- soiree:<id> | mood:<id>
+  playlist_id TEXT,
+  url TEXT,
+  nom TEXT,
+  nb INTEGER,
+  maj_le TEXT
+);
 `;
 
 export function ouvrirDb(fichier = FICHIER_DB) {
@@ -174,8 +197,10 @@ export function importerSoirees(db, soirees = lireFichiersSoirees()) {
 const lireJson = (t) => (t == null ? null : JSON.parse(t));
 
 // Champs d'enrichissement ajoutés à chaque chanson (null tant que pas trouvés).
-function champsEnrichis(e) {
+function champsEnrichis(e, s) {
   return {
+    pochette: s?.pochette ?? null,
+    spotifyUri: s?.uri ?? null,
     genre: e?.genre ?? null,
     tempo: e?.tempo ?? null,
     energie: e?.energie ?? null,
@@ -191,6 +216,7 @@ function champsEnrichis(e) {
 // Renvoie la base au même format que capture/base.json, avec genre/tempo/énergie en plus.
 export function lireBase(db) {
   const enrich = new Map(db.prepare("SELECT * FROM enrichissements").all().map((e) => [e.chanson, e]));
+  const spotify = new Map(db.prepare("SELECT * FROM spotify_titres WHERE statut = 'ok'").all().map((s) => [s.chanson, s]));
   const chansons = db.prepare("SELECT * FROM chansons ORDER BY rang").all().map((c) => ({
     id: c.id,
     songId: c.song_id,
@@ -206,7 +232,7 @@ export function lireBase(db) {
     premiere: c.premiere,
     derniere: c.derniere,
     nbSoirees: c.nb_soirees,
-    ...champsEnrichis(enrich.get(c.id)),
+    ...champsEnrichis(enrich.get(c.id), spotify.get(c.id)),
   }));
   const soirees = db.prepare("SELECT * FROM soirees ORDER BY id").all().map((s) => ({
     id: s.id,

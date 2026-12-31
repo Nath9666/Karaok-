@@ -1,7 +1,8 @@
 import { useMemo, useState } from "react";
 import { AMBIANCES, GENRES, TEMPOS, classeParDepart, classeParMood } from "../mood.js";
 import { pluriel } from "../donnees.js";
-import { BoutonSpotify, Carte, LigneChanson, Pochette, Vide } from "../ui/composants.jsx";
+import { Carte, LigneChanson, Pochette, Vide } from "../ui/composants.jsx";
+import { ExportSpotify } from "../ui/ExportSpotify.jsx";
 import { aller } from "../donnees.js";
 
 // Deux façons d'obtenir des suggestions : choisir un mood (énergie, tempo,
@@ -154,7 +155,7 @@ function ParMood({ base }) {
             <h2>{nomMood}</h2>
             <p className="muet petit">{pluriel(resultats.length, "suggestion")}, {base.enrichies ? "classées par correspondance" : "classement provisoire"}</p>
           </div>
-          <BoutonSpotify nom={nomMood} />
+          <ExportSpotify cle={`suggestions:${ambiance || "perso"}`} nom={`Karaoké · ${nomMood}`} description="Suggestions karaoké choisies selon le mood (énergie, tempo, genres)." chansons={resultats.map((r) => r.c)} />
         </div>
         <div className="liste">
           {resultats.map(({ c, mood }, i) => (
@@ -226,7 +227,7 @@ function ParDepart({ base, departId }) {
           <h2>Dans la même veine</h2>
           <p className="muet petit">{pluriel(resultats.length, "suggestion")}</p>
         </div>
-        <BoutonSpotify nom={`Autour de ${depart.titre}`} />
+        <ExportSpotify cle={`depart:${depart.id}`} nom={`Karaoké · Autour de ${depart.titre}`} description={`Chansons karaoké dans la même veine que « ${depart.titre} » (${depart.artiste}).`} chansons={[depart, ...resultats.map((r) => r.c)]} />
       </div>
       <div className="liste">
         {resultats.map(({ c, raisons }, i) => (

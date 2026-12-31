@@ -47,6 +47,23 @@ Lancer `probe.js` à la main dans `capture/` marche toujours : le serveur voit a
 Si internet coupe, les chansons concernées sont notées « en erreur » : `npm run enrichir` les réessaie.
 Pour couper l'enrichissement automatique : variable d'environnement `KARAOKE_ENRICHIR_AUTO=0`.
 
+### Exporter les playlists vers Spotify
+Avec `npm run dev` lancé, va sur l'écran **Spotify** de l'appli. La première fois :
+1. sur https://developer.spotify.com/dashboard, clique **Create app** (nom libre), coche **Web API** ;
+2. dans **Redirect URIs**, mets exactement `http://127.0.0.1:3001/api/spotify/retour`
+   (Spotify refuse `localhost`, il faut bien `127.0.0.1`) ;
+3. copie le **Client ID** de l'appli dans l'écran Spotify, puis clique **Se connecter à Spotify**.
+
+Ensuite chaque bouton « Exporter vers Spotify » (écrans Spotify, Soirées et Suggestions) crée une
+playlist **privée** sur ton compte. Exporter de nouveau la même playlist la **met à jour** au lieu d'en
+créer une deuxième. Chaque chanson est cherchée une seule fois sur Spotify (par ISRC quand
+l'enrichissement l'a trouvé, sinon par titre + artiste), puis gardée en base : la pochette Spotify
+s'affiche alors dans l'appli.
+
+Bon à savoir : une appli Spotify « Personal » ne marche que pour son créateur (compte Premium) et les
+comptes ajoutés dans **User Management** de l'appli (5 maximum). Le Client ID peut aussi être donné
+par la variable d'environnement `SPOTIFY_CLIENT_ID`. La connexion est gardée dans `serveur/karaoke.db`.
+
 ### Toutes les commandes
 | Commande | Ce qu'elle fait |
 |---|---|
@@ -79,7 +96,10 @@ Petit serveur Node, sans dépendance, avec une base **SQLite** dans `serveur/kar
   `chanteurs`, et `enrichissements` (genre, année, tempo, énergie, dansabilité, valence, ISRC).
 - API : `GET /api/base` (toute la base, même format que `base.json` + genre/tempo/énergie),
   `GET /api/sante`, `POST /api/importer`, `GET|POST /api/enrichir`,
-  `GET /api/capture`, `POST /api/capture` (`{"code":"079802"}`), `POST /api/capture/arreter`.
+  `GET /api/capture`, `POST /api/capture` (`{"code":"079802"}`), `POST /api/capture/arreter`,
+  `GET /api/spotify`, `POST /api/spotify/reglages|connexion|deconnexion|exporter`, `GET /api/spotify/retour`.
+- Tables Spotify (jamais vidées par un import) : `spotify_reglages` (Client ID, connexion),
+  `spotify_titres` (chanson KaraFun → titre Spotify), `spotify_playlists` (playlists déjà exportées).
 
 D'où viennent genre, tempo et énergie ? L'API Spotify qui donnait ces infos est fermée aux nouvelles
 applis depuis novembre 2024. On utilise donc deux services gratuits, sans compte ni clé :
@@ -102,9 +122,8 @@ Cinq écrans :
 - **Catalogue** : toutes les chansons, recherche, tri, filtres.
 - **Spotify** : une playlist par soirée (« Karaoké du 12/12 ») et une par mood.
 
-Ce qui n'est pas encore branché (similaires KaraFun, export Spotify) est affiché avec un badge
+Ce qui n'est pas encore branché (similaires KaraFun) est affiché avec un badge
 « Bientôt · étape N ».
 
 ## Prochaines étapes
-- Export des playlists vers Spotify (l'ISRC de chaque chanson est déjà en base).
 - Docker, puis hébergement (Next.js / Vercel) pour ne plus avoir à laisser un PC allumé.
