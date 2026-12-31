@@ -106,6 +106,7 @@ let fileCourante = (soiree.fileActuelle ?? []).filter((i) => i.itemId); // itemI
 function handle(msg, ws) {
     switch (msg.type) {
         case "core.PingRequest": // le serveur coupe la connexion si on ne répond pas
+            derniereConnexion = Date.now();
             ws.send(
                 JSON.stringify({
                     id: msg.id,
@@ -115,6 +116,7 @@ function handle(msg, ws) {
             );
             break;
         case "core.AuthenticatedEvent":
+            derniereConnexion = Date.now();
             console.log(
                 `Connecté à la session ${channel}. Enregistrement dans ${FILE}`,
             );
@@ -201,7 +203,15 @@ async function getSocketUrl() {
     return info.kcs_url;
 }
 
+const ABANDON_MS = 20 * 60 * 1000;
+let derniereConnexion = null; // null tant qu'on ne s'est jamais connecté
+
 async function connect() {
+    if (derniereConnexion && Date.now() - derniereConnexion > ABANDON_MS) {
+        console.log("20 min sans connexion : soirée terminée.");
+        save();
+        process.exit(0);
+    }
     let url;
     try {
         url = await getSocketUrl();
